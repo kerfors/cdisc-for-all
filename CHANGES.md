@@ -283,3 +283,12 @@ Kerstin: the release check also watches the two publisher documents pinned for t
 **Code.** `checks/release_check.py` prints one more line per pinned document of a source: the SHA-256 of the document as the publisher publishes it now against its pin, with its Last-Modified date. For the EVS SDTM Terminology.xls that is the pinned URL. The NCIt ReadMe.txt is pinned at its release archive URL, which does not change, so the check reads the current ReadMe.txt of NCI_Thesaurus/ instead. A document that differs is reported, not re-read: the descriptions are compared again by `checks/00_Schema` step 2d once a pin moves.
 
 **Content.** README: the documents under "How it is checked".
+
+## One download per release (2026-11-28)
+
+Kerstin, after an external review: one gzipped download, before launch. Her choice: a GitHub release asset per tag, built by CI, nothing committed.
+
+**Code.** `checks/make_download.py` builds `cdisc-for-all_<tag>.tar.gz` from the published files of a clone: every distribution `catalog.ttl` lists except the Excel views, plus `catalog.ttl` and `LICENSE`. A file must be tracked by git and have the SHA-256 the catalogue gives, else the build stops; the sign-in content is not tracked, so it cannot be in the archive. The archive is reproducible (name order, the fixed time 1980-01-01, no owner, gzip without name and time). It also writes `SHA256SUMS` and the release notes (the pin set from the catalogue, and the SHA-256). `.github/workflows/ci.yml`: a job `release`, run only on a pushed tag and only after the checks pass, builds the download from the tagged commit and creates the release of the tag with the archive and `SHA256SUMS` (`gh` on the runner, write permission for this job only).
+
+**Content.** README: the download under "Sources", the tag rule also for a pin that is added (the two documents pinned for the descriptions), the layout.
+

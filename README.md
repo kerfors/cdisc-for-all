@@ -49,7 +49,7 @@ Content and shape are different things. A view that shows the same published fac
 
 ## Sources
 
-Every pin is in [`Reference_Versions.json`](Reference_Versions.json): version, file, and SHA-256. A reader stops if a source file differs from its pin. A release is one git tag per pin set, named `ct-<SDTM CT date>_cosmos-r<COSMoS package>` (with `.2`, `.3` if another pin moves while these two stay); the catalogue's `dcat:version` lists the whole pin set.
+Every pin is in [`Reference_Versions.json`](Reference_Versions.json): version, file, and SHA-256. A reader stops if a source file differs from its pin. A release is one git tag per pin set, named `ct-<SDTM CT date>_cosmos-r<COSMoS package>` (with `.2`, `.3` if another pin moves or is added while these two stay); the catalogue's `dcat:version` lists the whole pin set. Each tag from `ct-2026-09-25_cosmos-r19.2` on has a [GitHub release](https://github.com/kerfors/cdisc-for-all/releases) with one download, `cdisc-for-all_<tag>.tar.gz`: the published graphs of the tag (every RDF file and the SSSOM file that `catalog.ttl` lists), `catalog.ttl` with the SHA-256 of each, and `LICENSE`; no Excel views and no sign-in content. CI builds it from the tagged commit with `checks/make_download.py`, reproducibly, and attaches its SHA-256 (`SHA256SUMS`).
 
 | Source | Publisher | Access |
 |---|---|---|
@@ -106,7 +106,7 @@ cfa/             the shared helper: reading, writing, IRIs, hashes, Schema sheet
 base/<source>/   reader notebook, downloads/ (not in git), the graph (.ttl), its Excel view (the lossless check), Provenance
 linked/          Make_Links, Make_COSMoS_Model and Make_Catalog notebooks, the link graphs, the SSSOM mapping set of the general-name links, the COSMoS model graph, Link_Check (the report graph link-check.ttl and its view Link_Check.xlsx) (-signin files local, not in git)
 llms.txt, catalog.ttl   the entry point for AI agents and the DCAT + VoID catalogue (written by Make_Catalog)
-checks/          the schema check, the CSVW cross-check (rdf-tabular), the release check and the CI check (run by .github/workflows/ci.yml)
+checks/          the schema check, the CSVW cross-check (rdf-tabular), the release check, the CI check (run by .github/workflows/ci.yml) and the builder of the release download
 mcp/             the MCP server for AI assistants (one script)
 examples/        a SPARQL CONSTRUCT query over the graphs (the test concept graph), test_concept.py to run it per test C-code, two review queries (SPARQL SELECT), the SPARQL cookbook (cookbook/), an example notebook, a getting-started notebook for developers (published graphs, no clone), example pages for nine lab tests, Weight, and seven tests from the IS, EG, RE, MB and GF domains (pages/)
 ```
