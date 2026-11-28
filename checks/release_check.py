@@ -14,6 +14,11 @@ Per source:
   and the SHA-256 of the file at the pinned URL.
 - sdtmig, sdtmig-fragments, sdtm-model: cdisc.org sign-in; check by hand on the page given.
 
+Per pinned document (a source's 'documents', read for the publisher descriptions): the SHA-256 of
+the document as the publisher publishes it now against the pin, and its Last-Modified date. That
+is the pinned URL, except for the NCIt ReadMe.txt, pinned at its release archive URL, which does
+not change: there it is the current EVS ReadMe.txt of NCI_Thesaurus/.
+
 A source in Reference_Versions.json without a check here stops the run.
 
 Run from the repository root, on a machine that reaches evs.nci.nih.gov and www.cdisc.org:
@@ -37,6 +42,9 @@ NCIT_README = 'https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/ReadMe.txt'
 NSV_PAGE = 'https://www.cdisc.org/standards/terminology/non-standard-variables'
 NSV_FILE = re.compile(r'href="([^"]*Approved-Non-Standard-Variable-Registry[^"]*\.xlsx)"')
 COSMOS_RAW = 'https://raw.githubusercontent.com/cdisc-org/COSMoS/{commit}/{path}'
+DOCUMENT_NOW = {
+    ('ncit-flat', 'ReadMe.txt'): NCIT_README,
+}
 SIGN_IN_PAGES = {
     'sdtmig': 'https://www.cdisc.org/standards/foundational/sdtmig',
     'sdtmig-fragments': 'https://www.cdisc.org/standards/foundational/sdtmig',
@@ -102,6 +110,14 @@ def check_by_hand(source):
     return check
 
 
+def check_document(source, name, entry):
+    url = DOCUMENT_NOW.get((source, name), entry['url'])
+    data, last_modified = fetch(url)
+    if sha256(data) == entry['sha256']:
+        return 'current', f"document {name} at {url}: SHA-256 equal to the pin (Last-Modified {last_modified})"
+    return 'newer release', f"document {name} at {url}: SHA-256 differs from the pin (Last-Modified {last_modified})"
+
+
 CHECKS = {
     'cosmos': check_cosmos,
     'sdtm-ct': check_url_file,
@@ -121,6 +137,9 @@ def main():
     for source, pin in PINS.items():
         result, detail = CHECKS[source](pin)
         print(f'{source:18} {result:14} {detail}')
+        for name, entry in pin.get('documents', {}).items():
+            result, detail = check_document(source, name, entry)
+            print(f'{source:18} {result:14} {detail}')
 
 
 if __name__ == '__main__':
