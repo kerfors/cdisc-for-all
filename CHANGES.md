@@ -292,3 +292,11 @@ Kerstin, after an external review: one gzipped download, before launch. Her choi
 
 **Content.** README: the download under "Sources", the tag rule also for a pin that is added (the two documents pinned for the descriptions), the layout.
 
+## Not a CDISC product; the download where users land (2026-11-28)
+
+Kerstin: say clearly that this is not a CDISC product, as usdm-rdf does; and point to the release download wherever users start.
+
+**Code.** `cfa.catalog`: one sentence, "Not a CDISC or NCI product, and not a normative CDISC artifact: an independent project that reads what CDISC and NCI EVS publish. The content stays under the terms of its publishers.", in the catalogue's description and at the top of `llms.txt`; `llms.txt` also names the release download. `checks/make_download.py` puts the same sentence in the release notes.
+
+**Content.** `catalog.ttl` and `llms.txt` regenerated (the description, the sentence and the download; nothing else changed). README: the sentence under the title, and the release download in "Where to start". `index.html`: the same sentence in its footer (it said "Not an official CDISC or NCI product"), and the download under "For developers and AI agents".
+

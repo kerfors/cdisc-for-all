@@ -8,7 +8,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 cat:catalog
     a dcat:Catalog ;
-    dcterms:description "CDISC and NCIt content as published, linked: the base graphs (one per source, as published), the link graphs, the COSMoS model graph, Link_Check (the SHACL validation report) and the SSSOM mapping set." ;
+    dcterms:description "CDISC and NCIt content as published, linked: the base graphs (one per source, as published), the link graphs, the COSMoS model graph, Link_Check (the SHACL validation report) and the SSSOM mapping set. Not a CDISC or NCI product, and not a normative CDISC artifact: an independent project that reads what CDISC and NCI EVS publish. The content stays under the terms of its publishers." ;
     dcterms:license <https://opensource.org/licenses/MIT> ;
     dcterms:title "cdisc-for-all" ;
     rdfs:seeAlso <https://github.com/kerfors/cdisc-for-all> ;

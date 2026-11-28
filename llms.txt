@@ -2,6 +2,8 @@
 
 > CDISC and NCIt content as published, linked: one RDF graph per source in the shape the source publishes, the links between the sources as RDF, and a report (Link_Check, the SHACL validation report, as RDF) of every reference that does not resolve. For study design: what is defined about a lab test, and why.
 
+Not a CDISC or NCI product, and not a normative CDISC artifact: an independent project that reads what CDISC and NCI EVS publish. The content stays under the terms of its publishers.
+
 Rules an agent should keep: every literal is a cell of the source as published (column names kept); a link rests on a published key or on a stated rule (links by rule are in their own graph); broken references are reported in Link_Check, not repaired; nothing is added: no classification, no counts, no interpretation. Do not present an inference as published content.
 
 IRIs: `https://kerfors.github.io/cdisc-for-all/def/<source>/<table>#<column>` (a published column), `https://kerfors.github.io/cdisc-for-all/id/<source>/<table>/<key>` (a row), `https://kerfors.github.io/cdisc-for-all/link/...` (a link on a published key), `https://kerfors.github.io/cdisc-for-all/rule/...` (a link by rule), `https://kerfors.github.io/cdisc-for-all/check/<link shape>/<row>` (a Link_Check result). They are identifiers, not dereferenceable, and stable only within a pin; this is not a general RDF representation of the CDISC standards. NCIt concepts keep NCI's own IRIs (http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C...).
@@ -10,7 +12,7 @@ What each class and property means: [vocabulary.ttl](https://kerfors.github.io/c
 
 Machine-readable description of all of this: [catalog.ttl](https://kerfors.github.io/cdisc-for-all/catalog.ttl) (DCAT + VoID: files, licences, checksums, linksets).
 
-Pin set (dcat:version of the catalogue): cosmos Package 19; sdtm-ct 2026-09-25; ncit-flat 26.09d; nci-code-cui-map 2026-07-11; nsv-registry 2026-04-03; sdtmig 3.4; sdtmig-fragments 3.4; sdtm-model 2.0. A release is a git tag of this pin set; the IRIs are stable only within it.
+Pin set (dcat:version of the catalogue): cosmos Package 19; sdtm-ct 2026-09-25; ncit-flat 26.09d; nci-code-cui-map 2026-07-11; nsv-registry 2026-04-03; sdtmig 3.4; sdtmig-fragments 3.4; sdtm-model 2.0. A release is a git tag of this pin set; the IRIs are stable only within it. Each release has one download, the published graphs of its tag with catalog.ttl as one .tar.gz, on [GitHub releases](https://github.com/kerfors/cdisc-for-all/releases).
 
 ## Base graphs (one per source, as published)
 

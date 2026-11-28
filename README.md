@@ -2,6 +2,8 @@
 
 CDISC and NCIt content as published, fully linked, as RDF graphs — for AI and for humans.
 
+**Not a CDISC or NCI product**, and not a normative CDISC artifact: an independent project that reads what CDISC and NCI EVS publish. The content stays under the terms of its publishers ([Content and licences](#content-and-licences)).
+
 The CDISC standards and the NCI Thesaurus are published as separate files, in different formats, linked by codes and names. This repository reads them as they are, keeps every published value unchanged, and makes the links between them explicit and checkable. Nothing of ours is added: no classification, no interpretation, no counts.
 
 Fully linked wherever the published content resolves; every place it does not is listed in Link_Check. Within the scope below; links to and from the sign-in sources (SDTMIG, SDTMIG Appendix D, SDTM Model) are built locally, not published.
@@ -17,6 +19,7 @@ Fully linked wherever the published content resolves; every place it does not is
 | Developer | [`examples/Getting_Started.ipynb`](examples/Getting_Started.ipynb) | The published graphs in Oxigraph, no clone, and Glucose one hop at a time |
 | AI assistant (MCP) | [`mcp/cdisc_for_all_mcp.py`](mcp/cdisc_for_all_mcp.py) | The published graphs behind four tools: find a test, its test concept graph, describe an IRI, read-only SPARQL |
 | AI agent | [`llms.txt`](llms.txt), [`catalog.ttl`](catalog.ttl), [`schema/vocabulary.ttl`](schema/vocabulary.ttl) | What is here and the rules to keep; DCAT + VoID with every file, licence, checksum and linkset; what each class and property means |
+| Anyone who wants every published graph in one file | [GitHub releases](https://github.com/kerfors/cdisc-for-all/releases) | One .tar.gz per release tag: the published graphs, `catalog.ttl` with the SHA-256 of each, `LICENSE` |
 | Anyone rebuilding | [Layout](#layout) and the notebooks in `base/` and `linked/` | The build, source by source |
 
 Details of each are under [Using it](#using-it-the-test-concept-graph).
