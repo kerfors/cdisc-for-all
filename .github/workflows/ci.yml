@@ -2,6 +2,8 @@
 # Only published content: the sign-in graphs (SDTMIG, SDTMIG Appendix D, SDTM Model) and the
 # -signin link files are not in the repository, so the checks read none of them.
 # What is checked: checks/ci_check.py (its docstring) and examples/cookbook/run.py.
+# On a pushed tag, after the checks pass: the release of the tag, with the download built by
+# checks/make_download.py (its docstring) from the tagged commit.
 name: CI
 
 on:
@@ -28,3 +30,29 @@ jobs:
         run: python checks/ci_check.py
       - name: Cookbook and review queries
         run: python examples/cookbook/run.py
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Install the pinned packages
+        run: pip install -r requirements.txt
+      - name: Build the download
+        env:
+          TAG: ${{ github.ref_name }}
+        run: python checks/make_download.py "$TAG" dist
+      - name: Create the release of the tag with the download and its SHA-256
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: gh release create "$TAG" "dist/cdisc-for-all_$TAG.tar.gz" dist/SHA256SUMS --verify-tag --title "$TAG" --notes-file dist/NOTES.md
