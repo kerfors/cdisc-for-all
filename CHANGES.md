@@ -251,3 +251,12 @@ Every source pin was compared with what its publisher publishes today. COSMoS, S
 **Code.** `cfa.view.write_view` writes a fixed time (1980-01-01, the earliest a zip entry can carry; not a date of the content) into the document properties and the zip entries of each Excel view, so a rebuild from the same graph writes the same bytes and the same SHA-256 in `catalog.ttl`.
 
 **Content.** The Excel views rewritten with the fixed time (cell values unchanged); `base/cosmos/Provenance.json` and the Provenance sheets of the COSMoS views now carry the two pinned COSMoS model files, as `Reference_Versions.json` does; `catalog.ttl` with the new SHA-256 of the views; README: the scope of `ncit-flat.ttl` also depends on the sign-in sources.
+
+## Release check script (2026-11-28)
+
+Kerstin: the release check becomes a script, so it can be repeated.
+
+**Code.** `checks/release_check.py` compares each pin in `Reference_Versions.json` with what its publisher publishes now and prints one line per source: current, newer release, or check by hand. COSMoS: the commit of the main branch against the pinned commit, and where they differ the SHA-256 of each pinned file on main. SDTM CT and the NCIt code–CUI map: the SHA-256 of the file at the pinned URL. NCIt FLAT: the release named in the EVS ReadMe. NSV Registry: the registry files linked on the CDISC NSV Registry page, and the SHA-256 of the pinned file. SDTMIG, Appendix D and SDTM Model are behind the cdisc.org sign-in: check by hand. It changes no pin and no file; a source without a check stops the run. Standard library only.
+
+**Content.** README: the release check under "How it is checked" and in the layout, removed from Planned.
+

@@ -43,7 +43,8 @@ Content and shape are different things. A view that shows the same published fac
 - One LinkML schema describes the base graphs and the links. SHACL shapes are generated from it: structural shapes must pass; link shapes report every reference that does not resolve, and that report is Link_Check, published as a graph: one `sh:ValidationResult` per row, with an IRI (`check/<link shape>/<row>`), the link column as `sh:resultPath` and the reason as a second `sh:resultMessage`.
 - Each graph has a content hash: SHA-256 of its canonical N-Triples (RDFC-1.0; the graphs have no blank nodes). Each Excel sheet has a text hash of the sheet read back as text.
 - A base graph is lossless when its Excel view, sorted by key, has the same text hash as the source table read as text.
-- Each base graph is cross-checked against rdf-tabular, the reference CSVW implementation, converting the published files: the same graph. A release check that reads the source files again and compares is planned, not built.
+- Each base graph is cross-checked against rdf-tabular, the reference CSVW implementation, converting the published files: the same graph.
+- `checks/release_check.py` compares each pin in `Reference_Versions.json` with what its publisher publishes now (COSMoS main branch, the EVS files and ReadMe, the NSV Registry page) and reports per source: current, newer release, or check by hand (the cdisc.org sign-in sources). It reports only; a pin is moved by a decision and a rebuild.
 
 ## Sources
 
@@ -104,7 +105,7 @@ cfa/             the shared helper: reading, writing, IRIs, hashes, Schema sheet
 base/<source>/   reader notebook, downloads/ (not in git), the graph (.ttl), its Excel view (the lossless check), Provenance
 linked/          Make_Links, Make_COSMoS_Model and Make_Catalog notebooks, the link graphs, the SSSOM mapping set of the general-name links, the COSMoS model graph, Link_Check (the report graph link-check.ttl and its view Link_Check.xlsx) (-signin files local, not in git)
 llms.txt, catalog.ttl   the entry point for AI agents and the DCAT + VoID catalogue (written by Make_Catalog)
-checks/          the schema check and the CSVW cross-check (rdf-tabular)
+checks/          the schema check, the CSVW cross-check (rdf-tabular) and the release check
 mcp/             the MCP server for AI assistants (one script)
 examples/        a SPARQL CONSTRUCT query over the graphs (the test concept graph), test_concept.py to run it per test C-code, two review queries (SPARQL SELECT), the SPARQL cookbook (cookbook/), an example notebook, a getting-started notebook for developers (published graphs, no clone), example pages for nine lab tests, Weight, and seven tests from the IS, EG, RE, MB and GF domains (pages/)
 ```
@@ -115,7 +116,6 @@ Not built yet, in no fixed order:
 
 - **Dereferenceable IRIs**: today `def/`, `id/`, `link/` and `rule/` are identifiers only. Options: w3id redirects to generated pages, or the vocabulary graph served at `def/`.
 - **SSSOM** for the other links by rule.
-- **Release check**: read the source files again and compare (see [How it is checked](#how-it-is-checked)).
 
 Questions and comments: [GitHub issues](https://github.com/kerfors/cdisc-for-all/issues).
 
