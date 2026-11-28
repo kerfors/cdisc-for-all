@@ -48,6 +48,11 @@ def _distribution(g, dataset, root, rel, title):
     return d
 
 
+def pin_set(pins):
+    """The pin set as one text: source and version of every pin, in the order of Reference_Versions.json."""
+    return '; '.join(f"{src} {pin['version']}" for src, pin in pins.items())
+
+
 def catalog(root, specs):
     """The catalogue graph. root: the repository root; specs: cfa.link.load_links(...)."""
     root = Path(root)
@@ -62,6 +67,9 @@ def catalog(root, specs):
                                              'as published), the link graphs, the COSMoS model graph, Link_Check (the SHACL validation report) and the SSSOM mapping set.')))
     g.add((cat, DCTERMS.license, MIT))
     g.add((cat, DCAT.landingPage, URIRef(SITE)))
+    # the version of the catalogue: the pin set, every pin of Reference_Versions.json as source and version;
+    # the git tag of a release names the same pin set (README, "Sources")
+    g.add((cat, URIRef(str(DCAT) + 'version'), Literal(pin_set(pins))))
     g.add((cat, RDFS.seeAlso, URIRef(REPO)))
     graphs = {}
     for src, pin in pins.items():
@@ -177,6 +185,7 @@ def llms_txt(root, specs, g):
            f'What each class and property means: [vocabulary.ttl]({SITE}schema/vocabulary.ttl) (RDFS, from the LinkML schema: '
            'every table as a class, every column as a property labelled with its published column name, every link with its description and rule).', '',
            f'Machine-readable description of all of this: [catalog.ttl]({SITE}catalog.ttl) (DCAT + VoID: files, licences, checksums, linksets).', '',
+           f'Pin set (dcat:version of the catalogue): {pin_set(pins)}. A release is a git tag of this pin set; the IRIs are stable only within it.', '',
            '## Base graphs (one per source, as published)', '']
     for src, pin in pins.items():
         ttl = root / 'base' / src / f'{src}.ttl'
