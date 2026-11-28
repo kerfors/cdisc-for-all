@@ -1,7 +1,9 @@
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 <https://kerfors.github.io/cdisc-for-all/def/nsv-registry#Approved%20NSVs-alpha> a sh:NodeShape ;
+	rdfs:comment "The variables in this spreadsheet serve as a reference for Non-Standard Variables (NSV) to drive consistency when using non-standard variables. If the concept to be covered is not found in the list of approved NSVs, use the Approved Fragments to create a non-standard variable to cover the concept. The Approved Fragments are used by the NSV Registry Review subteam to build NSVs for CDISC. The fragments used expands on Study Data Tabulation Model Implementation Guide list of fragments. The NSVs are based on the SDTM v2.0 and SDTMIG v3.4.\n\nTabs: Approved NSVs - alpha = all approved NSVs in alphabetical order with duplicates removed; Approved NSVs-new on top = all NSVs with new requests on top. Duplicates kept to see the evolution of the NSV and the source where they were used in case needed for reference. QRS SUPPQUAL changes - provides the original NSV in QRS supplements and the new one developed during NSV review. Not all variable names and labels were changed and this is noted." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n8 ;
 	sh:property _:c14n0 , _:c14n1 , _:c14n10 , _:c14n11 , _:c14n12 , _:c14n13 , _:c14n14 , _:c14n15 , _:c14n16 , _:c14n17 , _:c14n18 , _:c14n19 , _:c14n2 , _:c14n20 , _:c14n21 , _:c14n3 , _:c14n4 , _:c14n5 , _:c14n6 , _:c14n7 , _:c14n9 ;
@@ -9,107 +11,125 @@
 _:c14n0 sh:datatype xsd:string ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
-	sh:order 11 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29> .
-_:c14n1 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
 	sh:order 17 ;
 	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Used%20in%20Domain%28s%29> .
+_:c14n1 sh:datatype xsd:string ;
+	sh:description "The set of Qualifier variables can be further categorized into 5 subclasses:\n• Grouping Qualifiers are used to group together a collection of observations within the same domain.\nExamples include --CAT and --SCAT.\n• Result Qualifiers describe the specific results associated with the topic variable in a Findings dataset. They\nanswer the question raised by the topic variable. Result Qualifiers are --ORRES, --STRESC, and --\nSTRESN.\n• Synonym Qualifiers specify an alternative name for a particular variable in an observation. Examples\ninclude ‑‑MODIFY and --DECOD, which are equivalent terms for a --TRT or --TERM topic variable, and -\n-TEST and ‑‑LOINC, which are equivalent terms for a --TESTCD.\n• Record Qualifiers define additional attributes of the observation record as a whole (rather than describing a\nparticular variable within a record). Examples include --REASND, AESLIFE, and all other serious adverse\nevent (SAE) flag variables in the AE domain; AGE, SEX, and RACE in the DM domain; and --BLFL, --\nPOS, --LOC, --SPEC and --NAM in a Findings domain\n• Variable Qualifiers are used to further modify or describe a specific variable within an observation and are\nonly meaningful in the context of the variable they qualify. Examples include --ORRESU, --ORNRHI, and\n‑‑ORNRLO, all of which are Variable Qualifiers of --ORRES; and --DOSU, which is a Variable Qualifier\nof ‑‑DOSE.\n" ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 11 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29> .
 _:c14n10 sh:datatype xsd:string ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 18 ;
 	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Used%20in%20WIKI%20Example%28s%29> .
 _:c14n11 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 3 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Notes> .
-_:c14n12 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 7 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Publication%20Date%20of%20the%20Source%20Document> .
-_:c14n13 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 5 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Source%28s%29> .
-_:c14n14 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 9 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Curator%20Remarks> .
-_:c14n15 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 6 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Status%20of%20the%20Source%20Document> .
-_:c14n16 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 2 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Description> .
-_:c14n17 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 16 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Limited%20to%20Domain%28s%29> .
-_:c14n18 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 19 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#External%20Dictionary> .
-_:c14n19 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 8 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Requester%20Remarks> .
-_:c14n2 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 0 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Variable%20Name> .
-_:c14n20 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 4 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Status%20of%20the%20NSV%20Review> .
-_:c14n21 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 15 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Limited%20to%20Class%28es%29> .
-_:c14n3 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 12 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Simple%20Datatype> .
-_:c14n4 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 13 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#XML%20Datatype> .
-_:c14n5 sh:datatype xsd:string ;
+	sh:description "Type:\ndate = ISO 8601 format for date\ndatetime = ISO 8601 format for date or date and time\ndurationDatetime = ISO 8601 format for time intervals\ninteger= numeric format with no decimal point\nfloat = numeric format with a floating decimal point\ntext = text, no character or format restrictions" ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 14 ;
 	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Define-XML%20Datatype> .
-_:c14n6 sh:datatype xsd:string ;
+_:c14n12 sh:datatype xsd:string ;
+	sh:description "CDISC Notes may include any of the following:\no Information about how this variable relates to another variable\no Rules for when or how the variable should be populated, or how the contents should be formatted\no Examples of values that might appear in the variable. Such examples are only examples, and although they may be CDISC Controlled Terminology values, their presence in a CDISC Note should not be construed as definitive. For authoritative information on CDISC Controlled Terminology, consult https://www.cancer.gov/research/resources/terminology/cdisc.\n" ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Notes> .
+_:c14n13 sh:datatype xsd:string ;
+	sh:description "Remarks from the review discussions related to the variable, the variable use, and possible promotion in the future." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 9 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Curator%20Remarks> .
+_:c14n14 sh:datatype xsd:string ;
+	sh:description "Contains the descriptive name of the codelist which is also referred to as the codelist label in the implementation guide. As with the Codelist Code, the Codelist Name is repeated for each controlled term belonging to a codelist." ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 20 ;
 	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Codelist%20Reference> .
-_:c14n7 sh:datatype xsd:string ;
+_:c14n15 sh:datatype xsd:string ;
+	sh:description "Variable Name\no For variables that do not include a domain prefix, this name is taken directly from the SDTM.\no For variables with a \"--\" placeholder in the SDTM, the \"--\" is replaced by the 2-character domain code.\n" ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
-	sh:order 1 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Label> .
-_:c14n8 rdf:first rdf:type ;
-	rdf:rest rdf:nil .
-_:c14n9 sh:datatype xsd:string ;
+	sh:order 0 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Variable%20Name> .
+_:c14n16 sh:datatype xsd:string ;
+	sh:description "The name of an external code system (e.g., MedDRA) will be listed in plain text." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 19 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#External%20Dictionary> .
+_:c14n17 sh:datatype xsd:string ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 8 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Requester%20Remarks> .
+_:c14n18 sh:datatype xsd:string ;
+	sh:description "Variables can be classified into 5 major roles:\n• Identifier variables, such as those that identify the study, subject, domain, and sequence number of the\nrecord\n• Topic variables, which specify the focus of the observation (e.g., the name of a lab test)\n• Timing variables, which describe the timing of the observation (e.g., start date and end date)\n• Qualifier variables, which include additional illustrative text or numeric values that describe the results or\nadditional traits of the observation (e.g., units, descriptive adjectives)\n• Rule variables, which describe the condition to start, end, branch, or loop in the Trial Design Model\n" ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 10 ;
 	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Role> .
+_:c14n19 sh:datatype xsd:string ;
+	sh:description "Type:\ndatetime = ISO 8601 format for date or date and time\nduration = ISO 8601 format for time intervals\nfloat = numeric format with a floating decimal point\nstring = text, no character or format restrictions" ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 13 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#XML%20Datatype> .
+_:c14n2 sh:datatype xsd:string ;
+	sh:description "Type: One of the 2 SAS datatypes, \"Num\" or \"Char\". These values are taken directly from the SDTM." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 12 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Simple%20Datatype> .
+_:c14n20 sh:datatype xsd:string ;
+	sh:description "The CDISC document or source where the NSV is used or was requested." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Source%28s%29> .
+_:c14n21 sh:datatype xsd:string ;
+	sh:description "Variable Label: A longer name for the variable\no This may be the same as the label in the SDTM, or it may be customized for the domain.\no Sponsors should create an appropriate label if they include in a dataset an allowable variable not in the\ndomain specification.\n" ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 1 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Label> .
+_:c14n3 sh:datatype xsd:string ;
+	sh:description "Most subject-level observations collected during the study should be represented according to 1 of the 3 SDTM\ngeneral observation classes: Interventions, Events, or Findings. The lists of variables allowed to be used in each of\nthese can be found in the SDTM.\n• The Interventions class captures investigational, therapeutic, and other treatments that are administered to\nthe subject (with some actual or expected physiological effect) either as specified by the study protocol\n(e.g., exposure to study drug), coincident with the study assessment period (e.g., concomitant medications),\nor self‑administered by the subject (e.g., use of alcohol, tobacco, or caffeine).\n• The Events class captures planned protocol milestones such as randomization and study completion, and\noccurrences, conditions, or incidents independent of planned study evaluations occurring during the trial\n(e.g., adverse events) or prior to the trial (e.g., medical history).\n• The Findings class captures the observations resulting from planned evaluations to address specific tests or\nquestions (e.g., laboratory tests, ECG testing, questions listed on questionnaires).\n" ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 15 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Limited%20to%20Class%28es%29> .
+_:c14n4 sh:datatype xsd:string ;
+	sh:description "A description of what the variable means." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Description> .
+_:c14n5 sh:datatype xsd:string ;
+	sh:description "Review status: Requested, In-Review, Approved, Approved-Flagged for Promotion to SDTM, Retired-Metadata Update, Retired-Rejected. Please note only \"Approved\" and \"Approved-Flagged for Promotion to SDTM\" have been provided." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Status%20of%20the%20NSV%20Review> .
+_:c14n6 sh:datatype xsd:string ;
+	sh:description "The SDTMIG provides standard descriptions of some of the most commonly used data domains, with metadata attributes. " ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 16 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Limited%20to%20Domain%28s%29> .
+_:c14n7 sh:datatype xsd:string ;
+	sh:description "Date the source document was published. This field is a work in progress." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 7 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Publication%20Date%20of%20the%20Source%20Document> .
+_:c14n8 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n9 sh:datatype xsd:string ;
+	sh:description "Status of the CDISC document: In-Development, Internal Review, Public Review, Published." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Status%20of%20the%20Source%20Document> .

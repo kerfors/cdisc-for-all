@@ -10,7 +10,7 @@
  },
  "schema": {
   "schema/cosmos_model.yaml": "fa353dabe84a68ff57244903571496fe4027ba8f438219ac72f1baf29c05c28f",
-  "schema/cosmos.yaml": "d0359d56fa57f584ba51ef0b25fa37ab609c85405c8f68a7fa2e34dc70891769"
+  "schema/cosmos.yaml": "cb7ee96855e6a72914a244b3c4f7f870528176ebbb51565aad29cd33cf6a5933"
  },
  "file": "cosmos-model.ttl",
  "triples": 413154,

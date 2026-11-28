@@ -1,50 +1,60 @@
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct#SDTM%20Terminology> a sh:NodeShape ;
+	rdfs:comment "The controlled terminology in this spreadsheet supports Study Data Tabulation Model Implementation Guide (SDTMIG), Study Data Tabulation Model Implementation Guide for Associated Persons (SDTMIG-AP), Study Data Tabulation Model Implementation Guide for Medical Devices, (SDTMIG-MD), and the Tobacco Implementation Guide (TIG). It represents all SDTM controlled terminology developed and in production to date. This version is a complete list of all controlled terminology used for both SDTM and CDASH. Additional terminology will be developed on an ongoing basis to support all CDISC standards. Future additions to the terminology set will be handled via the terminology change request and maintenance process." ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n1 ;
 	sh:property _:c14n0 , _:c14n2 , _:c14n3 , _:c14n4 , _:c14n5 , _:c14n6 , _:c14n7 , _:c14n8 ;
 	sh:targetClass <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct#SDTM%20Terminology> .
 _:c14n0 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 7 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#NCI%20Preferred%20Term> .
-_:c14n1 rdf:first rdf:type ;
-	rdf:rest rdf:nil .
-_:c14n2 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 3 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#Codelist%20Name> .
-_:c14n3 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 4 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#CDISC%20Submission%20Value> .
-_:c14n4 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 0 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#Code> .
-_:c14n5 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 5 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#CDISC%20Synonym%28s%29> .
-_:c14n6 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 2 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#Codelist%20Extensible%20%28Yes%2FNo%29> .
-_:c14n7 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 6 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#CDISC%20Definition> .
-_:c14n8 sh:datatype xsd:string ;
+	sh:description "An NCIt C-code assigned to the parent codelist name. This code is repeated for each concept (aka permissible value) belonging to a codelist. **NOTE - light blue highlighting is used to identify the beginning of a new codelist and its applicable term set." ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 1 ;
 	sh:path <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#Codelist%20Code> .
+_:c14n1 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n2 sh:datatype xsd:string ;
+	sh:description "Defines if controlled terms may be added to the codelist. New terms may be added to existing codelist values when the codelist has \"Yes\" in Column C as long as the terms are not duplicates or synonyms of existing terms. The expectation is that sponsors will use the published controlled terminology as a standard baseline and codelists defined as “extensible” (or \"Yes\") may have terms added by the sponsor internally.  For codelists with \"No\" in Column C sponsor organizations may not add to the published lists. Suggestions for new terms may be requested through the New Term Request Page. " ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#Codelist%20Extensible%20%28Yes%2FNo%29> .
+_:c14n3 sh:datatype xsd:string ;
+	sh:description "A C-code with a leading character C followed by a sequence of digits used for uniquely identifying each concept in NCI Thesaurus (NCIt), including all CDISC concepts." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#Code> .
+_:c14n4 sh:datatype xsd:string ;
+	sh:description "This identifies the applicable synonyms for the CDISC Submission Value in Column E. These terms should not be submitted, but are included for collection and mapping purposes.**NOTE - this is especially important in instances where a Test name or Parameter Test name contains a corresponding Test Code or Parameter Test Code." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#CDISC%20Synonym%28s%29> .
+_:c14n5 sh:datatype xsd:string ;
+	sh:description "IMPORTANT COLUMN: This is the specific value expected for submissions. Each value corresponding to a Codelist Name is indicated by light blue shading." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 4 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#CDISC%20Submission%20Value> .
+_:c14n6 sh:datatype xsd:string ;
+	sh:description "This identifies the value of an ALT_DEFINITION property of a CDISC source for a particular concept. In many cases an existing NCI definition has been used. The source for a definition is noted in parentheses (e.g. NCI, CDISC glossary)." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#CDISC%20Definition> .
+_:c14n7 sh:datatype xsd:string ;
+	sh:description "This identifies the value of a PREFERRED_NAME property for a concept in NCIt. **NOTE - This column designates the human readable, fully specified preferred term corresponding to the NCI C-code, and is especially helpful for searching NCIt to get the entire concept with links to all instances of the term." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 7 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#NCI%20Preferred%20Term> .
+_:c14n8 sh:datatype xsd:string ;
+	sh:description "Contains the descriptive name of the codelist which is also referred to as the codelist label in the implementation guide. As with the Codelist Code, the Codelist Name is repeated for each controlled term belonging to a codelist." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 3 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#Codelist%20Name> .

@@ -16,9 +16,9 @@
  },
  "inputs": {},
  "schema": {
-  "schema/nci_code_cui_map.yaml": "a6d5b29a240f26872aa1bbd58f9de558368e8868c4d08b282c4a7bfdea62ab4e",
+  "schema/nci_code_cui_map.yaml": "ff0aad96ef0ab78c24d2c8112e442563df37faee9923027b785a6901ab15c29b",
   "schema/csvw/nci-code-cui-map.csv-metadata.json": "4d79193cc183b34cac3d951ba75e998e10fc48db4a9c220febdd316bd54d0eea",
-  "schema/shacl/nci-code-cui-map.shacl.ttl": "243549b9a093ad8739d2f99e933817ccaf3915c7034dfad12d8e501d9326d371"
+  "schema/shacl/nci-code-cui-map.shacl.ttl": "8dbe7324f92b488a4a9d1aea173a23794843ec6fec364f8402899472ea75a1d5"
  },
  "triples": 90705,
  "graph_sha256": "61ecacb865ec37120f00c453e277098e638db854cc4dca325859d273079a3ac4",

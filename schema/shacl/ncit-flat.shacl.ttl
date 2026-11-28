@@ -1,55 +1,64 @@
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 <https://kerfors.github.io/cdisc-for-all/def/ncit-flat#Thesaurus> a sh:NodeShape ;
+	rdfs:comment "The Thesaurus.txt flat file is in tab-delimited format. Included in this format are all the terms associated with NCI Thesaurus concepts (names and synonyms), a text definition of the concept (if one is present), and stated parent-child relations, sufficient to reconstruct the hierarchy. If a field contains multiple entries, these are pipe-delimited." ;
 	sh:closed true ;
-	sh:ignoredProperties _:c14n7 ;
-	sh:property _:c14n0 , _:c14n1 , _:c14n2 , _:c14n3 , _:c14n4 , _:c14n5 , _:c14n6 , _:c14n8 , _:c14n9 ;
+	sh:ignoredProperties _:c14n6 ;
+	sh:property _:c14n0 , _:c14n1 , _:c14n2 , _:c14n3 , _:c14n4 , _:c14n5 , _:c14n7 , _:c14n8 , _:c14n9 ;
 	sh:targetClass <https://kerfors.github.io/cdisc-for-all/def/ncit-flat#Thesaurus> .
 _:c14n0 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 1 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20IRI> .
-_:c14n1 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 0 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#code> .
-_:c14n2 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 6 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20status> .
-_:c14n3 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 2 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#parents> .
-_:c14n4 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 8 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> .
-_:c14n5 sh:datatype xsd:string ;
-	sh:maxCount 1 ;
-	sh:nodeKind sh:Literal ;
-	sh:order 7 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#semantic%20type> .
-_:c14n6 sh:datatype xsd:string ;
+	sh:description "The first entry in the \"synonyms\" field is the preferred name of the concept." ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 3 ;
 	sh:path <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#synonyms> .
-_:c14n7 rdf:first rdf:type ;
-	rdf:rest rdf:nil .
-_:c14n8 sh:datatype xsd:string ;
+_:c14n1 sh:datatype xsd:string ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
-	sh:order 5 ;
-	sh:path <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#display%20name> .
-_:c14n9 sh:datatype xsd:string ;
+	sh:order 1 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20IRI> .
+_:c14n2 sh:datatype xsd:string ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 0 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#code> .
+_:c14n3 sh:datatype xsd:string ;
+	sh:description "A \"display_name\", \"concept status\" or \"concept in subset\" may contain zero values." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 8 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> .
+_:c14n4 sh:datatype xsd:string ;
+	sh:description "The \"definition\" field contains only one definition if more than one definition is associated with the concept; not all concepts contain definitions." ;
 	sh:maxCount 1 ;
 	sh:nodeKind sh:Literal ;
 	sh:order 4 ;
 	sh:path <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#definition> .
+_:c14n5 sh:datatype xsd:string ;
+	sh:description "A \"display_name\", \"concept status\" or \"concept in subset\" may contain zero values." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 6 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20status> .
+_:c14n6 rdf:first rdf:type ;
+	rdf:rest rdf:nil .
+_:c14n7 sh:datatype xsd:string ;
+	sh:description "The \"semantic type\" field is guaranteed to contain one or more values." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 7 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#semantic%20type> .
+_:c14n8 sh:datatype xsd:string ;
+	sh:description "The \"parents\" field contains the codes of the superconcept(s). For root concepts without \"parents\", this field is empty." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 2 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#parents> .
+_:c14n9 sh:datatype xsd:string ;
+	sh:description "A \"display_name\", \"concept status\" or \"concept in subset\" may contain zero values." ;
+	sh:maxCount 1 ;
+	sh:nodeKind sh:Literal ;
+	sh:order 5 ;
+	sh:path <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#display%20name> .

@@ -16,13 +16,20 @@
     "in": "Thesaurus_26.09d.FLAT.zip"
    }
   },
+  "documents": {
+   "ReadMe.txt": {
+    "url": "https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.09d_Release/ReadMe.txt",
+    "sha256": "6a51e6ba51c0dc3ed37517065669afae91bcdbd75eb7cea9ded57308c6abe70a",
+    "read_by": "checks/00_Schema (publisher descriptions)"
+   }
+  },
   "build_date": "2026-09-29"
  },
  "inputs": {},
  "schema": {
-  "schema/ncit_flat.yaml": "ad4e03f124da0270599bdaf3c365d182015dd03029bd63e3f7db2046a8c14329",
+  "schema/ncit_flat.yaml": "cabdcdaa544117bf96a4c6ed0f4062fadf4980a75ffd9ad85b5aadd28f349606",
   "schema/csvw/ncit-flat.csv-metadata.json": "95188a88ed0896f3089c86d5202e93bd78a85f294f6fbab650ff258791c5accc",
-  "schema/shacl/ncit-flat.shacl.ttl": "2518540684903d11b571abbd8d33348f22e5e4b49756ef5836fbdf495b667793"
+  "schema/shacl/ncit-flat.shacl.ttl": "fda9f4572f2f9d718fc7b81b557a7b88e40cc0b7842725b87b37b7ef521fdce4"
  },
  "triples": 147732,
  "graph_sha256": "8df3ed1d5ee7931019bc490e8e37c2c179453671a8e62c04e4b30c4965b61f84",

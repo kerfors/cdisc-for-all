@@ -1,5 +1,7 @@
 # The COSMoS base graph: the three tables of the public export (cdisc-org/COSMoS, export/), read from the CSV files.
 # Hand-kept. The CSVW table group and the structural SHACL are generated from it (cfa.rule, gen-shacl).
+# description, source (and see_also for COSMoS) under a class or column: the publisher's text, verbatim, with its
+# document; checked against the pinned document by checks/00_Schema step 2d (cfa.descriptions, which says where each comes from).
 # Class = a table, named by its file name without extension (as published, "_latest" included);
 # one attribute per published column (name = header verbatim, in published order), slot_uri by the
 # mapping rule; row key = unique key row_key (its slot order is the IRI order).
@@ -27,54 +29,122 @@ classes:
       package_date:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#package_date
         range: string
+        description: "Biomedical Concept package release date indicating when the BC package was published to production"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0packageDate
       short_name:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#short_name
         range: string
+        description: "NCI Preferred Name for the concept; provisional name will be used if concept is not available in NCIt"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0shortName
       bc_id:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#bc_id
         range: string
+        description: "A unique identifier for a Biomedical Concept which will be assigned as the NCIt code if it exists or a placeholder identifier if the concept is not yet available in NCIt"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0conceptId
       ncit_code:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#ncit_code
         range: string
+        description: "NCIt C-code for the Biomedical Concept"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0ncitCode
       parent_bc_id:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#parent_bc_id
         range: string
+        description: "C-code for the parent concept in the NCIt hiearchy; blank if concept is not available in NCIt"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0parentConceptId
       bc_categories:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#bc_categories
         range: string
+        description: "Biomedical Concept category for the faciliation of API search and extract"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0categories
       synonyms:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#synonyms
         range: string
+        description: "Biomedical Concept synonym equivalent to BC short name for the facilitation of API search and extraction"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0synonyms
       result_scales:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#result_scales
         range: string
+        description: "Scale of measurement for the Biomedical Concept result"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0resultScales
       definition:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#definition
         range: string
+        description: "NCIt definition for the Biomedical Concept; provisional defintion if concept is not available in NCIt"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0definition
       system:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#system
         range: string
+        description: "Identifies the code system for the synonym concept. The URL of the code system should be used if it exists"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0system
       system_name:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#system_name
         range: string
+        description: "Human-readable name for the code system"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0systemName
       code:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#code
         range: string
+        description: "Synonym concept for the Biomedical Concept as defined in a code system"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0code
       dec_id:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#dec_id
         range: string
+        description: "An identifier for a Data Element Concept (DEC) which will be assigned as the NCIt code if it exists or a placeholder identifier if the concept is not yet available in NCIt"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0conceptId
       ncit_dec_code:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#ncit_dec_code
         range: string
+        description: "NCI C-code for the BC Data Element Concept"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0ncitCode
       dec_label:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#dec_label
         range: string
+        description: "NCI Preferred Name for the concept; provisional name will be used if concept is not available in NCIt"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0shortName
       data_type:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#data_type
         range: string
+        description: "Data Type for the Data Element Concept"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0dataType
       example_set:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#example_set
         range: string
+        description: "Example values for the Data Element Concept"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/biomedical_concept_v1.0exampleSet
   cdisc_biomedical_concepts_hierarchy_latest:
     class_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos#cdisc_biomedical_concepts_hierarchy_latest
     unique_keys:
@@ -129,96 +199,224 @@ classes:
       package_date:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#package_date
         range: string
+        description: "Biomedical Concept package release date indicating when the BC package was published to production"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/packageDate
       bc_id:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#bc_id
         range: string
+        description: "Biomedical Concept identifier foreign key"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/biomedicalConceptId
       sdtmig_start_version:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtmig_start_version
         range: string
+        description: "The earliest SDTMIG version applicable to the BC dataset specialization"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/sdtmigStartVersion
       sdtmig_end_version:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtmig_end_version
         range: string
+        description: "The last SDTMIG version that is applicable to the BC dataset specialization"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/sdtmigEndVersion
       domain:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#domain
         range: string
+        description: "Domain for the SDTM specialization group"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/domain
       vlm_source:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source
         range: string
+        description: "SDTM VLM Source which categorizes VLM groups by topic variable"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/source
       vlm_group_id:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_group_id
         range: string
+        description: "Identifier for SDTM Value Level Metadata group"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/datasetSpecializationId
       short_name:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#short_name
         range: string
+        description: "SDTM group short name which provides a user friendly and intuitive name for the vlm_group_id"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/shortName
       sdtm_variable:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable
         range: string
+        description: "Variable included in the SDTM dataset specialization"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/name
       dec_id:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#dec_id
         range: string
+        description: "Biomedical Concept Data Element Concept identifier foreign key"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/dataElementConceptId
       nsv_flag:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#nsv_flag
         range: string
+        description: "Flag that indicates if the variable is a non-standard variable"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/isNonStandard
       codelist:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#codelist
         range: string
+        description: "C-code for a codelist in NCIt"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/conceptId
       codelist_submission_value:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#codelist_submission_value
         range: string
+        description: "CDISC submission value for the codelist"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/submissionValue
       subset_codelist:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#subset_codelist
         range: string
+        description: "Subset codelist short name"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/subsetCodelist
       value_list:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#value_list
         range: string
+        description: "List of SDTM submission values used if subset codelist is not applicable"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/valueList
       assigned_term:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#assigned_term
         range: string
+        description: "C-code for assigned term in NCIt or left blank when CDISC terminology does not apply"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/conceptId
       assigned_value:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#assigned_value
         range: string
+        description: "Submission value for assigned term in NCIt if it exists, or an assigned value which will be the default value"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/value
       role:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#role
         range: string
+        description: "SDTM variable role"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/role
       subject:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#subject
         range: string
+        description: "Subject in a variable relationship"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/subject
       linking_phrase:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#linking_phrase
         range: string
+        description: "Variable relationship descriptive linking phrase"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/linkingPhrase
       predicate_term:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term
         range: string
+        description: "Short variable relationship linking phrase for programming purposes"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/predicateTerm
       object:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object
         range: string
+        description: "Object in a variable relationship"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/object
       data_type:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#data_type
         range: string
+        description: "Variable data type"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/dataType
       length:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#length
         range: string
+        description: "Variable length"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/length
       format:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#format
         range: string
+        description: "Variable display format"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/format
       significant_digits:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#significant_digits
         range: string
+        description: "Variable significant_digits"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/significantDigits
       mandatory_variable:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#mandatory_variable
         range: string
+        description: "Indicator that variable must be present within the SDTM group"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/mandatoryVariable
       mandatory_value:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#mandatory_value
         range: string
+        description: "Indicator that variable must be populated within the SDTM group"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/mandatoryValue
       origin_type:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#origin_type
         range: string
+        description: "Variable origin type (define-XML v21)"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/originType
       origin_source:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#origin_source
         range: string
+        description: "Variable origin source (define-XML v21)"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/originSource
       comparator:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#comparator
         range: string
+        description: "Comparison operator for SDTM group variables included in VLM"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/comparator
       vlm_target:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_target
         range: string
+        description: "Target variable for VLM"
+        source: https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml
+        see_also:
+          - https://www.cdisc.org/cosmos/sdtm_v1.0/vlmTarget

@@ -37,7 +37,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "fdf584b21ae420bdccab88dc02f07b3bd3a24ac77852935e0a81ee7feaf4604f"^^xsd:hexBinary ;
+            spdx:checksumValue "5950135a73bc1289943eba5d8ab73a2bd20284a959c9b8f07ebe7b2797efb9d9"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/cosmos/cdisc_biomedical_concepts_hierarchy_latest.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -49,7 +49,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "c22fb19e9a264291ba0f0cdd6d9f85868fe5e1b8bb8161ba1f506369890d24c6"^^xsd:hexBinary ;
+            spdx:checksumValue "3f1a6fd6517ee9b941a5db85bf377b08ea33f5d8ae98a59efcff9b23d798b402"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/cosmos/cdisc_biomedical_concepts_latest.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -61,7 +61,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "9ea6ee92ca3a11f68bc6d21513b0b260a2ad70c3f5d93cee5c43eca373d6ba56"^^xsd:hexBinary ;
+            spdx:checksumValue "2066d3b500910644839354fb7938c38445eb053e9463db200b39fd1a2f57c04b"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/cosmos/cdisc_sdtm_dataset_specializations_latest.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -97,7 +97,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "d57efd5bf8da7b1553986370b6fae91f4c9242aa5661c1a30bb3786d648fa556"^^xsd:hexBinary ;
+            spdx:checksumValue "849490cc9099b9cd58575ae4c053abe13ea50936c5158ed6998a9dcb469cc6b7"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/nci-code-cui-map/nci_code_cui_map.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -109,7 +109,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "c1ec4c6c6e5bf093ea3a8d6e49c607c670e2f271bc4cc111c745039d35fe09af"^^xsd:hexBinary ;
+            spdx:checksumValue "e4f13366c3f1193a360dc8101fc0af5867b35f5f31c0ed4ea371879d39823933"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/ncit-flat/Thesaurus.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -133,7 +133,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "2281bcc34aed55b7696b239cfefe9a6050d7fb028bb74af4358a6f96cc2ffd60"^^xsd:hexBinary ;
+            spdx:checksumValue "7e737f4ee45c39941eb0e01ef4abb32c874bd64bb0c858ffcc82f9a8bd38cc9d"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/nsv-registry/NSV_Registry.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -157,7 +157,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "67c3ebe45948c0159d22e51e417edd05593bf775f5db29bc0395b01a737aca4b"^^xsd:hexBinary ;
+            spdx:checksumValue "65161083c52bf29d58ce9b9769810990d4dcce684e3db79055765495a16bc5af"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/sdtm-ct/SDTM_Terminology.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -253,7 +253,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "81d414ac9e807b929900399dc5371fa7b40e66862f030c92bc135baaad12099f"^^xsd:hexBinary ;
+            spdx:checksumValue "4139239a837fa17fa29a432eaf040821cd49d5d597b8bfac86e16102bae31d22"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/schema/vocabulary.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;

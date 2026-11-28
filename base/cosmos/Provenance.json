@@ -35,9 +35,9 @@
   "base/cosmos/downloads/cdisc_sdtm_dataset_specializations_latest.csv": "21981bcffc6739bab02510d87fead6de8c0e10634f77b2eb2aa6f2bb5e8839d7"
  },
  "schema": {
-  "schema/cosmos.yaml": "d0359d56fa57f584ba51ef0b25fa37ab609c85405c8f68a7fa2e34dc70891769",
+  "schema/cosmos.yaml": "cb7ee96855e6a72914a244b3c4f7f870528176ebbb51565aad29cd33cf6a5933",
   "schema/csvw/cosmos.csv-metadata.json": "a8a53280bbc2b9a1f96ea22bba8912316176c7cb0b78ef80c1e577569fec1f29",
-  "schema/shacl/cosmos.shacl.ttl": "64cbbd6e196162919a172c35cc107e5710775eaebe5169775c63d4adc536e695"
+  "schema/shacl/cosmos.shacl.ttl": "e1341a4456bb7d9319cd583146bff4d04c8292d0609866091891861ddd8fa77d"
  },
  "triples": 477144,
  "graph_sha256": "daec8206d5bf617e6a0492882c2c2bd3a9f2721c7e986477d42ecc282dd1ceab",

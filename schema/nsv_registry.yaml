@@ -1,5 +1,7 @@
 # The NSV Registry base graph: the sheet "Approved NSVs-alpha" as published.
 # Hand-kept. The CSVW table description and the structural SHACL are generated from it (cfa.rule, gen-shacl).
+# description, source (and see_also for COSMoS) under a class or column: the publisher's text, verbatim, with its
+# document; checked against the pinned document by checks/00_Schema step 2d (cfa.descriptions, which says where each comes from).
 # Class = the sheet, one attribute per published column (name = header verbatim, in published order),
 # slot_uri by the mapping rule, row key = unique key row_key (its slot order is the IRI order).
 # The file is not named here: Reference_Versions.json pins it and names its sheet (= the class name).
@@ -18,6 +20,8 @@ annotations:
 classes:
   "Approved NSVs-alpha":
     class_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry#Approved%20NSVs-alpha
+    description: "The variables in this spreadsheet serve as a reference for Non-Standard Variables (NSV) to drive consistency when using non-standard variables. If the concept to be covered is not found in the list of approved NSVs, use the Approved Fragments to create a non-standard variable to cover the concept. The Approved Fragments are used by the NSV Registry Review subteam to build NSVs for CDISC. The fragments used expands on Study Data Tabulation Model Implementation Guide list of fragments. The NSVs are based on the SDTM v2.0 and SDTMIG v3.4.\n\nTabs: Approved NSVs - alpha = all approved NSVs in alphabetical order with duplicates removed; Approved NSVs-new on top = all NSVs with new requests on top. Duplicates kept to see the evolution of the NSV and the source where they were used in case needed for reference. QRS SUPPQUAL changes - provides the original NSV in QRS supplements and the new one developed during NSV review. Not all variable names and labels were changed and this is noted."
+    source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
     annotations:
       header_row: 3
     unique_keys:
@@ -30,54 +34,86 @@ classes:
       "Variable Name":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Variable%20Name
         range: string
+        description: "Variable Name\no For variables that do not include a domain prefix, this name is taken directly from the SDTM.\no For variables with a \"--\" placeholder in the SDTM, the \"--\" is replaced by the 2-character domain code.\n"
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "Label":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Label
         range: string
+        description: "Variable Label: A longer name for the variable\no This may be the same as the label in the SDTM, or it may be customized for the domain.\no Sponsors should create an appropriate label if they include in a dataset an allowable variable not in the\ndomain specification.\n"
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "Description":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Description
         range: string
+        description: "A description of what the variable means."
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "Notes":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Notes
         range: string
+        description: "CDISC Notes may include any of the following:\no Information about how this variable relates to another variable\no Rules for when or how the variable should be populated, or how the contents should be formatted\no Examples of values that might appear in the variable. Such examples are only examples, and although they may be CDISC Controlled Terminology values, their presence in a CDISC Note should not be construed as definitive. For authoritative information on CDISC Controlled Terminology, consult https://www.cancer.gov/research/resources/terminology/cdisc.\n"
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "Status of the NSV Review":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Status%20of%20the%20NSV%20Review
         range: string
+        description: "Review status: Requested, In-Review, Approved, Approved-Flagged for Promotion to SDTM, Retired-Metadata Update, Retired-Rejected. Please note only \"Approved\" and \"Approved-Flagged for Promotion to SDTM\" have been provided."
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "Source(s)":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Source%28s%29
         range: string
+        description: "The CDISC document or source where the NSV is used or was requested."
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "Status of the Source Document":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Status%20of%20the%20Source%20Document
         range: string
+        description: "Status of the CDISC document: In-Development, Internal Review, Public Review, Published."
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "Publication Date of the Source Document":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Publication%20Date%20of%20the%20Source%20Document
         range: string
+        description: "Date the source document was published. This field is a work in progress."
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "Requester Remarks":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Requester%20Remarks
         range: string
       "Curator Remarks":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Curator%20Remarks
         range: string
+        description: "Remarks from the review discussions related to the variable, the variable use, and possible promotion in the future."
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "Role":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Role
         range: string
+        description: "Variables can be classified into 5 major roles:\n• Identifier variables, such as those that identify the study, subject, domain, and sequence number of the\nrecord\n• Topic variables, which specify the focus of the observation (e.g., the name of a lab test)\n• Timing variables, which describe the timing of the observation (e.g., start date and end date)\n• Qualifier variables, which include additional illustrative text or numeric values that describe the results or\nadditional traits of the observation (e.g., units, descriptive adjectives)\n• Rule variables, which describe the condition to start, end, branch, or loop in the Trial Design Model\n"
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "Qualifying Variable(s)":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29
         range: string
+        description: "The set of Qualifier variables can be further categorized into 5 subclasses:\n• Grouping Qualifiers are used to group together a collection of observations within the same domain.\nExamples include --CAT and --SCAT.\n• Result Qualifiers describe the specific results associated with the topic variable in a Findings dataset. They\nanswer the question raised by the topic variable. Result Qualifiers are --ORRES, --STRESC, and --\nSTRESN.\n• Synonym Qualifiers specify an alternative name for a particular variable in an observation. Examples\ninclude ‑‑MODIFY and --DECOD, which are equivalent terms for a --TRT or --TERM topic variable, and -\n-TEST and ‑‑LOINC, which are equivalent terms for a --TESTCD.\n• Record Qualifiers define additional attributes of the observation record as a whole (rather than describing a\nparticular variable within a record). Examples include --REASND, AESLIFE, and all other serious adverse\nevent (SAE) flag variables in the AE domain; AGE, SEX, and RACE in the DM domain; and --BLFL, --\nPOS, --LOC, --SPEC and --NAM in a Findings domain\n• Variable Qualifiers are used to further modify or describe a specific variable within an observation and are\nonly meaningful in the context of the variable they qualify. Examples include --ORRESU, --ORNRHI, and\n‑‑ORNRLO, all of which are Variable Qualifiers of --ORRES; and --DOSU, which is a Variable Qualifier\nof ‑‑DOSE.\n"
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "Simple Datatype":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Simple%20Datatype
         range: string
+        description: "Type: One of the 2 SAS datatypes, \"Num\" or \"Char\". These values are taken directly from the SDTM."
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "XML Datatype":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#XML%20Datatype
         range: string
+        description: "Type:\ndatetime = ISO 8601 format for date or date and time\nduration = ISO 8601 format for time intervals\nfloat = numeric format with a floating decimal point\nstring = text, no character or format restrictions"
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "Define-XML Datatype":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Define-XML%20Datatype
         range: string
+        description: "Type:\ndate = ISO 8601 format for date\ndatetime = ISO 8601 format for date or date and time\ndurationDatetime = ISO 8601 format for time intervals\ninteger= numeric format with no decimal point\nfloat = numeric format with a floating decimal point\ntext = text, no character or format restrictions"
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "Limited to Class(es)":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Limited%20to%20Class%28es%29
         range: string
+        description: "Most subject-level observations collected during the study should be represented according to 1 of the 3 SDTM\ngeneral observation classes: Interventions, Events, or Findings. The lists of variables allowed to be used in each of\nthese can be found in the SDTM.\n• The Interventions class captures investigational, therapeutic, and other treatments that are administered to\nthe subject (with some actual or expected physiological effect) either as specified by the study protocol\n(e.g., exposure to study drug), coincident with the study assessment period (e.g., concomitant medications),\nor self‑administered by the subject (e.g., use of alcohol, tobacco, or caffeine).\n• The Events class captures planned protocol milestones such as randomization and study completion, and\noccurrences, conditions, or incidents independent of planned study evaluations occurring during the trial\n(e.g., adverse events) or prior to the trial (e.g., medical history).\n• The Findings class captures the observations resulting from planned evaluations to address specific tests or\nquestions (e.g., laboratory tests, ECG testing, questions listed on questionnaires).\n"
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "Limited to Domain(s)":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Limited%20to%20Domain%28s%29
         range: string
+        description: "The SDTMIG provides standard descriptions of some of the most commonly used data domains, with metadata attributes. "
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "Used in Domain(s)":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Used%20in%20Domain%28s%29
         range: string
@@ -87,6 +123,10 @@ classes:
       "External Dictionary":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#External%20Dictionary
         range: string
+        description: "The name of an external code system (e.g., MedDRA) will be listed in plain text."
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
       "Codelist Reference":
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Codelist%20Reference
         range: string
+        description: "Contains the descriptive name of the codelist which is also referred to as the codelist label in the implementation guide. As with the Codelist Code, the Codelist Name is repeated for each controlled term belonging to a codelist."
+        source: https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx
