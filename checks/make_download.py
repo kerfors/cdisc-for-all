@@ -33,6 +33,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 
 from cfa import NS
+from cfa.catalog import NOT_A_PRODUCT
 
 FIXED_TIME = 315532800  # 1980-01-01T00:00:00Z
 EXTRA = ['catalog.ttl', 'LICENSE']
@@ -112,6 +113,7 @@ def main():
     (out / 'SHA256SUMS').write_text(f'{sha}  {name}.tar.gz\n', encoding='utf-8')
     (out / 'NOTES.md').write_text(
         f'Pin set: {version}\n\n'
+        f'{NOT_A_PRODUCT}\n\n'
         f'`{name}.tar.gz`: the published graphs of this tag, with `catalog.ttl` (the SHA-256 of each file) '
         f'and `LICENSE`; no Excel views, no sign-in content.\n\n'
         f'SHA-256: `{sha}`\n', encoding='utf-8')

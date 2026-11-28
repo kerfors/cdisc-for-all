@@ -29,6 +29,8 @@ RIGHTS = {'sdtm-ct': 'The terms of CDISC and NCI EVS.', 'nsv-registry': 'The ter
           'sdtm-model': 'cdisc.org sign-in: the graph, its view and its links are built locally and not published.'}
 MEDIA = {'.ttl': 'text/turtle', '.xlsx': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
          '.tsv': 'text/tab-separated-values', '.json': 'application/json', '.html': 'text/html'}
+NOT_A_PRODUCT = ('Not a CDISC or NCI product, and not a normative CDISC artifact: an independent project that reads what '
+                 'CDISC and NCI EVS publish. The content stays under the terms of its publishers.')
 PREFIXES = {'dcat': DCAT, 'dcterms': DCTERMS, 'void': VOID, 'spdx': SPDX, 'cat': CAT, 'rdfs': RDFS}
 
 
@@ -64,7 +66,8 @@ def catalog(root, specs):
     g.add((cat, RDF.type, DCAT.Catalog))
     g.add((cat, DCTERMS.title, Literal('cdisc-for-all')))
     g.add((cat, DCTERMS.description, Literal('CDISC and NCIt content as published, linked: the base graphs (one per source, '
-                                             'as published), the link graphs, the COSMoS model graph, Link_Check (the SHACL validation report) and the SSSOM mapping set.')))
+                                             'as published), the link graphs, the COSMoS model graph, Link_Check (the SHACL validation report) and the SSSOM mapping set. '
+                                             f'{NOT_A_PRODUCT}')))
     g.add((cat, DCTERMS.license, MIT))
     g.add((cat, DCAT.landingPage, URIRef(SITE)))
     # the version of the catalogue: the pin set, every pin of Reference_Versions.json as source and version;
@@ -176,6 +179,7 @@ def llms_txt(root, specs, g):
            '> CDISC and NCIt content as published, linked: one RDF graph per source in the shape the source publishes, '
            'the links between the sources as RDF, and a report (Link_Check, the SHACL validation report, as RDF) of every reference that does not resolve. '
            'For study design: what is defined about a lab test, and why.', '',
+           NOT_A_PRODUCT, '',
            'Rules an agent should keep: every literal is a cell of the source as published (column names kept); a link rests on a '
            'published key or on a stated rule (links by rule are in their own graph); broken references are reported in Link_Check, '
            'not repaired; nothing is added: no classification, no counts, no interpretation. Do not present an inference as published content.', '',
@@ -186,7 +190,8 @@ def llms_txt(root, specs, g):
            'every table as a class, every column as a property labelled with its published column name, every link with its description and rule; '
            'where a publisher describes a table or column, its text verbatim as rdfs:comment, with the document as dcterms:source).', '',
            f'Machine-readable description of all of this: [catalog.ttl]({SITE}catalog.ttl) (DCAT + VoID: files, licences, checksums, linksets).', '',
-           f'Pin set (dcat:version of the catalogue): {pin_set(pins)}. A release is a git tag of this pin set; the IRIs are stable only within it.', '',
+           f'Pin set (dcat:version of the catalogue): {pin_set(pins)}. A release is a git tag of this pin set; the IRIs are stable only within it. '
+           f'Each release has one download, the published graphs of its tag with catalog.ttl as one .tar.gz, on [GitHub releases]({REPO}/releases).', '',
            '## Base graphs (one per source, as published)', '']
     for src, pin in pins.items():
         ttl = root / 'base' / src / f'{src}.ttl'
