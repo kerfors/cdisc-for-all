@@ -2,13 +2,25 @@
 the LinkML schema. One class per base table (its class_uri), one property per published column
 (its slot_uri; label = the column name as published), one property per link of links.yaml (its
 slot_uri; label = the link name, with its description, its rule, its marker rule and why a row
-without it is not reported, as stated).
+without it is not reported, as stated). A class or column with a publisher description in its
+module gets it as rdfs:comment, its document as dcterms:source, and (COSMoS) the slot IRI of
+COSMoS's own model as rdfs:seeAlso.
 Nothing is added that the schema does not state."""
 from linkml_runtime.utils.schemaview import SchemaView
 from rdflib import Graph, Literal, URIRef
 from rdflib.namespace import DCTERMS, RDF, RDFS, XSD
 
 GRAPH = 'https://kerfors.github.io/cdisc-for-all/graph/vocabulary'
+
+
+def _publisher_description(g, term, element):
+    """The publisher's description of a class or column, as the module keeps it (cfa.descriptions)."""
+    if element.description:
+        g.add((term, RDFS.comment, Literal(element.description)))
+    if element.source:
+        g.add((term, DCTERMS.source, URIRef(element.source)))
+    for see in element.see_also or ():
+        g.add((term, RDFS.seeAlso, URIRef(see)))
 
 
 def vocabulary(index_path, specs):
@@ -22,6 +34,7 @@ def vocabulary(index_path, specs):
         g.add((c, RDF.type, RDFS.Class))
         g.add((c, RDFS.label, Literal(name)))
         g.add((c, RDFS.isDefinedBy, URIRef(cls.from_schema)))
+        _publisher_description(g, c, cls)
         for col, att in (cls.attributes or {}).items():
             if att.range != 'string':
                 raise ValueError(f'{name}.{col}: range {att.range!r}, not string')
@@ -31,6 +44,7 @@ def vocabulary(index_path, specs):
             g.add((p, RDFS.domain, c))
             g.add((p, RDFS.range, XSD.string))
             g.add((p, RDFS.isDefinedBy, URIRef(cls.from_schema)))
+            _publisher_description(g, p, att)
     links_module = URIRef(sv.get_slot(specs[0]['name']).from_schema)
     for s in specs:
         p = URIRef(s['iri'])

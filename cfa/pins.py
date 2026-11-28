@@ -64,3 +64,15 @@ def checked_source_bytes(source, name):
     if found != entry['sha256']:
         raise ValueError(f'{source}/{entry["in"]}/{name}: SHA-256 {found} differs from the pin {entry["sha256"]}')
     return data
+
+
+def checked_document(source, name):
+    """Path of a pinned document of a source (Reference_Versions.json 'documents': a publisher
+    document read for its descriptions, not a source table) in base/<source>/downloads/. Stops if
+    its SHA-256 differs from its pin."""
+    entry = reference_versions()[source]['documents'][name]
+    path = REPO_ROOT / 'base' / source / 'downloads' / PurePosixPath(name).name
+    found = file_sha256(path)
+    if found != entry['sha256']:
+        raise ValueError(f'{source}/{name}: SHA-256 {found} differs from the pin {entry["sha256"]}')
+    return path

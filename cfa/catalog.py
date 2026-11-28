@@ -183,7 +183,8 @@ def llms_txt(root, specs, g):
            f'`{SITE}link/...` (a link on a published key), `{SITE}rule/...` (a link by rule), `{SITE}check/<link shape>/<row>` (a Link_Check result). They are identifiers, not dereferenceable, and stable only within a pin; this is not a general RDF representation of the CDISC standards. '
            'NCIt concepts keep NCI\'s own IRIs (http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C...).', '',
            f'What each class and property means: [vocabulary.ttl]({SITE}schema/vocabulary.ttl) (RDFS, from the LinkML schema: '
-           'every table as a class, every column as a property labelled with its published column name, every link with its description and rule).', '',
+           'every table as a class, every column as a property labelled with its published column name, every link with its description and rule; '
+           'where a publisher describes a table or column, its text verbatim as rdfs:comment, with the document as dcterms:source).', '',
            f'Machine-readable description of all of this: [catalog.ttl]({SITE}catalog.ttl) (DCAT + VoID: files, licences, checksums, linksets).', '',
            f'Pin set (dcat:version of the catalogue): {pin_set(pins)}. A release is a git tag of this pin set; the IRIs are stable only within it.', '',
            '## Base graphs (one per source, as published)', '']
