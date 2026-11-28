@@ -10,6 +10,8 @@ What each class and property means: [vocabulary.ttl](https://kerfors.github.io/c
 
 Machine-readable description of all of this: [catalog.ttl](https://kerfors.github.io/cdisc-for-all/catalog.ttl) (DCAT + VoID: files, licences, checksums, linksets).
 
+Pin set (dcat:version of the catalogue): cosmos Package 19; sdtm-ct 2026-09-25; ncit-flat 26.09d; nci-code-cui-map 2026-07-11; nsv-registry 2026-04-03; sdtmig 3.4; sdtmig-fragments 3.4; sdtm-model 2.0. A release is a git tag of this pin set; the IRIs are stable only within it.
+
 ## Base graphs (one per source, as published)
 
 - [cosmos.ttl](https://kerfors.github.io/cdisc-for-all/base/cosmos/cosmos.ttl): COSMoS Biomedical Concepts and SDTM Dataset Specializations (public export), Package 19 (CDISC). MIT licence, Copyright CDISC.

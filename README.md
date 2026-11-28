@@ -45,10 +45,11 @@ Content and shape are different things. A view that shows the same published fac
 - A base graph is lossless when its Excel view, sorted by key, has the same text hash as the source table read as text.
 - Each base graph is cross-checked against rdf-tabular, the reference CSVW implementation, converting the published files: the same graph.
 - `checks/release_check.py` compares each pin in `Reference_Versions.json` with what its publisher publishes now (COSMoS main branch, the EVS files and ReadMe, the NSV Registry page) and reports per source: current, newer release, or check by hand (the cdisc.org sign-in sources). It reports only; a pin is moved by a decision and a rebuild.
+- CI (`.github/workflows/ci.yml`, on every push and pull request) checks the published files only, since the sign-in graphs are not in the repository: `checks/ci_check.py` (every file in `catalog.ttl` has its SHA-256; each published base graph conforms to its structural SHACL; the link shapes over the published graphs give the results `link-check.ttl` publishes, except for the links to the NSV Registry, which depend on the sign-in links) and `examples/cookbook/run.py`.
 
 ## Sources
 
-Every pin is in [`Reference_Versions.json`](Reference_Versions.json): version, file, and SHA-256. A reader stops if a source file differs from its pin.
+Every pin is in [`Reference_Versions.json`](Reference_Versions.json): version, file, and SHA-256. A reader stops if a source file differs from its pin. A release is one git tag per pin set, named `ct-<SDTM CT date>_cosmos-r<COSMoS package>` (with `.2`, `.3` if another pin moves while these two stay); the catalogue's `dcat:version` lists the whole pin set.
 
 | Source | Publisher | Access |
 |---|---|---|
@@ -105,7 +106,7 @@ cfa/             the shared helper: reading, writing, IRIs, hashes, Schema sheet
 base/<source>/   reader notebook, downloads/ (not in git), the graph (.ttl), its Excel view (the lossless check), Provenance
 linked/          Make_Links, Make_COSMoS_Model and Make_Catalog notebooks, the link graphs, the SSSOM mapping set of the general-name links, the COSMoS model graph, Link_Check (the report graph link-check.ttl and its view Link_Check.xlsx) (-signin files local, not in git)
 llms.txt, catalog.ttl   the entry point for AI agents and the DCAT + VoID catalogue (written by Make_Catalog)
-checks/          the schema check, the CSVW cross-check (rdf-tabular) and the release check
+checks/          the schema check, the CSVW cross-check (rdf-tabular), the release check and the CI check (run by .github/workflows/ci.yml)
 mcp/             the MCP server for AI assistants (one script)
 examples/        a SPARQL CONSTRUCT query over the graphs (the test concept graph), test_concept.py to run it per test C-code, two review queries (SPARQL SELECT), the SPARQL cookbook (cookbook/), an example notebook, a getting-started notebook for developers (published graphs, no clone), example pages for nine lab tests, Weight, and seven tests from the IS, EG, RE, MB and GF domains (pages/)
 ```
@@ -116,6 +117,7 @@ Not built yet, in no fixed order:
 
 - **Dereferenceable IRIs**: today `def/`, `id/`, `link/` and `rule/` are identifiers only. Options: w3id redirects to generated pages, or the vocabulary graph served at `def/`.
 - **SSSOM** for the other links by rule.
+- **A DOI per release** (Zenodo), citable.
 
 Questions and comments: [GitHub issues](https://github.com/kerfors/cdisc-for-all/issues).
 

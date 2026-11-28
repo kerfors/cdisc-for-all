@@ -28,6 +28,7 @@ cat:catalog
         <https://kerfors.github.io/cdisc-for-all/graph/sdtmig-fragments> ,
         <https://kerfors.github.io/cdisc-for-all/graph/vocabulary> ;
     dcat:landingPage <https://kerfors.github.io/cdisc-for-all/> ;
+    dcat:version "cosmos Package 19; sdtm-ct 2026-09-25; ncit-flat 26.09d; nci-code-cui-map 2026-07-11; nsv-registry 2026-04-03; sdtmig 3.4; sdtmig-fragments 3.4; sdtm-model 2.0" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/catalog#file/base/cosmos/cdisc_biomedical_concepts_hierarchy_latest.xlsx>

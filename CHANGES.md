@@ -260,3 +260,10 @@ Kerstin: the release check becomes a script, so it can be repeated.
 
 **Content.** README: the release check under "How it is checked" and in the layout, removed from Planned.
 
+## CI and releases (2026-11-28)
+
+Kerstin, after an external review: a CI run on every push, and a release tag per pin set.
+
+**Code.** `.github/workflows/ci.yml` runs on every push and pull request, with the actions pinned by commit, Python 3.13 and `requirements.txt`. It runs `checks/ci_check.py` and `examples/cookbook/run.py`. `checks/ci_check.py` checks the published files only, as they are in the clone, since the sign-in graphs are not in the repository: every file `catalog.ttl` lists has the SHA-256 it gives; each published base graph conforms to its structural SHACL shapes; the link shapes over the published base graphs and link graphs give the results `link-check.ttl` publishes, triple for triple. A link whose `unless` names a link that touches a sign-in source is left out of that comparison, by rule: without the sign-in graphs every row it would skip looks unlinked (today: the links to the NSV Registry). `cfa.catalog` gives the catalogue a `dcat:version`: the pin set, every pin of `Reference_Versions.json` as source and version; `llms.txt` states it.
+
+**Content.** `catalog.ttl` and `llms.txt` with the pin set. README: CI under "How it is checked", the release tag under "Sources", the layout, and a DOI per release under Planned.
