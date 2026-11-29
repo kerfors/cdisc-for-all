@@ -8,7 +8,7 @@ The CDISC standards and the NCI Thesaurus are published as separate files, in di
 
 Fully linked wherever the published content resolves; every place it does not is listed in Link_Check. Within the scope below; links to and from the sign-in sources (SDTMIG, SDTMIG Appendix D, SDTM Model) are built locally, not published.
 
-**Status (2026-11-27):** the base graphs of all eight sources are built (SDTMIG, SDTMIG Appendix D and SDTM Model locally only); the linked layer has the published-key links, the links by rule (the general-name ones also as an SSSOM mapping set), the COSMoS model graph and Link_Check. `examples/` shows one use for study design: the test concept graph of a lab test. Changes are logged in [CHANGES.md](CHANGES.md).
+**Status (2026-11-27):** the base graphs of all eight sources are built (SDTMIG, SDTMIG Appendix D and SDTM Model locally only); the linked layer has the published-key links, the links by rule (the general-name ones also as an SSSOM mapping set), the COSMoS model graph and Link_Check. `examples/` shows one use for study design: the test concept graph of a lab test. Changes are logged in [CHANGES.md](CHANGES.md); planned items are under [Planned](#planned), two of them in detail in [PLANNED.md](PLANNED.md).
 
 ## Where to start
 
@@ -116,11 +116,13 @@ examples/        a SPARQL CONSTRUCT query over the graphs (the test concept grap
 
 ## Planned
 
-Not built yet, in no fixed order:
+Not built yet, in no fixed order. The last two are described in detail in [PLANNED.md](PLANNED.md).
 
 - **Dereferenceable IRIs**: today `def/`, `id/`, `link/` and `rule/` are identifiers only. Options: w3id redirects to generated pages, or the vocabulary graph served at `def/`.
 - **SSSOM** for the other links by rule.
 - **A DOI per release** (Zenodo), citable.
+- **Codes for COSMoS Result Scale and Result Data Type**: COSMoS publishes both as words only; asked of CDISC as BCD-98. Possible: a link by rule from Result Scale to SDTM CT C177910. Details in [PLANNED.md](PLANNED.md#1-cosmos-result-scale-and-result-data-type-words-not-codes).
+- **Instrument membership**: which instrument (QSCAT, FTCAT, CCCAT) an item belongs to, by the test-code codelist named after the instrument. Needs a wider SDTM CT scope rule; raised with CDISC as BCD-91. Details in [PLANNED.md](PLANNED.md#2-instrument-membership).
 
 Questions and comments: [GitHub issues](https://github.com/kerfors/cdisc-for-all/issues).
 

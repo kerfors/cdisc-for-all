@@ -300,3 +300,8 @@ Kerstin: say clearly that this is not a CDISC product, as usdm-rdf does; and poi
 
 **Content.** `catalog.ttl` and `llms.txt` regenerated (the description, the sentence and the download; nothing else changed). README: the sentence under the title, and the release download in "Where to start". `index.html`: the same sentence in its footer (it said "Not an official CDISC or NCI product"), and the download under "For developers and AI agents".
 
+## Planned: two items described (2026-11-29)
+
+Kerstin: describe in the public repo two planned items and their possible next steps.
+
+**Docs.** `PLANNED.md`: for COSMoS Result Scale and Result Data Type (words only in COSMoS; the CDISC issue BCD-98) and for instrument membership (the test-code codelist named after the instrument; a wider SDTM CT scope rule; the CDISC issue BCD-91), what the sources publish, where cdisc-for-all stands, and the possible next steps. README: the two items under "Planned", with a link to it. Nothing built; no graph changed.

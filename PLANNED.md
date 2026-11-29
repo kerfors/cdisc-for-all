@@ -1,0 +1,62 @@
+# Planned: two items in detail
+
+Two of the [planned](README.md#planned) items, with what the sources publish today and the possible next steps. Nothing here is built yet. Both would follow [the rules](README.md#the-rules): a link rests on a published key or on a stated rule, and what does not resolve is reported in Link_Check, not repaired.
+
+Facts below are from the pins in [`Reference_Versions.json`](Reference_Versions.json) (COSMoS Package 19, SDTM CT 2026-09-25, NCIt 26.09d), unless another release is named.
+
+## 1. COSMoS Result Scale and Result Data Type: words, not codes
+
+**What is published**
+
+- COSMoS's BC model (`model/cosmos_bc_model.yaml`) has two pick-lists whose values are words only, with no codelist and no NCIt code: BiomedicalConceptResultScaleEnum (Nominal, Ordinal, Quantitative, Narrative, Temporal) and DataElementConceptDataTypeEnum (boolean, string, integer, float, decimal, date, datetime, duration, uri). In the export they are the columns `result_scales` and `data_type`.
+- Two pick-lists of COSMoS's SDTM model (`model/cosmos_sdtm_model.yaml`) do carry codes: Origin Type (code set C170449) and Origin Source (C170450), with an NCIt code per value.
+- SDTM CT has C177910 Result Scale Response (RSLSCLRS): NARRATIVE C80446, NOMINAL C47798, ORDINAL C47797, QUANTITATIVE C70766, SEMI-QUANTITATIVE C178986. SDTMIG v3.4 binds it to LBRESSCL and CPRESSCL. COSMoS does not refer to it.
+- Temporal is not in C177910. NCIt has C73990 Temporal; it is in no CDISC codelist.
+- SDTM CT has no codelist of data types. NCIt has data-type concepts under C42645 Data Type; in NCIt 26.11d none of them is an ISO 8601 duration literal.
+
+**In cdisc-for-all today**
+
+- Both columns are cell text in the COSMoS base graph, and their values are in the COSMoS model graph as published. There is no link from them: no published key.
+- C177910 is in the SDTM CT graph, since SDTMIG v3.4 binds it.
+
+**Asked of CDISC:** [BCD-98](https://jira.cdisc.org/browse/BCD-98) (2026-11-29). A codelist reference and an NCIt code per value for both pick-lists, as Origin Type and Origin Source have. Result Scale: refer to C177910, and decide on Temporal (add it to C177910, where NCIt C73990 exists, or move it to Result Data Type). Result Data Type: a new codelist that reuses the NCIt data-type concepts.
+
+**Possible next steps**
+
+1. A link by rule from each Result Scale value of a BC to the term of C177910. The rule: the COSMoS value equals the term's CDISC Submission Value, compared without regard to case (COSMoS "Nominal", SDTM CT "NOMINAL"). The link goes in the by-rule graph.
+2. Temporal has no target in C177910, so it is listed in Link_Check.
+3. Result Data Type stays text until CDISC publishes a codelist for it.
+4. If CDISC adds the codes to COSMoS's model, the COSMoS model graph carries them as published, and a published-key link replaces the link by rule.
+
+To recheck with each new COSMoS package, SDTM CT and NCIt release.
+
+## 2. Instrument membership
+
+Which questionnaire, functional test or clinical classification an item belongs to.
+
+**What is published**
+
+- An instrument is a term of one of the category codelists QSCAT (C100129), FTCAT (C115304) and CCCAT (C118971). Example: APACHE II is C121005 in CCCAT, with the CDISC Synonym APCH1. The instrument's NCIt concept has C20993 Research or Clinical Assessment Tool as an ancestor.
+- The test codes of an instrument are a codelist whose CDISC Submission Value is the instrument's CDISC Synonym followed by "TC": for APACHE II, APCH1TC (C120985).
+- The NCIt concept of each test code term has a "Question" concept of its instrument as parent, under C211913 CDISC QRS Instruments Questions. Example: C121096 APACHE II - Temperature, Rectal, parent C120994 APACHE II Clinical Classification Question, parent C211913.
+- COSMoS has BCs for some instruments and their items. Their `bc_categories` cell names the instrument as text (for APACHE II: "QRS;Clinical or Research Assessment Classification;Acute Physiology and Chronic Health Evaluation II Clinical Classification;APACHE II;APCH1"), and the item BCs' hierarchy follows the NCIt "Question" concepts under C211913.
+- No published key joins an instrument term to its test-code codelist: the join rests on the naming of the codelist. The kind of item (a question, a score) is not published.
+
+| Instrument | Category codelist | Term, CDISC Synonym | Test-code codelist | COSMoS BC |
+|---|---|---|---|---|
+| APACHE II | CCCAT | C121005, APCH1 | APCH1TC (C120985) | yes |
+| ADAS-Cog, CDISC Version | FTCAT | C100762, ADC | ADCTC (C100132) | yes |
+| ADAS-Cog, 30 June 2015 Version | FTCAT | C214447, ADC1 | ADC1TC (C213938) | no |
+| C-SSRS Baseline | QSCAT | C100765, CSS01 | CSS01TC (C100168) | no |
+
+**Asked of CDISC:** [BCD-91](https://jira.cdisc.org/browse/BCD-91), on instrument membership.
+
+**In cdisc-for-all today**
+
+- The SDTM CT scope is the codelists that COSMoS refers to or SDTMIG v3.4 binds. So the three category codelists are in scope, and so are the test-code codelists that COSMoS refers to (APCH1TC, ADCTC), but not the others (ADC1TC, CSS01TC).
+
+**Possible next steps**
+
+1. Widen the SDTM CT scope rule: also the test-code codelist named by the CDISC Synonym of a term of QSCAT, FTCAT or CCCAT followed by "TC". The NCIt scope follows, since it takes the concepts of the SDTM CT rows in scope with their ancestors.
+2. A link by rule from the instrument term to its test-code codelist, with that rule stated. Each test code term's membership then follows from its published Codelist Code.
+3. Membership only. The kind of item is not published, so it is not added (see BCD-91).
