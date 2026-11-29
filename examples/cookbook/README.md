@@ -23,6 +23,7 @@ Each recipe has one parameter set in its `VALUES` line, with the example given h
 | [11](11_codelists_of_concept.rq) | Which codelists hold this concept? | C25613 | none |
 | [12](12_ncit_concept.rq) | What does NCIt say about a concept? | C105585 | ncit concept to parent; code-CUI map to NCIt |
 | [13](13_dataset_specializations_of_test.rq) | Which Dataset Specializations are there for a test, and what values do they set? | C105585 | sdtm-ct to NCIt; cosmos biomedical concept to NCIt; cosmos dataset specialization to data element concept, to assigned term, to biomedical concept |
+| [14](14_dataset_specializations_assigning_test.rq) | Which Dataset Specializations assign a test, and what values do they set? | C163446 | cosmos dataset specialization to assigned term |
 
 The review queries, for standards specialists, are in `examples/` and run with the recipes: [`review_testcd_vs_bc.rq`](../review_testcd_vs_bc.rq) (Dataset Specializations whose test code has another NCIt concept than their BC) and [`review_unit_same_bc_specimen.rq`](../review_unit_same_bc_specimen.rq) (same BC and specimen, different standard units). Their results are in `results/` too.
 

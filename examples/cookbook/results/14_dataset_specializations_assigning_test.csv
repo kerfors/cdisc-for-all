@@ -1,0 +1,9 @@
+vlm_group_id,domain,short_name,bc_id,sdtm_variable,assigned_term,assigned_value,value_list
+GLUCPE,LB,Plasma Equivalent Glucose,C105585,LBCAT,,CHEMISTRY,
+GLUCPE,LB,Plasma Equivalent Glucose,C105585,LBFAST,,,N;Y
+GLUCPE,LB,Plasma Equivalent Glucose,C105585,LBLOINC,,,99504-3;105272-9
+GLUCPE,LB,Plasma Equivalent Glucose,C105585,LBORRESU,,,mg/dL;g/L;mmol/L
+GLUCPE,LB,Plasma Equivalent Glucose,C105585,LBSPEC,C120839,INTERSTITIAL FLUID,
+GLUCPE,LB,Plasma Equivalent Glucose,C105585,LBSTRESU,C64387,mmol/L,
+GLUCPE,LB,Plasma Equivalent Glucose,C105585,LBTEST,C163446,Plasma Equivalent Glucose,
+GLUCPE,LB,Plasma Equivalent Glucose,C105585,LBTESTCD,C163446,GLUCPE,
