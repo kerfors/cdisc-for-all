@@ -192,6 +192,46 @@ def llms_txt(root, specs, g):
            f'Machine-readable description of all of this: [catalog.ttl]({SITE}catalog.ttl) (DCAT + VoID: files, licences, checksums, linksets).', '',
            f'Pin set (dcat:version of the catalogue): {pin_set(pins)}. A release is a git tag of this pin set; the IRIs are stable only within it. '
            f'Each release has one download, the published graphs of its tag with catalog.ttl as one .tar.gz, on [GitHub releases]({REPO}/releases).', '',
+           '## Which graph and vocabulary for which task', '',
+           f'The COSMoS export is there in two shapes, with the same facts. [cosmos.ttl]({SITE}base/cosmos/cosmos.ttl), the base graph: one property per published column '
+           '(`def/cosmos/<table>#<column>`; for the Dataset Specializations `ds:vlm_group_id`, `ds:domain`, `ds:short_name`, `ds:bc_id`, `ds:sdtm_variable`, '
+           '`ds:assigned_term`, `ds:assigned_value`, `ds:value_list`, `ds:codelist`, `ds:mandatory_variable`, `ds:mandatory_value`, `ds:nsv_flag` and the others), '
+           'one node per row (a Dataset Specialization is one row per variable), the cell text unchanged, a multi-value cell one literal ("mg/dL;g/L;mmol/L"). '
+           f'[cosmos-model.ttl]({SITE}linked/cosmos-model.ttl): the same export in COSMoS\'s authored model, with COSMoS\'s own IRIs (`csdtm:`, the SDTM model: a Dataset Specialization '
+           'as one node with `csdtm:datasetSpecializationId`, `csdtm:shortName`, `csdtm:biomedicalConceptId` and `csdtm:variables` to its variable rows; `cbc:`, the BC model: '
+           '`cbc:dataElementConcepts`, `cbc:coding`), a multi-value cell one triple per part (`csdtm:valueList`).', '',
+           'Use the base properties to select or return cells as published (specimen, category, method, units, LOINC code, value lists); use the COSMoS model terms for the structure '
+           '(a Dataset Specialization and its variables, a BC and its Data Element Concepts). Do not query both for the same fact: each fact then comes back twice, and a SELECT soon '
+           'reaches the 500-row limit of the MCP server. SDTM CT (`ct:`) and NCIt (`nci:`) have one shape, the base graph. Every column property is in vocabulary.ttl with its '
+           'published column name as rdfs:label.', '',
+           f'Prefixes: the block at the top of the [cookbook README]({REPO}/tree/main/examples/cookbook). The two queries below use `ds:`; `csdtm:` is the COSMoS SDTM model:', '',
+           '```sparql',
+           'PREFIX ds:    <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#>',
+           'PREFIX csdtm: <https://www.cdisc.org/cosmos/sdtm_v1.0/>',
+           '```', '',
+           'Common tasks:', '',
+           '- Find a test by text: MCP tool `find_test`, or cookbook recipe 01.',
+           '- The Dataset Specializations of a test, with the values each sets (specimen, category, method, units, LOINC code): MCP tool `dss_summary` with the test\'s C-code, '
+           'or cookbook recipe 13. By the test code cell alone, in the base graph (the Specializations whose --TESTCD row assigns GLUC; `dss_summary` and recipe 13 also take the route '
+           'through the BC, which adds for example GLUCPE):', '',
+           '```sparql',
+           'SELECT ?vlm_group_id ?domain ?short_name WHERE {',
+           '    ?r ds:assigned_value "GLUC" ; ds:sdtm_variable ?v ; ds:domain ?domain ;',
+           '       ds:vlm_group_id ?vlm_group_id ; ds:short_name ?short_name .',
+           '    FILTER(?v = CONCAT(?domain, "TESTCD"))',
+           '} ORDER BY ?vlm_group_id',
+           '```', '',
+           '- The variables of one Dataset Specialization and their values, in the base graph (cookbook recipe 06 gives all its columns):', '',
+           '```sparql',
+           'SELECT ?sdtm_variable ?assigned_value ?value_list WHERE {',
+           '    ?r ds:vlm_group_id "GLUCPL" ; ds:sdtm_variable ?sdtm_variable .',
+           '    OPTIONAL { ?r ds:assigned_value ?assigned_value }',
+           '    OPTIONAL { ?r ds:value_list ?value_list }',
+           '} ORDER BY ?sdtm_variable',
+           '```', '',
+           '- The Dataset Specializations of a BC, in the COSMoS model graph: cookbook recipe 05 (`csdtm:biomedicalConceptId`, `csdtm:datasetSpecializationId`, `csdtm:shortName`).',
+           '- The whole neighbourhood of a test (its NCIt concept, BC, Data Element Concepts, bound CT terms and Specializations): MCP tool `test_concept`; with `compact=True` '
+           'it leaves out the NCIt ancestors, the code-CUI map rows and the NCIt definitions, and returns Turtle with the cookbook prefixes.', '',
            '## Base graphs (one per source, as published)', '']
     for src, pin in pins.items():
         ttl = root / 'base' / src / f'{src}.ttl'
@@ -217,10 +257,10 @@ def llms_txt(root, specs, g):
             f'- [Start page]({SITE}) and [example pages]({SITE}examples/pages/): the test concept graph of nine lab tests, Weight, and seven tests from the IS, EG, RE, MB and GF domains; [link map]({SITE}examples/pages/link_map.html).',
             f'- [test_concept_graph.rq]({REPO}/blob/main/examples/test_concept_graph.rq): a SPARQL CONSTRUCT from an SDTM CT test C-code to its NCIt concept, the COSMoS BC (with that concept, or of a Dataset Specialization whose --TESTCD row assigns the test), its Data Element Concepts, the bound CT terms and the Specializations. Load the base graphs, links.ttl, by-rule.ttl and cosmos-model.ttl into one store (the examples use Oxigraph).',
             f'- [test_concept.py]({REPO}/blob/main/examples/test_concept.py): runs it per C-code: `python examples/test_concept.py C105585` (needs the full requirements.txt).',
-            f'- [cdisc_for_all_mcp.py]({SITE}mcp/cdisc_for_all_mcp.py): a local MCP server (stdio) over the published graphs: find_test, test_concept, describe, sparql (read-only); run with `uv run {SITE}mcp/cdisc_for_all_mcp.py`.',
+            f'- [cdisc_for_all_mcp.py]({SITE}mcp/cdisc_for_all_mcp.py): a local MCP server (stdio) over the published graphs: find_test, test_concept, dss_summary, describe, sparql (read-only); run with `uv run {SITE}mcp/cdisc_for_all_mcp.py`.',
             f'- [Getting_Started.ipynb]({REPO}/blob/main/examples/Getting_Started.ipynb): reads catalog.ttl, loads the published graphs into Oxigraph (one named graph each, SHA-256 checked) and follows one test hop by hop, naming each link.',
             f'- Review queries, SPARQL SELECTs over the same graphs: [review_testcd_vs_bc.rq]({REPO}/blob/main/examples/review_testcd_vs_bc.rq) (Dataset Specializations whose test code has another NCIt concept than their BC, and how NCIt relates the two) and [review_unit_same_bc_specimen.rq]({REPO}/blob/main/examples/review_unit_same_bc_specimen.rq) (pairs with the same BC and specimen whose standard units differ). Their answers are not published content: a row is a place to look, not a finding of this repository.',
-            f'- [SPARQL cookbook]({REPO}/tree/main/examples/cookbook): twelve SPARQL SELECTs, one question each (find a test, its BC, the BC hierarchy, its Data Element Concepts, its Dataset Specializations and their variables, permitted values and relationships, non-standard variables, codelist terms, the codelists of a concept, an NCIt concept), each naming the links it follows, with its result in results/; it opens with the prefix block and the patterns for the percent-encoded IRIs.', '',
+            f'- [SPARQL cookbook]({REPO}/tree/main/examples/cookbook): thirteen SPARQL SELECTs, one question each (find a test, its BC, the BC hierarchy, its Data Element Concepts, its Dataset Specializations and their variables, permitted values and relationships, non-standard variables, codelist terms, the codelists of a concept, an NCIt concept, the Dataset Specializations of a test with the values they set), each naming the links it follows, with its result in results/; it opens with the prefix block and the patterns for the percent-encoded IRIs.', '',
             '## Optional', '',
             f'- [README]({REPO}#readme): rules, sources, pins, licences.',
             f'- [CHANGES]({REPO}/blob/main/CHANGES.md): every step and decision.', '']

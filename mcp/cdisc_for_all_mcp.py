@@ -10,7 +10,7 @@ included) to
 catalogue's stops the server) and loads them into Oxigraph, one named graph per dataset. Only
 published content: the sign-in sources (SDTMIG, SDTM Model) and their links are not in it.
 
-Tools: find_test, test_concept, describe, sparql. Resources: llms.txt, catalog.ttl,
+Tools: find_test, test_concept, dss_summary, describe, sparql. Resources: llms.txt, catalog.ttl,
 schema/vocabulary.ttl, schema/links.yaml. Every answer is triples or cells of the graphs,
 as published; nothing is added.
 
@@ -25,12 +25,37 @@ from pathlib import Path
 
 from mcp.server.mcpserver import MCPServer
 from mcp.server.mcpserver.exceptions import ToolError
-from pyoxigraph import NamedNode, QueryBoolean, QuerySolutions, RdfFormat, Store
+from pyoxigraph import NamedNode, QueryBoolean, QuerySolutions, RdfFormat, Store, serialize
 
 SITE = 'https://kerfors.github.io/cdisc-for-all/'
 DATA = Path.home() / 'cdisc-for-all-data'
 CT = 'https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#'
 MAX_ROWS = 500
+NCIT = 'http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#'
+NCIT_PARENTS = 'https://kerfors.github.io/cdisc-for-all/link/ncit-flat/Thesaurus#parents'
+NCIT_DEFINITION = 'https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#definition'
+CUI_ROW = 'https://kerfors.github.io/cdisc-for-all/id/nci-code-cui-map/'
+CUI_CODE = 'https://kerfors.github.io/cdisc-for-all/link/nci-code-cui-map/nci_code_cui_map#code'
+# The prefix block of the SPARQL cookbook (examples/cookbook/README.md), and ncit: for NCI's own IRIs.
+PREFIXES = {
+    'ct': 'https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#',
+    'ctl': 'https://kerfors.github.io/cdisc-for-all/link/sdtm-ct/SDTM%20Terminology#',
+    'nci': 'https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#',
+    'ncil': 'https://kerfors.github.io/cdisc-for-all/link/ncit-flat/Thesaurus#',
+    'bc': 'https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#',
+    'bcl': 'https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_latest#',
+    'bch': 'https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#',
+    'bchl': 'https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_hierarchy_latest#',
+    'ds': 'https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#',
+    'dsl': 'https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_sdtm_dataset_specializations_latest#',
+    'dsr': 'https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#',
+    'cui': 'https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map/nci_code_cui_map#',
+    'cuil': 'https://kerfors.github.io/cdisc-for-all/link/nci-code-cui-map/nci_code_cui_map#',
+    'nsv': 'https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#',
+    'cbc': 'https://www.cdisc.org/cosmos/biomedical_concept_v1.0',
+    'csdtm': 'https://www.cdisc.org/cosmos/sdtm_v1.0/',
+    'ncit': NCIT,
+}
 
 CATALOG_QUERY = '''
 PREFIX dcat: <http://www.w3.org/ns/dcat#>
@@ -122,11 +147,15 @@ SELECT ?code ?codelist_name ?submission_value ?nci_preferred_term ?row WHERE {{
 
 
 @server.tool()
-def test_concept(code: str) -> str:
+def test_concept(code: str, compact: bool = False) -> str:
     """The test concept graph of an SDTM CT test term, by its C-code (e.g. C105585, Glucose): the test
     terms and their NCIt concept with ancestors; the COSMoS BC with that concept, and the BC of a Dataset
     Specialization whose --TESTCD row assigns the test, with their parents and Data Element Concepts; the CT terms Dataset Specializations bind to them; the Specializations. N-Triples,
-    every triple as in the graphs (examples/test_concept_graph.rq)."""
+    every triple as in the graphs (examples/test_concept_graph.rq).
+    compact=True leaves out the NCIt ancestors (the NCIt concepts reached only by the link ncit
+    concept to parent, and that link), the NCI code-CUI map rows and the NCIt definition cells, and
+    returns the remaining triples as Turtle with the cookbook prefixes. For the specimen, units
+    and LOINC of each Specialization, use dss_summary."""
     if not re.fullmatch(r'C\d+', code):
         raise ToolError(f'{code!r} is not a C-code')
     if not bool(query(f'ASK {{ ?t <{CT}Code> "{code}" ; <{CT}Codelist%20Code> ?cl }}')):
@@ -135,7 +164,35 @@ def test_concept(code: str) -> str:
     rq, n = re.subn(r'VALUES \?code \{ "C\d+" \}', f'VALUES ?code {{ "{code}" }}', rq)
     if n != 1:
         raise ToolError('test_concept_graph.rq: expected one line VALUES ?code { "C..." }')
-    return ntriples(query(rq))
+    triples = list(query(rq))
+    if not compact:
+        return ntriples(triples)
+    direct = {t.object.value for t in triples
+              if t.object.value.startswith(NCIT) and t.predicate.value not in (NCIT_PARENTS, CUI_CODE)}
+    kept = [t for t in triples
+            if not (t.subject.value.startswith(NCIT) and t.subject.value not in direct)
+            and not t.subject.value.startswith(CUI_ROW)
+            and t.predicate.value not in (NCIT_PARENTS, NCIT_DEFINITION)]
+    return serialize(sorted(kept, key=str), format=RdfFormat.TURTLE, prefixes=PREFIXES).decode('utf-8')
+
+
+@server.tool()
+def dss_summary(code: str) -> str:
+    """The Dataset Specializations of an SDTM CT test term, by its C-code (e.g. C105585, Glucose): one
+    row per Specialization and variable that carries a value (assigned_term, assigned_value or
+    value_list), with vlm_group_id, domain, short_name and bc_id; the cells as published in the
+    COSMoS export. Specimen, category, method, units, LOINC code and the like are there under the
+    domain's own variable names (LBSPEC, LBORRESU, LBLOINC, ...). The Specializations are those of
+    test_concept. Tab-separated rows (examples/cookbook/13_dataset_specializations_of_test.rq)."""
+    if not re.fullmatch(r'C\d+', code):
+        raise ToolError(f'{code!r} is not a C-code')
+    if not bool(query(f'ASK {{ ?t <{CT}Code> "{code}" ; <{CT}Codelist%20Code> ?cl }}')):
+        raise ToolError(f'{code}: no SDTM CT term row has this Code')
+    rq = fetch(SITE + 'examples/cookbook/13_dataset_specializations_of_test.rq').decode('utf-8')
+    rq, n = re.subn(r'VALUES \?code \{ "C\d+" \}', f'VALUES ?code {{ "{code}" }}', rq)
+    if n != 1:
+        raise ToolError('13_dataset_specializations_of_test.rq: expected one line VALUES ?code { "C..." }')
+    return table(query(rq))
 
 
 @server.tool()
