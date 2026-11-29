@@ -1,0 +1,69 @@
+vlm_group_id,domain,short_name,bc_id,sdtm_variable,assigned_term,assigned_value,value_list
+GLUCBLD,LB,Glucose Concentration in Blood,C105585,LBCAT,,CHEMISTRY,
+GLUCBLD,LB,Glucose Concentration in Blood,C105585,LBFAST,,,N;Y
+GLUCBLD,LB,Glucose Concentration in Blood,C105585,LBLOINC,,,2339-0;15074-8
+GLUCBLD,LB,Glucose Concentration in Blood,C105585,LBORRESU,,,mg/dL;mmol/L
+GLUCBLD,LB,Glucose Concentration in Blood,C105585,LBSPEC,C12434,BLOOD,
+GLUCBLD,LB,Glucose Concentration in Blood,C105585,LBSTRESU,C64387,mmol/L,
+GLUCBLD,LB,Glucose Concentration in Blood,C105585,LBTEST,C105585,Glucose,
+GLUCBLD,LB,Glucose Concentration in Blood,C105585,LBTESTCD,C105585,GLUC,
+GLUCPE,LB,Plasma Equivalent Glucose,C105585,LBCAT,,CHEMISTRY,
+GLUCPE,LB,Plasma Equivalent Glucose,C105585,LBFAST,,,N;Y
+GLUCPE,LB,Plasma Equivalent Glucose,C105585,LBLOINC,,,99504-3;105272-9
+GLUCPE,LB,Plasma Equivalent Glucose,C105585,LBORRESU,,,mg/dL;g/L;mmol/L
+GLUCPE,LB,Plasma Equivalent Glucose,C105585,LBSPEC,C120839,INTERSTITIAL FLUID,
+GLUCPE,LB,Plasma Equivalent Glucose,C105585,LBSTRESU,C64387,mmol/L,
+GLUCPE,LB,Plasma Equivalent Glucose,C105585,LBTEST,C163446,Plasma Equivalent Glucose,
+GLUCPE,LB,Plasma Equivalent Glucose,C105585,LBTESTCD,C163446,GLUCPE,
+GLUCPL,LB,Glucose Concentration in Plasma,C105585,LBCAT,,CHEMISTRY,
+GLUCPL,LB,Glucose Concentration in Plasma,C105585,LBFAST,,,N;Y
+GLUCPL,LB,Glucose Concentration in Plasma,C105585,LBORRESU,,,mg/dL;g/L;mmol/L
+GLUCPL,LB,Glucose Concentration in Plasma,C105585,LBSPEC,C13356,PLASMA,
+GLUCPL,LB,Glucose Concentration in Plasma,C105585,LBSTRESU,C64387,mmol/L,
+GLUCPL,LB,Glucose Concentration in Plasma,C105585,LBTEST,C105585,Glucose,
+GLUCPL,LB,Glucose Concentration in Plasma,C105585,LBTESTCD,C105585,GLUC,
+GLUCSER,LB,Glucose Concentration in Serum,C105585,LBCAT,,CHEMISTRY,
+GLUCSER,LB,Glucose Concentration in Serum,C105585,LBFAST,,,N;Y
+GLUCSER,LB,Glucose Concentration in Serum,C105585,LBORRESU,,,mg/dL;g/L;mmol/L
+GLUCSER,LB,Glucose Concentration in Serum,C105585,LBSPEC,C13325,SERUM,
+GLUCSER,LB,Glucose Concentration in Serum,C105585,LBSTRESU,C64387,mmol/L,
+GLUCSER,LB,Glucose Concentration in Serum,C105585,LBTEST,C105585,Glucose,
+GLUCSER,LB,Glucose Concentration in Serum,C105585,LBTESTCD,C105585,GLUC,
+GLUCSERPL,LB,Glucose Concentration in Serum or Plasma,C105585,LBCAT,,CHEMISTRY,
+GLUCSERPL,LB,Glucose Concentration in Serum or Plasma,C105585,LBFAST,,,N;Y
+GLUCSERPL,LB,Glucose Concentration in Serum or Plasma,C105585,LBLOINC,,,14749-6;2345-7
+GLUCSERPL,LB,Glucose Concentration in Serum or Plasma,C105585,LBORRESU,,,mg/dL;g/L;mmol/L
+GLUCSERPL,LB,Glucose Concentration in Serum or Plasma,C105585,LBSPEC,C105706,SERUM OR PLASMA,
+GLUCSERPL,LB,Glucose Concentration in Serum or Plasma,C105585,LBSTRESU,C64387,mmol/L,
+GLUCSERPL,LB,Glucose Concentration in Serum or Plasma,C105585,LBTEST,C105585,Glucose,
+GLUCSERPL,LB,Glucose Concentration in Serum or Plasma,C105585,LBTESTCD,C105585,GLUC,
+GLUCSERPLMT,LB,Glucose Concentration in Serum or Plasma Meal Tolerance Test,C105585,LBCAT,,CHEMISTRY,
+GLUCSERPLMT,LB,Glucose Concentration in Serum or Plasma Meal Tolerance Test,C105585,LBFAST,,,N;Y
+GLUCSERPLMT,LB,Glucose Concentration in Serum or Plasma Meal Tolerance Test,C105585,LBORRESU,,,pmol/L;nmol/L;ng/dL;ug/L
+GLUCSERPLMT,LB,Glucose Concentration in Serum or Plasma Meal Tolerance Test,C105585,LBSCAT,,MEAL TOLERANCE,
+GLUCSERPLMT,LB,Glucose Concentration in Serum or Plasma Meal Tolerance Test,C105585,LBSPEC,C105706,SERUM OR PLASMA,
+GLUCSERPLMT,LB,Glucose Concentration in Serum or Plasma Meal Tolerance Test,C105585,LBSTRESU,C67434,pmol/L,
+GLUCSERPLMT,LB,Glucose Concentration in Serum or Plasma Meal Tolerance Test,C105585,LBTEST,C105585,Glucose,
+GLUCSERPLMT,LB,Glucose Concentration in Serum or Plasma Meal Tolerance Test,C105585,LBTESTCD,C105585,GLUC,
+GLUCSERPLMT,LB,Glucose Concentration in Serum or Plasma Meal Tolerance Test,C105585,LBTPTREF,,MEAL ADMINISTRATION,
+GLUCUA,LB,Glucose Presence in Urine by Test Strip,C105585,LBCAT,,URINALYSIS,
+GLUCUA,LB,Glucose Presence in Urine by Test Strip,C105585,LBFAST,,,N;Y
+GLUCUA,LB,Glucose Presence in Urine by Test Strip,C105585,LBLOINC,,25428-4,
+GLUCUA,LB,Glucose Presence in Urine by Test Strip,C105585,LBMETHOD,C50322,TEST STRIP,
+GLUCUA,LB,Glucose Presence in Urine by Test Strip,C105585,LBSPEC,C13283,URINE,
+GLUCUA,LB,Glucose Presence in Urine by Test Strip,C105585,LBTEST,C105585,Glucose,
+GLUCUA,LB,Glucose Presence in Urine by Test Strip,C105585,LBTESTCD,C105585,GLUC,
+GLUCURIN,LB,Glucose Concentration in Urine,C105585,LBCAT,,URINALYSIS,
+GLUCURIN,LB,Glucose Concentration in Urine,C105585,LBFAST,,,N;Y
+GLUCURIN,LB,Glucose Concentration in Urine,C105585,LBLOINC,,,15076-3;2350-7
+GLUCURIN,LB,Glucose Concentration in Urine,C105585,LBORRESU,,,mg/dL;mmol/L;umol/L
+GLUCURIN,LB,Glucose Concentration in Urine,C105585,LBSPEC,C13283,URINE,
+GLUCURIN,LB,Glucose Concentration in Urine,C105585,LBSTRESU,C64387,mmol/L,
+GLUCURIN,LB,Glucose Concentration in Urine,C105585,LBTEST,C105585,Glucose,
+GLUCURIN,LB,Glucose Concentration in Urine,C105585,LBTESTCD,C105585,GLUC,
+GLUCURINPRES,LB,Glucose Presence in Urine,C105585,LBCAT,,URINALYSIS,
+GLUCURINPRES,LB,Glucose Presence in Urine,C105585,LBFAST,,,N;Y
+GLUCURINPRES,LB,Glucose Presence in Urine,C105585,LBLOINC,,2349-9,
+GLUCURINPRES,LB,Glucose Presence in Urine,C105585,LBSPEC,C13283,URINE,
+GLUCURINPRES,LB,Glucose Presence in Urine,C105585,LBTEST,C105585,Glucose,
+GLUCURINPRES,LB,Glucose Presence in Urine,C105585,LBTESTCD,C105585,GLUC,
