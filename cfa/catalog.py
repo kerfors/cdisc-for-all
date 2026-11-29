@@ -212,8 +212,8 @@ def llms_txt(root, specs, g):
            'Common tasks:', '',
            '- Find a test by text: MCP tool `find_test`, or cookbook recipe 01.',
            '- The Dataset Specializations of a test, with the values each sets (specimen, category, method, units, LOINC code): MCP tool `dss_summary` with the test\'s C-code, '
-           'or cookbook recipe 13. By the test code cell alone, in the base graph (the Specializations whose --TESTCD row assigns GLUC; `dss_summary` and recipe 13 also take the route '
-           'through the BC, which adds for example GLUCPE):', '',
+           'or cookbook recipe 14: the Specializations whose --TESTCD row assigns the test. `dss_summary` with `by="bc"`, or recipe 13, also takes the route '
+           'through the BC, which adds for example GLUCPE to GLUC. By the test code cell alone, in the base graph (the Specializations whose --TESTCD row assigns GLUC):', '',
            '```sparql',
            'SELECT ?vlm_group_id ?domain ?short_name WHERE {',
            '    ?r ds:assigned_value "GLUC" ; ds:sdtm_variable ?v ; ds:domain ?domain ;',
@@ -231,7 +231,7 @@ def llms_txt(root, specs, g):
            '```', '',
            '- The Dataset Specializations of a BC, in the COSMoS model graph: cookbook recipe 05 (`csdtm:biomedicalConceptId`, `csdtm:datasetSpecializationId`, `csdtm:shortName`).',
            '- The whole neighbourhood of a test (its NCIt concept, BC, Data Element Concepts, bound CT terms and Specializations): MCP tool `test_concept`; with `compact=True` '
-           'it leaves out the NCIt ancestors, the code-CUI map rows and the NCIt definitions, and returns Turtle with the cookbook prefixes.', '',
+           'it leaves out the NCIt ancestors, the code-CUI map rows and the NCIt definitions, and returns Turtle with the cookbook prefixes. For mapping work, `dss_summary` is smaller.', '',
            '## Base graphs (one per source, as published)', '']
     for src, pin in pins.items():
         ttl = root / 'base' / src / f'{src}.ttl'
@@ -260,7 +260,7 @@ def llms_txt(root, specs, g):
             f'- [cdisc_for_all_mcp.py]({SITE}mcp/cdisc_for_all_mcp.py): a local MCP server (stdio) over the published graphs: find_test, test_concept, dss_summary, describe, sparql (read-only); run with `uv run {SITE}mcp/cdisc_for_all_mcp.py`.',
             f'- [Getting_Started.ipynb]({REPO}/blob/main/examples/Getting_Started.ipynb): reads catalog.ttl, loads the published graphs into Oxigraph (one named graph each, SHA-256 checked) and follows one test hop by hop, naming each link.',
             f'- Review queries, SPARQL SELECTs over the same graphs: [review_testcd_vs_bc.rq]({REPO}/blob/main/examples/review_testcd_vs_bc.rq) (Dataset Specializations whose test code has another NCIt concept than their BC, and how NCIt relates the two) and [review_unit_same_bc_specimen.rq]({REPO}/blob/main/examples/review_unit_same_bc_specimen.rq) (pairs with the same BC and specimen whose standard units differ). Their answers are not published content: a row is a place to look, not a finding of this repository.',
-            f'- [SPARQL cookbook]({REPO}/tree/main/examples/cookbook): thirteen SPARQL SELECTs, one question each (find a test, its BC, the BC hierarchy, its Data Element Concepts, its Dataset Specializations and their variables, permitted values and relationships, non-standard variables, codelist terms, the codelists of a concept, an NCIt concept, the Dataset Specializations of a test with the values they set), each naming the links it follows, with its result in results/; it opens with the prefix block and the patterns for the percent-encoded IRIs.', '',
+            f'- [SPARQL cookbook]({REPO}/tree/main/examples/cookbook): fourteen SPARQL SELECTs, one question each (find a test, its BC, the BC hierarchy, its Data Element Concepts, its Dataset Specializations and their variables, permitted values and relationships, non-standard variables, codelist terms, the codelists of a concept, an NCIt concept, the Dataset Specializations of a test with the values they set, by the BC or by the test code), each naming the links it follows, with its result in results/; it opens with the prefix block and the patterns for the percent-encoded IRIs.', '',
             '## Optional', '',
             f'- [README]({REPO}#readme): rules, sources, pins, licences.',
             f'- [CHANGES]({REPO}/blob/main/CHANGES.md): every step and decision.', '']

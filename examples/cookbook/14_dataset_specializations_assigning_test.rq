@@ -1,0 +1,55 @@
+# 14. Which Dataset Specializations assign a test, and what values do they set?
+#
+# For an SDTM CT test term, by its C-code: every Dataset Specialization whose --TESTCD row
+# (sdtm_variable is the domain followed by TESTCD) has that term as its assigned term, with the
+# variables that carry a value (an assigned term, an assigned value or a value list), one row
+# per Specialization and variable, as published in the COSMoS export. Recipe 13 also takes the
+# route through the BC and gives every Specialization of the test's BC; this recipe gives only
+# the Specializations that assign the test itself (for C163446, GLUCPE: only GLUCPE, while its
+# BC, C105585, has ten). The columns are those of recipe 13.
+#
+# Parameter: the C-code of the test (the Code column of SDTM CT), in the VALUES line.
+# Example: C163446 (GLUCPE, Glucose, Plasma Equivalent).
+# Links followed: cosmos dataset specialization to assigned term.
+
+PREFIX ct:    <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#>
+PREFIX ctl:   <https://kerfors.github.io/cdisc-for-all/link/sdtm-ct/SDTM%20Terminology#>
+PREFIX nci:   <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#>
+PREFIX ncil:  <https://kerfors.github.io/cdisc-for-all/link/ncit-flat/Thesaurus#>
+PREFIX bc:    <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#>
+PREFIX bcl:   <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_latest#>
+PREFIX bch:   <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#>
+PREFIX bchl:  <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_hierarchy_latest#>
+PREFIX ds:    <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#>
+PREFIX dsl:   <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_sdtm_dataset_specializations_latest#>
+PREFIX dsr:   <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#>
+PREFIX cui:   <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map/nci_code_cui_map#>
+PREFIX cuil:  <https://kerfors.github.io/cdisc-for-all/link/nci-code-cui-map/nci_code_cui_map#>
+PREFIX nsv:   <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#>
+PREFIX cbc:   <https://www.cdisc.org/cosmos/biomedical_concept_v1.0>
+PREFIX csdtm: <https://www.cdisc.org/cosmos/sdtm_v1.0/>
+
+SELECT ?vlm_group_id ?domain ?short_name ?bc_id ?sdtm_variable ?assigned_term ?assigned_value ?value_list
+WHERE {
+    {
+        SELECT DISTINCT ?vlm_group_id WHERE {
+            VALUES ?code { "C163446" }
+            ?start ct:Code ?code .
+            ?tr dsl:assigned_term ?start ;
+                ds:domain ?tr_domain ;
+                ds:sdtm_variable ?tr_variable ;
+                ds:vlm_group_id ?vlm_group_id .
+            FILTER(?tr_variable = CONCAT(?tr_domain, "TESTCD"))
+        }
+    }
+    ?r ds:vlm_group_id ?vlm_group_id ;
+       ds:domain ?domain ;
+       ds:short_name ?short_name ;
+       ds:bc_id ?bc_id ;
+       ds:sdtm_variable ?sdtm_variable .
+    OPTIONAL { ?r ds:assigned_term ?assigned_term }
+    OPTIONAL { ?r ds:assigned_value ?assigned_value }
+    OPTIONAL { ?r ds:value_list ?value_list }
+    FILTER(BOUND(?assigned_term) || BOUND(?assigned_value) || BOUND(?value_list))
+}
+ORDER BY ?domain ?vlm_group_id ?sdtm_variable

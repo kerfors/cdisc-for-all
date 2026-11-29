@@ -22,6 +22,7 @@ import re
 import sys
 import urllib.request
 from pathlib import Path
+from typing import Literal
 
 from mcp.server.mcpserver import MCPServer
 from mcp.server.mcpserver.exceptions import ToolError
@@ -154,8 +155,9 @@ def test_concept(code: str, compact: bool = False) -> str:
     every triple as in the graphs (examples/test_concept_graph.rq).
     compact=True leaves out the NCIt ancestors (the NCIt concepts reached only by the link ncit
     concept to parent, and that link), the NCI code-CUI map rows and the NCIt definition cells, and
-    returns the remaining triples as Turtle with the cookbook prefixes. For the specimen, units
-    and LOINC of each Specialization, use dss_summary."""
+    returns the remaining triples as Turtle with the cookbook prefixes. For mapping work (which
+    Specializations implement a test, with the specimen, units and LOINC of each), use
+    dss_summary first: it is smaller."""
     if not re.fullmatch(r'C\d+', code):
         raise ToolError(f'{code!r} is not a C-code')
     if not bool(query(f'ASK {{ ?t <{CT}Code> "{code}" ; <{CT}Codelist%20Code> ?cl }}')):
@@ -177,21 +179,28 @@ def test_concept(code: str, compact: bool = False) -> str:
 
 
 @server.tool()
-def dss_summary(code: str) -> str:
+def dss_summary(code: str, by: Literal['test', 'bc'] = 'test') -> str:
     """The Dataset Specializations of an SDTM CT test term, by its C-code (e.g. C105585, Glucose): one
     row per Specialization and variable that carries a value (assigned_term, assigned_value or
     value_list), with vlm_group_id, domain, short_name and bc_id; the cells as published in the
     COSMoS export. Specimen, category, method, units, LOINC code and the like are there under the
-    domain's own variable names (LBSPEC, LBORRESU, LBLOINC, ...). The Specializations are those of
-    test_concept. Tab-separated rows (examples/cookbook/13_dataset_specializations_of_test.rq)."""
+    domain's own variable names (LBSPEC, LBORRESU, LBLOINC, ...).
+    by='test' (default) gives the Specializations whose --TESTCD row has the test as its assigned
+    term: the ones that implement this test code
+    (examples/cookbook/14_dataset_specializations_assigning_test.rq). by='bc' gives the
+    Specializations of test_concept, which also takes the route through the test's BC and so adds
+    the Specializations of other tests with the same BC
+    (examples/cookbook/13_dataset_specializations_of_test.rq). Tab-separated rows."""
     if not re.fullmatch(r'C\d+', code):
         raise ToolError(f'{code!r} is not a C-code')
     if not bool(query(f'ASK {{ ?t <{CT}Code> "{code}" ; <{CT}Codelist%20Code> ?cl }}')):
         raise ToolError(f'{code}: no SDTM CT term row has this Code')
-    rq = fetch(SITE + 'examples/cookbook/13_dataset_specializations_of_test.rq').decode('utf-8')
+    name = {'test': '14_dataset_specializations_assigning_test.rq',
+            'bc': '13_dataset_specializations_of_test.rq'}[by]
+    rq = fetch(SITE + 'examples/cookbook/' + name).decode('utf-8')
     rq, n = re.subn(r'VALUES \?code \{ "C\d+" \}', f'VALUES ?code {{ "{code}" }}', rq)
     if n != 1:
-        raise ToolError('13_dataset_specializations_of_test.rq: expected one line VALUES ?code { "C..." }')
+        raise ToolError(f'{name}: expected one line VALUES ?code {{ "C..." }}')
     return table(query(rq))
 
 
