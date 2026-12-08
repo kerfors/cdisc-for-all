@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>__TITLE__</title>
+<link rel="alternate" type="application/n-triples" href="__NT__">
 <style>
 :root {
   --bg: #ffffff; --fg: #1d1d1f; --muted: #6e6e73; --line: #d2d2d7; --panel: #f5f5f7;
@@ -70,15 +71,17 @@ table.decs th { color: var(--muted); font-weight: 600; }
 <h2 style="margin-top:8px" id="spech">Specializations (COSMoS Dataset Specializations)</h2>
 <p class="note" id="chipnote"></p>
 <div id="chips"></div>
+<noscript>__SPECS__</noscript>
 <div class="wrap">
   <div class="diagram"><svg id="g"></svg></div>
   <div class="panel" id="panel"><p class="note">Click a box or a line.</p></div>
 </div>
 <h2 id="dech">Overview: the Data Element Concepts</h2>
 <div style="overflow-x:auto" id="decwrap">
-<table class="decs" id="decs"><thead><tr><th>DEC</th><th>dec_id</th><th>data_type</th><th>example_set (BC)</th><th>CT terms bound by Dataset Specializations</th></tr></thead><tbody></tbody></table>
+<table class="decs" id="decs"><thead><tr><th>DEC</th><th>dec_id</th><th>data_type</th><th>example_set (BC)</th><th>CT terms bound by Dataset Specializations</th></tr></thead><tbody>__DECS__</tbody></table>
 </div>
 <p class="note">The NCIt ancestors and the NCI code-CUI rows are in the graph but not drawn: click an NCIt box to see them. The Dataset Specialization rows are not drawn either: a line from a DEC to a value stands for the rows that carry both; click it to see them.</p>
+<p class="note">The graph of this page as N-Triples: <a href="__NT__">__NT__</a>.</p>
 </main>
 <script>
 const DATA = __DATA__;
@@ -194,8 +197,6 @@ function showSpecialization(i, button) {
 }
 panel.addEventListener('click', ev => { const a = ev.target.closest('a.nav'); if (a) showNode(a.dataset.id); });
 svg.addEventListener('click', () => { highlight(null, null); document.querySelectorAll('.chip').forEach(c => c.classList.remove('on')); });
-const tbody = document.querySelector('#decs tbody');
-DATA.decs.forEach(r => { const tr = document.createElement('tr'); tr.innerHTML = r.map(c => `<td>${esc(c)}</td>`).join(''); tbody.appendChild(tr); });
 </script>
 </body>
 </html>

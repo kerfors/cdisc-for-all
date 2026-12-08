@@ -182,7 +182,17 @@ def write_page(triples, path, title, links_yaml, group_dec='C70713'):
         shown = {'BC and DECs': 'concept, BC and DECs', 'BC, no DECs': 'concept and BC', 'test and concept, no BC': 'concept'}[data['level']]
         title = f"The test {data['nodes'][data['columns'][0][2][0]]['label']}: {shown}"
     data['title'] = title
+    # the DEC overview and the Specializations also as plain HTML, for a reader without JavaScript
+    decs = ''.join('<tr>' + ''.join(f'<td>{escape(c)}</td>' for c in r) + '</tr>' for r in data['decs'])
+    specs = ''
+    if data['specializations']:
+        specs = '<table class="decs"><thead><tr><th>vlm_group_id</th><th>short_name</th><th>DEC: bound CT term</th></tr></thead><tbody>' + ''.join(
+            f"<tr><td>{escape(v['vlm_group_id'] or '')}</td><td>{escape(v['short_name'] or '')}</td><td>"
+            + '; '.join(escape(f"{data['nodes'][d]['label']}: {data['nodes'][t]['label']}") for d, t in v['pairs']) + '</td></tr>'
+            for v in data['specializations']) + '</tbody></table>'
     template = (Path(__file__).parent / 'graph_page.html').read_text(encoding='utf-8')
-    html = template.replace('__TITLE__', escape(title)).replace('__DATA__', json.dumps(data, ensure_ascii=False).replace('</', '<\\/'))
+    html = (template.replace('__TITLE__', escape(title)).replace('__DECS__', decs).replace('__SPECS__', specs)
+            .replace('__NT__', escape(Path(path).with_suffix('.nt').name))
+            .replace('__DATA__', json.dumps(data, ensure_ascii=False).replace('</', '<\\/')))
     Path(path).write_text(html, encoding='utf-8')
     return data
