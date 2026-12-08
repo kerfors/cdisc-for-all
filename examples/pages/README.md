@@ -1,6 +1,6 @@
 # Test concept pages — examples
 
-Pages written by `examples/test_concept.py` from the published graphs, one per SDTM CT test C-code: ten lab tests, Weight, and seven tests from the IS, EG, RE, MB and GF domains. Each is one self-contained HTML file: open it in a browser, or on GitHub Pages: https://kerfors.github.io/cdisc-for-all/examples/pages/ Every value on a page is a triple of the graphs; the page adds nothing.
+Pages written by `examples/test_concept.py` from the published graphs, one per SDTM CT test C-code: ten lab tests, Weight, and seven tests from the IS, EG, RE, MB and GF domains. Each is one self-contained HTML file: open it in a browser, or on GitHub Pages: https://kerfors.github.io/cdisc-for-all/examples/pages/ Every value on a page is a triple of the graphs; the page adds nothing. Next to each page is its graph as N-Triples (`test_concept_<code>.nt`, the result of the query), and the DEC overview and the Specializations are also in the page as plain HTML, for a reader without JavaScript.
 
 Rebuild them (results equal while the graphs are unchanged):
 

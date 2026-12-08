@@ -329,3 +329,11 @@ Kerstin, after feedback on the HbA1c page: the Specialization of HBA1C (the exis
 **Code.** `cfa/catalog.py`: the line on the example pages in `llms.txt` counts ten lab tests.
 
 **Content.** `examples/pages/`: the page for HBA1CHGB (C111207), written by `test_concept.py` like the others; the rebuild command and the table in the pages README. `index.html`: the page in the list of example tests. README and `llms.txt` (regenerated; `catalog.ttl` unchanged): ten lab tests.
+
+## Test concept pages without JavaScript (2026-12-08)
+
+Kerstin, after feedback that a plain fetch of a page (an AI agent, a search engine) gets only the title, the legend and empty table headers: the tables as plain HTML, and the page's graph next to it.
+
+**Code.** `examples/graph_page.py` and `graph_page.html`: the DEC overview is written into the page as HTML rows (the script no longer fills it); the Specializations, with the DEC and CT term pairs each binds, are written as a table inside `<noscript>`; the page links to its N-Triples file (`<link rel="alternate">` and a line under the overview). Nothing new is shown: the same values as before.
+
+**Content.** The 18 example pages rebuilt; the N-Triples file of each, as `test_concept.py` writes it, published next to it in `examples/pages/`. The pages README says so.
