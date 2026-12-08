@@ -321,3 +321,11 @@ Kerstin, after a second AI mapping session: `dss_summary` for GLUCPE returned ev
 **Code.** `examples/cookbook/14_dataset_specializations_assigning_test.rq`: the Dataset Specializations whose --TESTCD row (the domain followed by TESTCD) has the test as its assigned term (the published key), with the columns of recipe 13; the same for every domain. `mcp/cdisc_for_all_mcp.py`: `dss_summary` takes `by`: `test` (the default) runs recipe 14, `bc` runs recipe 13 as before. The `test_concept` description points to `dss_summary` for mapping work. `cfa.catalog`: `llms.txt` names recipe 14 and `by="bc"`, and fourteen recipes.
 
 **Content.** `llms.txt` regenerated (`catalog.ttl` unchanged). The result of recipe 14 in `examples/cookbook/results/`. README and the cookbook README: recipe 14 and the parameter.
+
+## Example page: HBA1CHGB (2026-12-08)
+
+Kerstin, after feedback on the HbA1c page: the Specialization of HBA1C (the existing page) has the unit g/dL; HBA1CHGB, Hemoglobin A1C to Hemoglobin Ratio, has % and mmol/mol and had no page. Their BCs have the same parent, Hemoglobin Measurement.
+
+**Code.** `cfa/catalog.py`: the line on the example pages in `llms.txt` counts ten lab tests.
+
+**Content.** `examples/pages/`: the page for HBA1CHGB (C111207), written by `test_concept.py` like the others; the rebuild command and the table in the pages README. `index.html`: the page in the list of example tests. README and `llms.txt` (regenerated; `catalog.ttl` unchanged): ten lab tests.
