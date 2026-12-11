@@ -124,6 +124,8 @@ Not built yet, in no fixed order. The last two are described in detail in [PLANN
 - **Codes for COSMoS Result Scale and Result Data Type**: COSMoS publishes both as words only; asked of CDISC as BCD-98. Possible: a link by rule from Result Scale to SDTM CT C177910. Details in [PLANNED.md](PLANNED.md#1-cosmos-result-scale-and-result-data-type-words-not-codes).
 - **Instrument membership**: which instrument (QSCAT, FTCAT, CCCAT) an item belongs to, by the test-code codelist named after the instrument. Needs a wider SDTM CT scope rule; raised with CDISC as BCD-91. Details in [PLANNED.md](PLANNED.md#2-instrument-membership).
 
+Further out, not planned: [IDEAS.md](IDEAS.md) (a QUDT unit layer).
+
 Questions and comments: [GitHub issues](https://github.com/kerfors/cdisc-for-all/issues).
 
 ## Content and licences
