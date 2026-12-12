@@ -11,7 +11,7 @@
   "base/nci-code-cui-map/nci-code-cui-map.ttl": "2bb377b7b4046b66cd6f68b69e72d427146a8181892669f916cc1c68524837b4"
  },
  "schema": {
-  "schema/links.yaml": "6aaccc255b74d13d0a9fd5eccd8de3fe4a0cd42d27c472cf171c0950077db4b4",
+  "schema/links.yaml": "543dc34bd975795f09e7065c013c8cce81577c6c4815eddfcf5e5fd1ead65471",
   "schema/shacl/links.shacl.ttl": "5f1fcff7b1082f80235901d2230bb74d9a954fbb35d00f4170d591df7fe4db2e"
  },
  "link_graphs": {
@@ -44,12 +44,12 @@
   "by-rule": {
    "file": "by-rule.sssom.tsv",
    "rows": 33,
-   "sha256": "28bffe1636dde48bab598c51ec90c1ec3395fba3614afb44b5cb9c3817afd829"
+   "sha256": "ae766e36e832b8e59949f759bfe6f803a6b6c4b1daaf21aef4640de51dcb7c0c"
   },
   "by-rule-signin": {
    "file": "by-rule-signin.sssom.tsv",
    "rows": 2119,
-   "sha256": "8203a89f1aa2794c700e227bc1ade5ae3e04c8b22d47a5936e3060dc54a014bc"
+   "sha256": "ace236e93e75ce45e0a1e70da83d0600c54a9c7ba65c471d73123cc7c08d29b3"
   }
  },
  "link_check_graphs": {

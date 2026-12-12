@@ -343,3 +343,11 @@ Kerstin, after feedback that a plain fetch of a page (an AI agent, a search engi
 Kerstin, after Dean Allemang's advice that CDISC publishes keys but not what links mean: a link's description names its two ends and its key or rule, and nothing more. A schema review found that the base modules and the COSMoS model mapping carry only publisher text; the link descriptions in `schema/links.yaml` were the exception.
 
 **Content.** `schema/links.yaml`: seven texts reworded so they state only the ends and the rule: the SDTMIG-to-Model link no longer calls the IG variable an instance of the Model variable; the links tried after an earlier link say "has no link to" instead of stating what the variable is not; the two CD links describe the row they reach by the rule, with the SDTMIG 4.2.1 quote kept in the rule; the [RETIRED] flag and the fragment link's reason for not reporting no longer read meaning into the source. Regenerated from it: `schema/vocabulary.ttl` (checks/00_Schema), `catalog.ttl` and `llms.txt` (linked/Make_Catalog), `examples/pages/link_map.html` (examples/link_map.py). Link names, link IRIs, link graphs and Link_Check are unchanged.
+
+## SSSOM: one neutral predicate (2026-12-12)
+
+Kerstin, after Dean Allemang's advice not to use SKOS predicates where CDISC does not imply their meaning: the links by a general-name rule are written to SSSOM with one predicate of the project, "matched by stated rule", which claims only that the two rows meet the rule of the link.
+
+**Code.** `cfa/sssom.py`: every row has the predicate `cfa_links:matchedByStatedRule` (`https://kerfors.github.io/cdisc-for-all/def/links#`) and the predicate_label "matched by stated rule", in place of skos:exactMatch and skos:broadMatch; mapping_justification stays semapv:LexicalMatching and the comment still says which part of the rule matched. `linked/Make_Links.ipynb`: the curie map and the mapping set description, which states what the predicate claims.
+
+**Content.** `linked/by-rule.sssom.tsv` rewritten; `linked/Provenance.json` and `catalog.ttl` with the new hashes; `linked/Link_Check.xlsx`, whose Schema sheet now carries the link descriptions of the previous step. Link graphs and Link_Check results are unchanged.
