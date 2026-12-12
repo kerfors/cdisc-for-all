@@ -1,31 +1,34 @@
 """SSSOM mapping sets for the links by rule whose rule matches a general name (rule functions
-in cfa.link). One row per link triple; the predicate and the comment say which part of the
-rule matched. The rule itself is stated in schema/links.yaml; this module only reports it."""
+in cfa.link). One row per link triple, all with one neutral predicate (matched by stated rule:
+nothing more is claimed, not sameness, not broader or narrower); the comment says which part of
+the rule matched. The rule itself is stated in schema/links.yaml; this module only reports it."""
 import csv
 
 import yaml
 
-SKOS = 'http://www.w3.org/2004/02/skos/core#'
+CFA_LINKS = 'https://kerfors.github.io/cdisc-for-all/def/links#'
+PREDICATE_ID = 'cfa_links:matchedByStatedRule'
+PREDICATE_LABEL = 'matched by stated rule'
 SEMAPV = 'https://w3id.org/semapv/vocab/'
-COLUMNS = ['subject_id', 'predicate_id', 'object_id', 'mapping_justification', 'comment']
+COLUMNS = ['subject_id', 'predicate_id', 'predicate_label', 'object_id', 'mapping_justification', 'comment']
 # the rule functions of the links written as SSSOM (the general-name rules)
 RULE_FUNCTIONS = ('sdtmig-model-variable', 'cosmos-model-variable', 'cosmos-nsv')
 
 
 def branch(rule_function, vals, key):
-    """The predicate (skos local name) and the comment for one link triple, from the row's column
+    """The comment for one link triple: the part of the rule that matched, from the row's column
     values and the target key that matched."""
     if rule_function in ('sdtmig-model-variable', 'cosmos-model-variable'):
         variable = vals[-1]
         cls, dataset, name = key
         if dataset:
-            return 'exactMatch', f'Model row with the same Class ({cls}), Dataset Name ({dataset}) and Variable Name ({name})'
+            return f'Model row with the same Class ({cls}), Dataset Name ({dataset}) and Variable Name ({name})'
         if name == variable:
-            return 'exactMatch', f'Variable Name {name} (it does not start with the Dataset Name) among the variables the Model publishes for Class {cls}'
-        return 'broadMatch', f'general name {name} (for {variable}) among the variables the Model publishes for Class {cls}'
+            return f'Variable Name {name} (it does not start with the Dataset Name) among the variables the Model publishes for Class {cls}'
+        return f'general name {name} (for {variable}) among the variables the Model publishes for Class {cls}'
     if rule_function == 'cosmos-nsv':
         domain, variable = vals
-        return 'broadMatch', f'sdtm_variable {variable} with the domain prefix {domain} removed equals the registry Variable Name {key[0]}'
+        return f'sdtm_variable {variable} with the domain prefix {domain} removed equals the registry Variable Name {key[0]}'
     raise ValueError(f'no SSSOM branch for rule function {rule_function!r}')
 
 
@@ -47,8 +50,9 @@ def mapping_rows(specs_matched, prefixes):
     rows = []
     for spec, matched in specs_matched:
         for (s, t), (vals, key) in matched.items():
-            pred, comment = branch(spec['rule_function'], vals, key)
-            rows.append({'subject_id': curie(str(s), prefixes), 'predicate_id': f'skos:{pred}',
+            comment = branch(spec['rule_function'], vals, key)
+            rows.append({'subject_id': curie(str(s), prefixes), 'predicate_id': PREDICATE_ID,
+                         'predicate_label': PREDICATE_LABEL,
                          'object_id': curie(str(t), prefixes), 'mapping_justification': 'semapv:LexicalMatching',
                          'comment': f"{spec['name']}: {comment}"})
     return sorted(rows, key=lambda r: (r['subject_id'], r['object_id']))
