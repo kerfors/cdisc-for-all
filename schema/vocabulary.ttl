@@ -1498,7 +1498,7 @@ link_cosmos_cdisc_sdtm_dataset_specializations_latest:bc_id
     dcterms:type "published key" ;
     rdfs:comment
         "A Dataset Specialization variable row to the row of its BC in the BC hierarchy table (one row per BC)." ,
-        "Reported too: A Dataset Specialization row whose BC has a bc_short_name ending in \"[RETIRED]\", the marker COSMoS publishes for a retired BC, is reported. The link stays." ;
+        "Reported too: A Dataset Specialization row whose BC has a bc_short_name ending in \"[RETIRED]\" is reported. The link stays." ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
     rdfs:range def_cosmos:cdisc_biomedical_concepts_hierarchy_latest ;
@@ -1601,7 +1601,7 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:label "cosmos dataset specialization to nsv" ;
     dcterms:type "by rule" ;
     rdfs:comment
-        "A Dataset Specialization variable row that is neither an SDTMIG nor an SDTM Model variable, to the NSV Registry rows of its name without the domain prefix." ,
+        "A Dataset Specialization variable row that has no link to an SDTMIG or an SDTM Model variable row, to the NSV Registry rows of its name without the domain prefix." ,
         "Rule: Only where the row has no link to an SDTMIG or an SDTM Model variable. sdtm_variable with the domain prefix removed (only if it starts with the domain) equals the registry Variable Name as published (no trimming). Every matching registry row is linked (the registry key is Variable Name + Source(s))." ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
@@ -1613,7 +1613,7 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:label "cosmos dataset specialization to model variable" ;
     dcterms:type "by rule" ;
     rdfs:comment
-        "A Dataset Specialization variable row that is not an SDTMIG variable of its domain, to an SDTM Model variable row." ,
+        "A Dataset Specialization variable row that has no link to an SDTMIG variable row, to an SDTM Model variable row." ,
         "Rule: Only where the row has no link to an SDTMIG variable. The class of the domain is the Class the SDTMIG table gives for that Dataset Name; with it, the rule of \"sdtmig variable to model variable\" (domain as Dataset Name, sdtm_variable as Variable Name). A domain that is not an SDTMIG dataset has no class: only Class General Observations is tried." ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
@@ -1661,7 +1661,7 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:label "sdtm-model code variable to its long version" ;
     dcterms:type "by rule" ;
     rdfs:comment
-        "An SDTM Model variable row whose name ends in \"CD\" to the Model row of the variable it is the short version of, in the same class and dataset." ,
+        "An SDTM Model variable row whose name ends in \"CD\" to the Model row in the same class and dataset whose Variable Name is the name without the final \"CD\"." ,
         "Rule: SDTMIG v3.4, 4.2.1: variables with names ending in \"CD\" are short versions of the associated variables without the \"CD\" suffix (e.g. --TESTCD is the short version of --TEST). Only for a Variable Name ending in \"CD\": the Model row with the same Class and Dataset Name (both empty for a variable the Model publishes for a class) whose Variable Name is the name without the final \"CD\"." ;
     rdfs:domain def_sdtm_model:SDTM ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
@@ -1673,7 +1673,7 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:label "sdtm-model variable name as fragment" ;
     dcterms:type "by rule" ;
     rdfs:comment
-        "A row without this link is not reported: A Model variable does not refer to a fragment; a name that is not a fragment is not a break." ,
+        "A row without this link is not reported: The link is a match of names, not a reference the row makes." ,
         "An SDTM Model variable row whose name, without a leading \"--\", is a variable-naming fragment of SDTMIG Appendix D, to that fragment row." ,
         "Rule: The Variable Name with a leading \"--\" removed equals a Fragment as published (a Fragment cell that lists more than one, such as \"ST, STD\", split at \",\", surrounding spaces removed). Every matching fragment row is linked; a name that matches more than one row (the same fragment for more than one keyword) is reported." ;
     rdfs:domain def_sdtm_model:SDTM ;
@@ -1698,7 +1698,7 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:label "sdtmig variable to model variable" ;
     dcterms:type "by rule" ;
     rdfs:comment
-        "An SDTMIG variable row to the SDTM Model variable row it is an instance of." ,
+        "An SDTMIG variable row to the SDTM Model variable row that the rule finds (the same Variable Name, or its general name, in its class)." ,
         "Rule: The first that matches: the Model row with the same Class, Dataset Name and Variable Name; else the Model row without a Dataset Name, with the same Class, whose Variable Name is the general name (the IG Variable Name with its Dataset Name prefix replaced by \"--\", or the Variable Name itself if it does not start with the Dataset Name); else the same for Class General Observations; for Class Findings About, else the same for Class Findings." ;
     rdfs:domain def_sdtmig:SDTMIG ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
@@ -1710,7 +1710,7 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:label "sdtmig code variable to its long version" ;
     dcterms:type "by rule" ;
     rdfs:comment
-        "An SDTMIG variable row whose name ends in \"CD\" to the SDTMIG row of the variable it is the short version of, in the same dataset." ,
+        "An SDTMIG variable row whose name ends in \"CD\" to the row in the same dataset whose Variable Name is the name without the final \"CD\"." ,
         "Rule: SDTMIG v3.4, 4.2.1: variables with names ending in \"CD\" are short versions of the associated variables without the \"CD\" suffix (e.g. --TESTCD is the short version of --TEST). Only for a Variable Name ending in \"CD\": the row with the same Dataset Name whose Variable Name is the name without the final \"CD\"." ;
     rdfs:domain def_sdtmig:SDTMIG ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;

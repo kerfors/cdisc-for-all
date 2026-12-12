@@ -337,3 +337,9 @@ Kerstin, after feedback that a plain fetch of a page (an AI agent, a search engi
 **Code.** `examples/graph_page.py` and `graph_page.html`: the DEC overview is written into the page as HTML rows (the script no longer fills it); the Specializations, with the DEC and CT term pairs each binds, are written as a table inside `<noscript>`; the page links to its N-Triples file (`<link rel="alternate">` and a line under the overview). Nothing new is shown: the same values as before.
 
 **Content.** The 18 example pages rebuilt; the N-Triples file of each, as `test_concept.py` writes it, published next to it in `examples/pages/`. The pages README says so.
+
+## Link descriptions without interpretation (2026-12-12)
+
+Kerstin, after Dean Allemang's advice that CDISC publishes keys but not what links mean: a link's description names its two ends and its key or rule, and nothing more. A schema review found that the base modules and the COSMoS model mapping carry only publisher text; the link descriptions in `schema/links.yaml` were the exception.
+
+**Content.** `schema/links.yaml`: seven texts reworded so they state only the ends and the rule: the SDTMIG-to-Model link no longer calls the IG variable an instance of the Model variable; the links tried after an earlier link say "has no link to" instead of stating what the variable is not; the two CD links describe the row they reach by the rule, with the SDTMIG 4.2.1 quote kept in the rule; the [RETIRED] flag and the fragment link's reason for not reporting no longer read meaning into the source. Regenerated from it: `schema/vocabulary.ttl` (checks/00_Schema), `catalog.ttl` and `llms.txt` (linked/Make_Catalog), `examples/pages/link_map.html` (examples/link_map.py). Link names, link IRIs, link graphs and Link_Check are unchanged.

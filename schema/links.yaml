@@ -98,7 +98,7 @@ slots:
       columns: '["bc_id"]'
       target: '["bc_id"]'
       flag: '{"column": "bc_short_name", "ends_with": "[RETIRED]"}'
-      flag_rule: A Dataset Specialization row whose BC has a bc_short_name ending in "[RETIRED]", the marker COSMoS publishes for a retired BC, is reported. The link stays.
+      flag_rule: A Dataset Specialization row whose BC has a bc_short_name ending in "[RETIRED]" is reported. The link stays.
 
   "cosmos dataset specialization to data element concept":
     description: A Dataset Specialization variable row to the BC row of its data element concept, within its BC.
@@ -202,7 +202,7 @@ slots:
   # --- Links by rule (the rule stated in each; graph by-rule)
 
   "sdtmig variable to model variable":
-    description: An SDTMIG variable row to the SDTM Model variable row it is an instance of.
+    description: An SDTMIG variable row to the SDTM Model variable row that the rule finds (the same Variable Name, or its general name, in its class).
     slot_uri: https://kerfors.github.io/cdisc-for-all/rule/sdtmig/SDTMIG#Variable%20Name/sdtm-model/SDTM
     domain: "SDTMIG"
     range: "SDTM"
@@ -225,7 +225,7 @@ slots:
       rule: "domain equals the SDTMIG Dataset Name and sdtm_variable equals the SDTMIG Variable Name."
 
   "cosmos dataset specialization to model variable":
-    description: A Dataset Specialization variable row that is not an SDTMIG variable of its domain, to an SDTM Model variable row.
+    description: A Dataset Specialization variable row that has no link to an SDTMIG variable row, to an SDTM Model variable row.
     slot_uri: https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable/sdtm-model/SDTM
     domain: cdisc_sdtm_dataset_specializations_latest
     range: "SDTM"
@@ -238,7 +238,7 @@ slots:
       rule: "Only where the row has no link to an SDTMIG variable. The class of the domain is the Class the SDTMIG table gives for that Dataset Name; with it, the rule of \"sdtmig variable to model variable\" (domain as Dataset Name, sdtm_variable as Variable Name). A domain that is not an SDTMIG dataset has no class: only Class General Observations is tried."
 
   "cosmos dataset specialization to nsv":
-    description: A Dataset Specialization variable row that is neither an SDTMIG nor an SDTM Model variable, to the NSV Registry rows of its name without the domain prefix.
+    description: A Dataset Specialization variable row that has no link to an SDTMIG or an SDTM Model variable row, to the NSV Registry rows of its name without the domain prefix.
     slot_uri: https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable/nsv-registry/Approved%20NSVs-alpha
     domain: cdisc_sdtm_dataset_specializations_latest
     range: "Approved NSVs-alpha"
@@ -304,7 +304,7 @@ slots:
   # --- SDTMIG Appendix D, variable-naming fragments (sign-in; Kerstin, 2026-11-28)
 
   "sdtmig code variable to its long version":
-    description: An SDTMIG variable row whose name ends in "CD" to the SDTMIG row of the variable it is the short version of, in the same dataset.
+    description: An SDTMIG variable row whose name ends in "CD" to the row in the same dataset whose Variable Name is the name without the final "CD".
     slot_uri: https://kerfors.github.io/cdisc-for-all/rule/sdtmig/SDTMIG#Variable%20Name/sdtmig/SDTMIG
     domain: "SDTMIG"
     range: "SDTMIG"
@@ -317,7 +317,7 @@ slots:
       rule: "SDTMIG v3.4, 4.2.1: variables with names ending in \"CD\" are short versions of the associated variables without the \"CD\" suffix (e.g. --TESTCD is the short version of --TEST). Only for a Variable Name ending in \"CD\": the row with the same Dataset Name whose Variable Name is the name without the final \"CD\"."
 
   "sdtm-model code variable to its long version":
-    description: An SDTM Model variable row whose name ends in "CD" to the Model row of the variable it is the short version of, in the same class and dataset.
+    description: An SDTM Model variable row whose name ends in "CD" to the Model row in the same class and dataset whose Variable Name is the name without the final "CD".
     slot_uri: https://kerfors.github.io/cdisc-for-all/rule/sdtm-model/SDTM#Variable%20Name/sdtm-model/SDTM
     domain: "SDTM"
     range: "SDTM"
@@ -341,7 +341,7 @@ slots:
       target_separator: ","
       targets: all
       unmatched: not reported
-      unmatched_rule: "A Model variable does not refer to a fragment; a name that is not a fragment is not a break."
+      unmatched_rule: "The link is a match of names, not a reference the row makes."
       rule_function: model-name-fragment
       rule: "The Variable Name with a leading \"--\" removed equals a Fragment as published (a Fragment cell that lists more than one, such as \"ST, STD\", split at \",\", surrounding spaces removed). Every matching fragment row is linked; a name that matches more than one row (the same fragment for more than one keyword) is reported."
 

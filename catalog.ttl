@@ -253,7 +253,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "4139239a837fa17fa29a432eaf040821cd49d5d597b8bfac86e16102bae31d22"^^xsd:hexBinary ;
+            spdx:checksumValue "5d3397620d6d79ec0bc879efa346f597b2bbefdc128f8c4c244f793098e308f5"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/schema/vocabulary.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -332,7 +332,7 @@ cat:catalog
 <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_dataset_specialization_to_model_variable>
     a void:Linkset ;
     dcterms:accessRights "Built locally, not published: it starts from or ends at a sign-in source." ;
-    dcterms:description "A Dataset Specialization variable row that is not an SDTMIG variable of its domain, to an SDTM Model variable row." ;
+    dcterms:description "A Dataset Specialization variable row that has no link to an SDTMIG variable row, to an SDTM Model variable row." ;
     dcterms:title "cosmos dataset specialization to model variable" ;
     dcterms:type "by rule" ;
     void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable/sdtm-model/SDTM> ;
@@ -343,7 +343,7 @@ cat:catalog
 
 <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_dataset_specialization_to_nsv>
     a void:Linkset ;
-    dcterms:description "A Dataset Specialization variable row that is neither an SDTMIG nor an SDTM Model variable, to the NSV Registry rows of its name without the domain prefix." ;
+    dcterms:description "A Dataset Specialization variable row that has no link to an SDTMIG or an SDTM Model variable row, to the NSV Registry rows of its name without the domain prefix." ;
     dcterms:title "cosmos dataset specialization to nsv" ;
     dcterms:type "by rule" ;
     void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable/nsv-registry/Approved%20NSVs-alpha> ;
@@ -450,7 +450,7 @@ cat:catalog
 <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-model_code_variable_to_its_long_version>
     a void:Linkset ;
     dcterms:accessRights "Built locally, not published: it starts from or ends at a sign-in source." ;
-    dcterms:description "An SDTM Model variable row whose name ends in \"CD\" to the Model row of the variable it is the short version of, in the same class and dataset." ;
+    dcterms:description "An SDTM Model variable row whose name ends in \"CD\" to the Model row in the same class and dataset whose Variable Name is the name without the final \"CD\"." ;
     dcterms:title "sdtm-model code variable to its long version" ;
     dcterms:type "by rule" ;
     void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/sdtm-model/SDTM#Variable%20Name/sdtm-model/SDTM> ;
@@ -497,7 +497,7 @@ cat:catalog
 <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_code_variable_to_its_long_version>
     a void:Linkset ;
     dcterms:accessRights "Built locally, not published: it starts from or ends at a sign-in source." ;
-    dcterms:description "An SDTMIG variable row whose name ends in \"CD\" to the SDTMIG row of the variable it is the short version of, in the same dataset." ;
+    dcterms:description "An SDTMIG variable row whose name ends in \"CD\" to the row in the same dataset whose Variable Name is the name without the final \"CD\"." ;
     dcterms:title "sdtmig code variable to its long version" ;
     dcterms:type "by rule" ;
     void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/sdtmig/SDTMIG#Variable%20Name/sdtmig/SDTMIG> ;
@@ -520,7 +520,7 @@ cat:catalog
 <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_variable_to_model_variable>
     a void:Linkset ;
     dcterms:accessRights "Built locally, not published: it starts from or ends at a sign-in source." ;
-    dcterms:description "An SDTMIG variable row to the SDTM Model variable row it is an instance of." ;
+    dcterms:description "An SDTMIG variable row to the SDTM Model variable row that the rule finds (the same Variable Name, or its general name, in its class)." ;
     dcterms:title "sdtmig variable to model variable" ;
     dcterms:type "by rule" ;
     void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/sdtmig/SDTMIG#Variable%20Name/sdtm-model/SDTM> ;
