@@ -2,7 +2,8 @@
 the LinkML schema. One class per base table (its class_uri), one property per published column
 (its slot_uri; label = the column name as published), one property per link of links.yaml (its
 slot_uri; label = the link name, with its description, its rule, its marker rule and why a row
-without it is not reported, as stated). A class or column with a publisher description in its
+without it is not reported, as stated; rdfs:seeAlso the column property the link rests on,
+the last of its key columns, where a publisher's description of that column is kept). A class or column with a publisher description in its
 module gets it as rdfs:comment, its document as dcterms:source, and (COSMoS) the slot IRI of
 COSMoS's own model as rdfs:seeAlso.
 Nothing is added that the schema does not state."""
@@ -61,6 +62,7 @@ def vocabulary(index_path, specs):
             g.add((p, RDFS.comment, Literal('Reported too: ' + s['flag_rule'])))
         if s['unmatched_rule']:
             g.add((p, RDFS.comment, Literal('A row without this link is not reported: ' + s['unmatched_rule'])))
+        g.add((p, RDFS.seeAlso, URIRef(s['column_iris'][-1])))
         g.add((p, RDFS.isDefinedBy, links_module))
     return g
 
