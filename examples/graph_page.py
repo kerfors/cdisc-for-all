@@ -91,6 +91,11 @@ def page_data(triples, links_yaml, group_dec):
     bc_only = [n for n in bc_all if not value(n, 'dec_id')]  # a BC row with an empty dec_id: a BC without DECs
     hier = [n for n, t in base_type.items() if t == HIER]
     hier = sorted(hier, key=lambda n: (any(n in objects(h, NS + 'link/cosmos/cdisc_biomedical_concepts_hierarchy_latest#parent_bc_id') for h in hier), label(n)), reverse=True) + bc_only
+    # the graph draws the test's own BCs only: the BC rows of the shared NCIt concept, and the BCs of the
+    # Specializations that assign the test. A parent reached only by parent_bc_id is not drawn; it stays in
+    # the click panel of the BC (its published columns and links) and in the page's triples.
+    own_ids = {value(n, 'bc_id') for n in bc_all} | {value(h, 'bc_id') for r in test_rows for h in objects(r, DSS_BC)}
+    hier = [n for n in hier if n in bc_only or value(n, 'bc_id') in own_ids]
     bound, values, group = {}, [], {}
     for r, t in base_type.items():
         if t != DSS:
