@@ -385,3 +385,9 @@ Kerstin: a page drew the test's BC and its parents as equal boxes in one column,
 ## Planned: named relations in a separate repository (2026-12-13)
 
 **Content.** README, Planned: the layer of named relations, in its own repository, and how it differs from the linked layer here (meaning stated as interpretation, from competency questions, each statement pointing back to the cdisc-for-all link it rests on).
+
+## Test concept pages: labels fit their box, lines between neighbouring columns, the intro (2026-12-13)
+
+Kerstin: the WBC page (C51948) looked strange: a label ran over its box, the lines from the BC to its DECs were a tight bundle, and the intro promised a dashed line the page did not have.
+
+**Code.** `examples/graph_page.html`: a box label is cut to the width of the box as drawn (a cut by number of characters let capitals run over); a line between neighbouring columns is drawn at right angles through the middle of the gap, so the lines of one box share one trunk. The intro says that a dashed line is drawn only for a test that does not share the BC's NCIt concept, and why the line from the concept goes to the DECs: COSMoS publishes the NCIt code on each row of the BC table, one row per Data Element Concept; the BC hierarchy table has none.
