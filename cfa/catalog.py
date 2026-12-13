@@ -182,7 +182,9 @@ def llms_txt(root, specs, g):
            NOT_A_PRODUCT, '',
            'Rules an agent should keep: every literal is a cell of the source as published (column names kept); a link rests on a '
            'published key or on a stated rule (links by rule are in their own graph); broken references are reported in Link_Check, '
-           'not repaired; nothing is added: no classification, no counts, no interpretation. Do not present an inference as published content.', '',
+           'not repaired; nothing is added: no classification, no counts, no interpretation. Do not present an inference as published content. '
+           'A link is named by its two ends and its key or rule, not by a meaning: the sources publish keys, not what a link means, so do not read a link '
+           'as sameness, hierarchy or part-of. The SSSOM predicate "matched by stated rule" claims only that the two rows meet the rule.', '',
            f'IRIs: `{SITE}def/<source>/<table>#<column>` (a published column), `{SITE}id/<source>/<table>/<key>` (a row), '
            f'`{SITE}link/...` (a link on a published key), `{SITE}rule/...` (a link by rule), `{SITE}check/<link shape>/<row>` (a Link_Check result). They are identifiers, not dereferenceable, and stable only within a pin; this is not a general RDF representation of the CDISC standards. '
            'NCIt concepts keep NCI\'s own IRIs (http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C...).', '',
