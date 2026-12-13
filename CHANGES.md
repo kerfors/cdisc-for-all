@@ -391,3 +391,5 @@ Kerstin: a page drew the test's BC and its parents as equal boxes in one column,
 Kerstin: the WBC page (C51948) looked strange: a label ran over its box, the lines from the BC to its DECs were a tight bundle, and the intro promised a dashed line the page did not have.
 
 **Code.** `examples/graph_page.html`: a box label is cut to the width of the box as drawn (a cut by number of characters let capitals run over); a line between neighbouring columns is drawn at right angles through the middle of the gap, so the lines of one box share one trunk. The intro says that a dashed line is drawn only for a test that does not share the BC's NCIt concept, and why the line from the concept goes to the DECs: COSMoS publishes the NCIt code on each row of the BC table, one row per Data Element Concept; the BC hierarchy table has none.
+
+**Content.** The 18 test concept pages rebuilt with the new page template; their data and N-Triples are unchanged.

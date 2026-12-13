@@ -63,7 +63,7 @@ table.decs th { color: var(--muted); font-weight: 600; }
 <body>
 <main>
 <h1>The test TSH / Thyrotropin: concept, BC and DECs</h1>
-<p class="lead">Each box is a node of the cdisc-for-all graphs: a row of a published table, or an NCIt concept. Each line is a link, named as in <code>schema/links.yaml</code>. A test reaches the Biomedical Concept in two ways: through the NCIt concept they share (solid line), or through a Specialization that assigns the test (dashed line). Click a box to see its triples, the published values under their published column names; click a line to see its link.</p>
+<p class="lead">Each box is a node of the cdisc-for-all graphs: a row of a published table, or an NCIt concept. Each line is a link, named as in <code>schema/links.yaml</code>. A test reaches the Biomedical Concept in two ways: through the NCIt concept they share (solid line), or through a Specialization that assigns the test (dashed line, drawn only for a test that does not share the BC's NCIt concept). COSMoS publishes the NCIt code on each row of the BC table, one row per Data Element Concept, so the line from the concept goes to the DECs; the BC box reaches its DECs by COSMoS's dataElementConcepts. Click a box to see its triples, the published values under their published column names; click a line to see its link.</p>
 <div class="legend">
   <span style="--c: var(--ct)">SDTM CT</span><span style="--c: var(--ncit)">NCIt</span>
   <span style="--c: var(--bc)">COSMoS BC</span><span style="--c: var(--dss)">COSMoS Dataset Specialization</span>
@@ -97,6 +97,8 @@ svg.setAttribute('width', DATA.columns.length * COLW);
 svg.setAttribute('height', height);
 function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); (parent || svg).appendChild(e); return e; }
 function short(s, n) { return s.length > n ? s.slice(0, n - 1) + '…' : s; }
+// cut a label to the width of its box, measured in the font as drawn (a count of characters lets capitals run over)
+function fit(t, s, w) { t.textContent = s; for (let n = s.length; n > 1 && t.getComputedTextLength() > w; n--) t.textContent = s.slice(0, n - 1) + '…'; }
 const edgeLayer = el('g', {});
 DATA.columns.forEach(([name, sub, ids], i) => {
   const x = i * COLW + 20;
@@ -117,6 +119,11 @@ const edgeEls = DATA.edges.map((e, k) => {
   if (!a || !b) return null;
   let d;
   if (a.x === b.x) { const x = a.x; d = `M${x},${a.y + H / 2} C${x - 40},${a.y + H / 2} ${x - 40},${b.y + H / 2} ${x},${b.y + H / 2}`; }
+  else if (Math.abs(a.x - b.x) === COLW) {
+    // neighbouring columns: a right-angled line through the middle of the gap, so that the lines of one box share one trunk
+    const [l, r] = a.x < b.x ? [a, b] : [b, a], m = l.x + W + (COLW - W) / 2, y1 = l.y + H / 2, y2 = r.y + H / 2, k = Math.min(6, Math.abs(y2 - y1) / 2), s = Math.sign(y2 - y1);
+    d = `M${l.x + W},${y1} H${m - k} Q${m},${y1} ${m},${y1 + s * k} V${y2 - s * k} Q${m},${y2} ${m + k},${y2} H${r.x}`;
+  }
   else { const [l, r] = a.x < b.x ? [a, b] : [b, a]; d = `M${l.x + W},${l.y + H / 2} C${l.x + W + 30},${l.y + H / 2} ${r.x - 30},${r.y + H / 2} ${r.x},${r.y + H / 2}`; }
   const p = el('path', {d, class: e[2].startsWith('via Specialization test rows') ? 'edge spec' : 'edge'}, edgeLayer);
   el('title', {}, p).textContent = e[2];
@@ -128,7 +135,7 @@ DATA.columns.forEach(([, , ids]) => ids.forEach(id => {
   const n = DATA.nodes[id], {x, y} = pos[id];
   const g = el('g', {class: 'node', transform: `translate(${x},${y})`});
   el('rect', {width: W, height: H, stroke: COLOR[n.source]}, g);
-  el('text', {x: 8, y: 18}, g).textContent = short(n.label, 25);
+  fit(el('text', {x: 8, y: 18}, g), n.label, W - 14);
   el('title', {}, g).textContent = n.label;
   g.addEventListener('click', ev => { ev.stopPropagation(); showNode(id); });
   nodeEls[id] = g;
