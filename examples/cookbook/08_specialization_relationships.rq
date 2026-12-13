@@ -4,7 +4,7 @@
 # each variable row: subject, linking phrase, predicate term, object.
 #
 # Parameter: the vlm_group_id, in the VALUES line. Example: GLUCSERPL.
-# Links followed: cosmos object to variable (by rule: the variable named in object, in the same
+# Links followed: cosmos relationship object (by rule: the variable named in object, in the same
 # Dataset Specialization).
 
 PREFIX ct:    <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#>

@@ -17,8 +17,8 @@ Each recipe has one parameter set in its `VALUES` line, with the example given h
 | [05](05_dataset_specializations_of_bc.rq) | How is the BC specialised for SDTM (its Dataset Specializations)? | C105585 | (COSMoS SDTM model) |
 | [06](06_specialization_variables.rq) | What does a Dataset Specialization specify? | GLUCSERPL | none |
 | [07](07_permitted_values.rq) | What values are permitted for a variable? | GLUCSERPL, LBORRESU | cosmos value list to term (by rule) |
-| [08](08_specialization_relationships.rq) | Which relationships does a Dataset Specialization state? | GLUCSERPL | cosmos object to variable (by rule) |
-| [09](09_non_standard_variables.rq) | Which non-standard variables do the Dataset Specializations use? | none | cosmos variable to NSV Registry (by rule) |
+| [08](08_specialization_relationships.rq) | Which relationships does a Dataset Specialization state? | GLUCSERPL | cosmos relationship object (by rule) |
+| [09](09_non_standard_variables.rq) | Which non-standard variables do the Dataset Specializations use? | none | cosmos dataset specialization to nsv (by rule) |
 | [10](10_codelist_terms.rq) | What are the terms of a codelist? | C78734 | sdtm-ct term to codelist |
 | [11](11_codelists_of_concept.rq) | Which codelists hold this concept? | C25613 | none |
 | [12](12_ncit_concept.rq) | What does NCIt say about a concept? | C105585 | ncit concept to parent; code-CUI map to NCIt |

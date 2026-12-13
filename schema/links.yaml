@@ -303,7 +303,7 @@ slots:
 
   # --- SDTMIG Appendix D, variable-naming fragments (sign-in; Kerstin, 2026-11-28)
 
-  "sdtmig code variable to its long version":
+  "sdtmig CD variable to variable without CD":
     description: An SDTMIG variable row whose name ends in "CD" to the row in the same dataset whose Variable Name is the name without the final "CD".
     slot_uri: https://kerfors.github.io/cdisc-for-all/rule/sdtmig/SDTMIG#Variable%20Name/sdtmig/SDTMIG
     domain: "SDTMIG"
@@ -316,7 +316,7 @@ slots:
       rule_function: cd-short-version
       rule: "SDTMIG v3.4, 4.2.1: variables with names ending in \"CD\" are short versions of the associated variables without the \"CD\" suffix (e.g. --TESTCD is the short version of --TEST). Only for a Variable Name ending in \"CD\": the row with the same Dataset Name whose Variable Name is the name without the final \"CD\"."
 
-  "sdtm-model code variable to its long version":
+  "sdtm-model CD variable to variable without CD":
     description: An SDTM Model variable row whose name ends in "CD" to the Model row in the same class and dataset whose Variable Name is the name without the final "CD".
     slot_uri: https://kerfors.github.io/cdisc-for-all/rule/sdtm-model/SDTM#Variable%20Name/sdtm-model/SDTM
     domain: "SDTM"

@@ -4,8 +4,8 @@
 # variable, and the NSV Registry row's variable name, label and review status.
 #
 # Parameter: none.
-# Links followed: cosmos variable to NSV Registry (by rule: a variable that is neither an
-# SDTMIG nor an SDTM Model variable, to the NSV Registry rows of its name without the domain
+# Links followed: cosmos dataset specialization to nsv (by rule: a variable row that has no link
+# to an SDTMIG or an SDTM Model variable row, to the NSV Registry rows of its name without the domain
 # prefix; the general-name rule is also in linked/by-rule.sssom.tsv).
 # Note: whether a variable is an SDTMIG or Model variable is decided on the sign-in sources, so
 # this link graph is shaped by them (README, Sources). The answer is the published link graph.

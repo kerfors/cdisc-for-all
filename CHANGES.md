@@ -359,3 +359,9 @@ The sources publish keys between their tables, not what a link means; a name tha
 **Code.** `cfa/catalog.py`: the rules in `llms.txt` say that a link is named by its two ends and its key or rule, not by a meaning, and that the SSSOM predicate "matched by stated rule" claims only the rule.
 
 **Content.** README: a paragraph "Why the links have no names" under The rules (what the sources publish, where a publisher's description of a link column is kept, why the SSSOM mapping set uses no SKOS predicate, and that named relations are planned in a separate repository as interpretation); rule 3 mentions the neutral predicate. `llms.txt` regenerated (linked/Make_Catalog).
+
+## Link names without our words; each link points to its column (2026-12-13)
+
+**Code.** `cfa/vocabulary.py`: each link property in `schema/vocabulary.ttl` has rdfs:seeAlso the column property it rests on (the last of its key columns), where the publisher's description of that column is kept.
+
+**Content.** `schema/links.yaml`: the two links "… code variable to its long version" are renamed "sdtmig CD variable to variable without CD" and "sdtm-model CD variable to variable without CD" ("long version" was our word; SDTMIG 4.2.1, quoted in the rule, speaks of short versions). Their IRIs are unchanged; the shape IRIs, which carry the link name, change (their results are sign-in content). The cookbook (README, recipes 08 and 09) uses the current link names and the neutral wording of the NSV link. Regenerated: `schema/vocabulary.ttl`, `schema/shacl/links.shacl.ttl`, `linked/Provenance.json`, `linked/Link_Check.xlsx` (Schema sheet), `catalog.ttl`, `examples/pages/link_map.html`. Link graphs and published Link_Check results are unchanged.

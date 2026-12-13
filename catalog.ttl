@@ -181,7 +181,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "0ca7b3bb071b0cfea5a48a88b30ff45893f4bcd601b142271f59828bb9bd522d"^^xsd:hexBinary ;
+            spdx:checksumValue "118a1c37cb721003a3e140aab6487a1738f41d1d76f5510a33ebab8bfd9e4319"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/Link_Check.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -253,7 +253,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "5d3397620d6d79ec0bc879efa346f597b2bbefdc128f8c4c244f793098e308f5"^^xsd:hexBinary ;
+            spdx:checksumValue "b52b767e74ee3c5205a51c30faa54374787d61e70860aca9d244fc89441a50f7"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/schema/vocabulary.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -447,11 +447,11 @@ cat:catalog
     void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/sdtm-ct> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-model_code_variable_to_its_long_version>
+<https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-model_CD_variable_to_variable_without_CD>
     a void:Linkset ;
     dcterms:accessRights "Built locally, not published: it starts from or ends at a sign-in source." ;
     dcterms:description "An SDTM Model variable row whose name ends in \"CD\" to the Model row in the same class and dataset whose Variable Name is the name without the final \"CD\"." ;
-    dcterms:title "sdtm-model code variable to its long version" ;
+    dcterms:title "sdtm-model CD variable to variable without CD" ;
     dcterms:type "by rule" ;
     void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/sdtm-model/SDTM#Variable%20Name/sdtm-model/SDTM> ;
     void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/sdtm-model> ;
@@ -494,11 +494,11 @@ cat:catalog
     rdfs:comment "Rule: Each name in Variables Qualified (split at \";\", surrounding spaces removed) equals the Variable Name of a Model row with the same Class and the same Dataset Name (both empty for a variable the Model publishes for a class)." ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_code_variable_to_its_long_version>
+<https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_CD_variable_to_variable_without_CD>
     a void:Linkset ;
     dcterms:accessRights "Built locally, not published: it starts from or ends at a sign-in source." ;
     dcterms:description "An SDTMIG variable row whose name ends in \"CD\" to the row in the same dataset whose Variable Name is the name without the final \"CD\"." ;
-    dcterms:title "sdtmig code variable to its long version" ;
+    dcterms:title "sdtmig CD variable to variable without CD" ;
     dcterms:type "by rule" ;
     void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/sdtmig/SDTMIG#Variable%20Name/sdtmig/SDTMIG> ;
     void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/sdtmig> ;
@@ -564,10 +564,10 @@ cat:sssom
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_relationship_object> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_relationship_subject> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_value_list_to_term> ,
-        <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-model_code_variable_to_its_long_version> ,
+        <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-model_CD_variable_to_variable_without_CD> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-model_variable_name_as_fragment> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-model_variables_qualified> ,
-        <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_code_variable_to_its_long_version> ,
+        <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_CD_variable_to_variable_without_CD> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_variable_to_model_variable> ;
     void:triples 37616 ;
     rdfs:comment "The links to and from the sign-in sources are in a -signin file, built locally and not published." ;
