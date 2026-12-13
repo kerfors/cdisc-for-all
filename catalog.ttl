@@ -181,7 +181,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "118a1c37cb721003a3e140aab6487a1738f41d1d76f5510a33ebab8bfd9e4319"^^xsd:hexBinary ;
+            spdx:checksumValue "9af8924b3d93080c3d45de2841b02bbf89d47d48f928da1bb9e6e07c068af646"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/Link_Check.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -253,7 +253,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "b52b767e74ee3c5205a51c30faa54374787d61e70860aca9d244fc89441a50f7"^^xsd:hexBinary ;
+            spdx:checksumValue "a0493c67d3f6f22c1a33ab1c10ffa011200ddd8582c5388ab8e9094454ac8a4e"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/schema/vocabulary.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -468,7 +468,7 @@ cat:catalog
     void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/sdtm-model/SDTM#Variable%20Name/sdtmig-fragments/CDISC%20Variable-naming%20Fragments> ;
     void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/sdtmig-fragments> ;
     void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/sdtm-model> ;
-    rdfs:comment "Rule: The Variable Name with a leading \"--\" removed equals a Fragment as published (a Fragment cell that lists more than one, such as \"ST, STD\", split at \",\", surrounding spaces removed). Every matching fragment row is linked; a name that matches more than one row (the same fragment for more than one keyword) is reported." ;
+    rdfs:comment "Rule: SDTMIG v3.4, 4.2.1: SDTM variables are named according to a set of conventions, using fragment names (see Appendix D, CDISC Variable-naming Fragments). The Variable Name with a leading \"--\" removed equals a Fragment as published (a Fragment cell that lists more than one, such as \"ST, STD\", split at \",\", surrounding spaces removed). Every matching fragment row is linked; a name that matches more than one row (the same fragment for more than one keyword) is reported." ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-model_variable_to_NCIt>
@@ -491,7 +491,7 @@ cat:catalog
     void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/sdtm-model/SDTM#Variables%20Qualified/sdtm-model/SDTM> ;
     void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/sdtm-model> ;
     void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/sdtm-model> ;
-    rdfs:comment "Rule: Each name in Variables Qualified (split at \";\", surrounding spaces removed) equals the Variable Name of a Model row with the same Class and the same Dataset Name (both empty for a variable the Model publishes for a class)." ;
+    rdfs:comment "Rule: SDTMIG v3.4, 1.4.1: if a variable is either a Variable Qualifier or a Synonym Qualifier, the SDTM includes the qualified variable, but SDTMIG domain specifications do not. Each name in Variables Qualified (split at \";\", surrounding spaces removed) equals the Variable Name of a Model row with the same Class and the same Dataset Name (both empty for a variable the Model publishes for a class)." ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_CD_variable_to_variable_without_CD>
@@ -526,7 +526,7 @@ cat:catalog
     void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/sdtmig/SDTMIG#Variable%20Name/sdtm-model/SDTM> ;
     void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/sdtm-model> ;
     void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/sdtmig> ;
-    rdfs:comment "Rule: The first that matches: the Model row with the same Class, Dataset Name and Variable Name; else the Model row without a Dataset Name, with the same Class, whose Variable Name is the general name (the IG Variable Name with its Dataset Name prefix replaced by \"--\", or the Variable Name itself if it does not start with the Dataset Name); else the same for Class General Observations; for Class Findings About, else the same for Class Findings." ;
+    rdfs:comment "Rule: SDTMIG v3.4, 1.4.1: For variables that do not include a domain prefix, this name is taken directly from the SDTM. For variables with a \"--\" placeholder in the SDTM, the \"--\" is replaced by the 2-character domain code. The first that matches: the Model row with the same Class, Dataset Name and Variable Name; else the Model row without a Dataset Name, with the same Class, whose Variable Name is the general name (the IG Variable Name with its Dataset Name prefix replaced by \"--\", or the Variable Name itself if it does not start with the Dataset Name); else the same for Class General Observations; for Class Findings About, else the same for Class Findings." ;
 .
 
 cat:sssom

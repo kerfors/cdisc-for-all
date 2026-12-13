@@ -11,7 +11,7 @@
   "base/nci-code-cui-map/nci-code-cui-map.ttl": "2bb377b7b4046b66cd6f68b69e72d427146a8181892669f916cc1c68524837b4"
  },
  "schema": {
-  "schema/links.yaml": "53da7bdce12db2a538827b2d80e95a2af800fee0597f042c9a4957f9b5bdd383",
+  "schema/links.yaml": "65c9d4ced5eb46949eb88c113e32beec3339c658e5732303c9ab8730fa77ed30",
   "schema/shacl/links.shacl.ttl": "b3f8644bf084c854f1660ed8f18c99b9e5a6546cbdc63bcaf9b15ed429fc6be3"
  },
  "link_graphs": {

@@ -211,7 +211,7 @@ slots:
       columns: '["Class", "Dataset Name", "Variable Name"]'
       target: '["Class", "Dataset Name", "Variable Name"]'
       rule_function: sdtmig-model-variable
-      rule: "The first that matches: the Model row with the same Class, Dataset Name and Variable Name; else the Model row without a Dataset Name, with the same Class, whose Variable Name is the general name (the IG Variable Name with its Dataset Name prefix replaced by \"--\", or the Variable Name itself if it does not start with the Dataset Name); else the same for Class General Observations; for Class Findings About, else the same for Class Findings."
+      rule: "SDTMIG v3.4, 1.4.1: For variables that do not include a domain prefix, this name is taken directly from the SDTM. For variables with a \"--\" placeholder in the SDTM, the \"--\" is replaced by the 2-character domain code. The first that matches: the Model row with the same Class, Dataset Name and Variable Name; else the Model row without a Dataset Name, with the same Class, whose Variable Name is the general name (the IG Variable Name with its Dataset Name prefix replaced by \"--\", or the Variable Name itself if it does not start with the Dataset Name); else the same for Class General Observations; for Class Findings About, else the same for Class Findings."
 
   "cosmos dataset specialization to sdtmig variable":
     description: A Dataset Specialization variable row to the SDTMIG variable row of the same name in its own domain.
@@ -277,7 +277,7 @@ slots:
       target: '["Class", "Dataset Name", "Variable Name"]'
       match_empty: '["Dataset Name"]'
       separator: ";"
-      rule: "Each name in Variables Qualified (split at \";\", surrounding spaces removed) equals the Variable Name of a Model row with the same Class and the same Dataset Name (both empty for a variable the Model publishes for a class)."
+      rule: "SDTMIG v3.4, 1.4.1: if a variable is either a Variable Qualifier or a Synonym Qualifier, the SDTM includes the qualified variable, but SDTMIG domain specifications do not. Each name in Variables Qualified (split at \";\", surrounding spaces removed) equals the Variable Name of a Model row with the same Class and the same Dataset Name (both empty for a variable the Model publishes for a class)."
 
   "cosmos relationship subject":
     description: A Dataset Specialization variable row to the variable row named in its subject, in the same Dataset Specialization.
@@ -343,5 +343,5 @@ slots:
       unmatched: not reported
       unmatched_rule: "The link is a match of names, not a reference the row makes."
       rule_function: model-name-fragment
-      rule: "The Variable Name with a leading \"--\" removed equals a Fragment as published (a Fragment cell that lists more than one, such as \"ST, STD\", split at \",\", surrounding spaces removed). Every matching fragment row is linked; a name that matches more than one row (the same fragment for more than one keyword) is reported."
+      rule: "SDTMIG v3.4, 4.2.1: SDTM variables are named according to a set of conventions, using fragment names (see Appendix D, CDISC Variable-naming Fragments). The Variable Name with a leading \"--\" removed equals a Fragment as published (a Fragment cell that lists more than one, such as \"ST, STD\", split at \",\", surrounding spaces removed). Every matching fragment row is linked; a name that matches more than one row (the same fragment for more than one keyword) is reported."
 
