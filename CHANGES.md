@@ -369,3 +369,7 @@ The sources publish keys between their tables, not what a link means; a name tha
 ## The SDTMIG basis quoted in three rules (2026-12-13)
 
 **Content.** `schema/links.yaml`: the rules of "sdtmig variable to model variable" (SDTMIG v3.4, 1.4.1: the "--" placeholder replaced by the domain code), "sdtm-model variables qualified" (1.4.1: the SDTM includes the qualified variable) and "sdtm-model variable name as fragment" (4.2.1: variables named using fragment names) start with the SDTMIG sentence they rest on, as the CD links already do. Regenerated: `schema/vocabulary.ttl`, `catalog.ttl`, `llms.txt`, `linked/Provenance.json`, `linked/Link_Check.xlsx` (Schema sheet), `examples/pages/link_map.html`. Links and Link_Check results are unchanged.
+
+## README status (2026-12-13)
+
+**Content.** README: the status line brought up to date (the neutral SSSOM predicate, links named by their ends, the 18 test concept pages, the cookbook, the notebook and the MCP server).

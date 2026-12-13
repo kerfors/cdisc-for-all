@@ -8,7 +8,7 @@ The CDISC standards and the NCI Thesaurus are published as separate files, in di
 
 Fully linked wherever the published content resolves; every place it does not is listed in Link_Check. Within the scope below; links to and from the sign-in sources (SDTMIG, SDTMIG Appendix D, SDTM Model) are built locally, not published.
 
-**Status (2026-11-27):** the base graphs of all eight sources are built (SDTMIG, SDTMIG Appendix D and SDTM Model locally only); the linked layer has the published-key links, the links by rule (the general-name ones also as an SSSOM mapping set), the COSMoS model graph and Link_Check. `examples/` shows one use for study design: the test concept graph of a lab test. Changes are logged in [CHANGES.md](CHANGES.md); planned items are under [Planned](#planned), two of them in detail in [PLANNED.md](PLANNED.md).
+**Status (2026-12-13):** the base graphs of all eight sources are built (SDTMIG, SDTMIG Appendix D and SDTM Model locally only); the linked layer has the published-key links, the links by rule (the general-name ones also as an SSSOM mapping set, with one neutral predicate), the COSMoS model graph and Link_Check. Links are named by their ends and their key or rule, not by a meaning (see [The rules](#the-rules)). `examples/` has the test concept pages of 18 tests (lab tests, Weight, and tests from the IS, EG, RE, MB and GF domains), the link map, the SPARQL cookbook and review queries, a getting-started notebook, and `mcp/` a server for AI assistants. Changes are logged in [CHANGES.md](CHANGES.md); planned items are under [Planned](#planned), two of them in detail in [PLANNED.md](PLANNED.md).
 
 ## Where to start
 
