@@ -373,3 +373,11 @@ The sources publish keys between their tables, not what a link means; a name tha
 ## README status (2026-12-13)
 
 **Content.** README: the status line brought up to date (the neutral SSSOM predicate, links named by their ends, the 18 test concept pages, the cookbook, the notebook and the MCP server).
+
+## Test concept pages: the test's own BC only (2026-12-13)
+
+Kerstin: a page drew the test's BC and its parents as equal boxes in one column, which read as "this test has several BCs".
+
+**Code.** `examples/graph_page.py`: the BC column draws only the test's own BCs (the BC rows of the shared NCIt concept, and the BCs of the Specializations that assign the test). A parent reached only by parent_bc_id is not drawn; it stays in the BC's panel (parent_bc_id, bc_hierarchy_full and the parent link) and in the page's N-Triples.
+
+**Content.** The test concept pages rebuilt (the N-Triples are unchanged); index.html, how to read a page; the pages README for NEUT.
