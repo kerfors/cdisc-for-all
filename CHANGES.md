@@ -381,3 +381,7 @@ Kerstin: a page drew the test's BC and its parents as equal boxes in one column,
 **Code.** `examples/graph_page.py`: the BC column draws only the test's own BCs (the BC rows of the shared NCIt concept, and the BCs of the Specializations that assign the test). A parent reached only by parent_bc_id is not drawn; it stays in the BC's panel (parent_bc_id, bc_hierarchy_full and the parent link) and in the page's N-Triples.
 
 **Content.** The test concept pages rebuilt (the N-Triples are unchanged); index.html, how to read a page; the pages README for NEUT.
+
+## Planned: named relations in a separate repository (2026-12-13)
+
+**Content.** README, Planned: the layer of named relations, in its own repository, and how it differs from the linked layer here (meaning stated as interpretation, from competency questions, each statement pointing back to the cdisc-for-all link it rests on).
