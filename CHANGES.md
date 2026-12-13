@@ -351,3 +351,11 @@ Kerstin, after Dean Allemang's advice not to use SKOS predicates where CDISC doe
 **Code.** `cfa/sssom.py`: every row has the predicate `cfa_links:matchedByStatedRule` (`https://kerfors.github.io/cdisc-for-all/def/links#`) and the predicate_label "matched by stated rule", in place of skos:exactMatch and skos:broadMatch; mapping_justification stays semapv:LexicalMatching and the comment still says which part of the rule matched. `linked/Make_Links.ipynb`: the curie map and the mapping set description, which states what the predicate claims.
 
 **Content.** `linked/by-rule.sssom.tsv` rewritten; `linked/Provenance.json` and `catalog.ttl` with the new hashes; `linked/Link_Check.xlsx`, whose Schema sheet now carries the link descriptions of the previous step. Link graphs and Link_Check results are unchanged.
+
+## Why the links have no names (2026-12-13)
+
+The sources publish keys between their tables, not what a link means; a name that says what a link means would be our interpretation. The README and the rules for agents now say so.
+
+**Code.** `cfa/catalog.py`: the rules in `llms.txt` say that a link is named by its two ends and its key or rule, not by a meaning, and that the SSSOM predicate "matched by stated rule" claims only the rule.
+
+**Content.** README: a paragraph "Why the links have no names" under The rules (what the sources publish, where a publisher's description of a link column is kept, why the SSSOM mapping set uses no SKOS predicate, and that named relations are planned in a separate repository as interpretation); rule 3 mentions the neutral predicate. `llms.txt` regenerated (linked/Make_Catalog).
