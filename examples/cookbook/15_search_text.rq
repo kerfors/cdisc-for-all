@@ -1,0 +1,60 @@
+# 15. Is there a CT term, a BC or a Dataset Specialization for this text?
+#
+# Text in, every published cell that contains it (case-insensitive), in one call over six columns:
+# in SDTM CT the CDISC Submission Value, CDISC Synonym(s) and NCI Preferred Term of a codelist or
+# term row; in the COSMoS BC hierarchy table bc_short_name and bc_synonyms (one row per BC); in the
+# COSMoS Dataset Specialization table short_name. One result row per matched cell: the table and
+# column as published, the cell, the code of its row (the SDTM CT Code, the bc_id, the
+# vlm_group_id), and for a CT row its codelist, for a Specialization its domain and bc_id. A
+# Specialization has one table row per variable, all with the same short_name: SELECT DISTINCT
+# gives it once.
+#
+# An empty result means: no cell of these six columns contains the text, in the pinned release.
+# It says nothing about the content outside the graphs: SDTM CT is carried for the codelists in
+# scope only (README, Sources), and NCIt FLAT synonyms and the other COSMoS columns are not searched.
+# The match is on the text as given, a substring: search a word or an abbreviation alone as well
+# ("Borg", "CR10") before reading an empty result as absence.
+#
+# Parameter: the text, in the VALUES line. Example: "Borg".
+# Links followed: none (two base graphs, SDTM CT and COSMoS).
+
+PREFIX ct:    <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#>
+PREFIX ctl:   <https://kerfors.github.io/cdisc-for-all/link/sdtm-ct/SDTM%20Terminology#>
+PREFIX nci:   <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#>
+PREFIX ncil:  <https://kerfors.github.io/cdisc-for-all/link/ncit-flat/Thesaurus#>
+PREFIX bc:    <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#>
+PREFIX bcl:   <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_latest#>
+PREFIX bch:   <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#>
+PREFIX bchl:  <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_hierarchy_latest#>
+PREFIX ds:    <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#>
+PREFIX dsl:   <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_sdtm_dataset_specializations_latest#>
+PREFIX dsr:   <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#>
+PREFIX cui:   <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map/nci_code_cui_map#>
+PREFIX cuil:  <https://kerfors.github.io/cdisc-for-all/link/nci-code-cui-map/nci_code_cui_map#>
+PREFIX nsv:   <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#>
+PREFIX cbc:   <https://www.cdisc.org/cosmos/biomedical_concept_v1.0>
+PREFIX csdtm: <https://www.cdisc.org/cosmos/sdtm_v1.0/>
+
+SELECT DISTINCT ?table ?column ?cell ?code ?codelist_code ?codelist_name ?domain ?bc_id
+WHERE {
+    VALUES ?text { "Borg" }
+    VALUES (?table ?column ?p) {
+        ("SDTM Terminology" "CDISC Submission Value" ct:CDISC%20Submission%20Value)
+        ("SDTM Terminology" "CDISC Synonym(s)" ct:CDISC%20Synonym%28s%29)
+        ("SDTM Terminology" "NCI Preferred Term" ct:NCI%20Preferred%20Term)
+        ("cdisc_biomedical_concepts_hierarchy_latest" "bc_short_name" bch:bc_short_name)
+        ("cdisc_biomedical_concepts_hierarchy_latest" "bc_synonyms" bch:bc_synonyms)
+        ("cdisc_sdtm_dataset_specializations_latest" "short_name" ds:short_name)
+    }
+    ?row ?p ?cell .
+    FILTER(CONTAINS(LCASE(?cell), LCASE(?text)))
+    OPTIONAL { ?row ct:Code ?ct_code }
+    OPTIONAL { ?row ct:Codelist%20Code ?codelist_code }
+    OPTIONAL { ?row ct:Codelist%20Name ?codelist_name }
+    OPTIONAL { ?row bch:bc_id ?bch_bc_id }
+    OPTIONAL { ?row ds:vlm_group_id ?vlm_group_id }
+    OPTIONAL { ?row ds:domain ?domain }
+    OPTIONAL { ?row ds:bc_id ?bc_id }
+    BIND(COALESCE(?ct_code, ?bch_bc_id, ?vlm_group_id) AS ?code)
+}
+ORDER BY ?table ?column ?cell ?code ?codelist_code

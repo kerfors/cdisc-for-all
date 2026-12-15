@@ -10,7 +10,7 @@ included) to
 catalogue's stops the server) and loads them into Oxigraph, one named graph per dataset. Only
 published content: the sign-in sources (SDTMIG, SDTM Model) and their links are not in it.
 
-Tools: find_test, test_concept, dss_summary, describe, sparql. Resources: llms.txt, catalog.ttl,
+Tools: find_test, search, test_concept, dss_summary, describe, sparql. Resources: llms.txt, catalog.ttl,
 schema/vocabulary.ttl, schema/links.yaml. Every answer is triples or cells of the graphs,
 as published; nothing is added.
 
@@ -145,6 +145,30 @@ SELECT ?code ?codelist_name ?submission_value ?nci_preferred_term ?row WHERE {{
     FILTER(CONTAINS(LCASE(?submission_value), LCASE("{needle}")) || CONTAINS(LCASE(COALESCE(?syn, "")), LCASE("{needle}"))
            || CONTAINS(LCASE(COALESCE(?nci_preferred_term, "")), LCASE("{needle}")))
 }} ORDER BY ?codelist_name ?submission_value'''))
+
+
+@server.tool()
+def search(text: str) -> str:
+    """Is there a CT term, a BC or a Dataset Specialization for this text? Every published cell that
+    contains the text (case-insensitive), in one call over six columns: SDTM CT CDISC Submission
+    Value, CDISC Synonym(s) and NCI Preferred Term; COSMoS BC hierarchy bc_short_name and
+    bc_synonyms; COSMoS Dataset Specialization short_name. One row per matched cell: table, column,
+    cell, the code of its row (SDTM CT Code, bc_id or vlm_group_id), and the codelist or the domain
+    and bc_id (examples/cookbook/15_search_text.rq). Tab-separated rows.
+    No row: no cell of these columns contains the text, in the pinned release. SDTM CT is carried
+    for the codelists in scope only, and NCIt synonyms are not searched. The match is a substring of
+    the text as given: also search a word or an abbreviation alone before reading no row as absence."""
+    if not text:
+        raise ToolError('text is empty')
+    literal = text.replace('\\', '\\\\').replace('"', '\\"').replace('\n', '\\n').replace('\r', '\\r')
+    rq = fetch(SITE + 'examples/cookbook/15_search_text.rq').decode('utf-8')
+    rq, n = re.subn(r'VALUES \?text \{ "[^"]*" \}', lambda m: f'VALUES ?text {{ "{literal}" }}', rq)
+    if n != 1:
+        raise ToolError('15_search_text.rq: expected one line VALUES ?text { "..." }')
+    out = table(query(rq))
+    if '\n' not in out:
+        out += '\n(no row: no cell of the six searched columns contains the text, in the pinned release)'
+    return out
 
 
 @server.tool()
