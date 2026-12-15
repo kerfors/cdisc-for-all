@@ -1,0 +1,5 @@
+table,column,cell,code,codelist_code,codelist_name,domain,bc_id
+SDTM Terminology,CDISC Submission Value,BORG CR10,C113872,C100129,Category of Questionnaire,,
+SDTM Terminology,CDISC Submission Value,BORG RPE SCALE,C122957,C100129,Category of Questionnaire,,
+SDTM Terminology,NCI Preferred Term,Borg Category-Ratio 10 Scale Questionnaire,C113872,C100129,Category of Questionnaire,,
+SDTM Terminology,NCI Preferred Term,Borg Scale Rating of Perceived Exertion Questionnaire,C122957,C100129,Category of Questionnaire,,

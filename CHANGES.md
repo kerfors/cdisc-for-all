@@ -393,3 +393,11 @@ Kerstin: the WBC page (C51948) looked strange: a label ran over its box, the lin
 **Code.** `examples/graph_page.html`: a box label is cut to the width of the box as drawn (a cut by number of characters let capitals run over); a line between neighbouring columns is drawn at right angles through the middle of the gap, so the lines of one box share one trunk. The intro says that a dashed line is drawn only for a test that does not share the BC's NCIt concept, and why the line from the concept goes to the DECs: COSMoS publishes the NCIt code on each row of the BC table, one row per Data Element Concept; the BC hierarchy table has none.
 
 **Content.** The 18 test concept pages rebuilt with the new page template; their data and N-Triples are unchanged.
+
+## One search for "is there one, or none" (2026-12-15)
+
+Kerstin, round 3 feedback (access and tooling, "a query for absence"): in a mapping session the checks that a concept is not there were the most valuable part.
+
+**Code.** Cookbook recipe 15 (`examples/cookbook/15_search_text.rq`): one text, every published cell that contains it (case-insensitive) in six columns: SDTM CT CDISC Submission Value, CDISC Synonym(s) and NCI Preferred Term; the COSMoS BC hierarchy bc_short_name and bc_synonyms; the COSMoS Dataset Specialization short_name. One row per matched cell, with its table and column as published and the code of its row (SDTM CT Code, bc_id, vlm_group_id); a Specialization, one table row per variable, is given once. The MCP server gets the tool `search`, which runs the recipe; `examples/search_text.py` runs it from a clone, over the two base graphs it reads (SHA-256 checked against catalog.ttl), for use without the MCP server. The llms.txt text in `cfa.catalog` names the tool and the recipe. No graph changes: this is a query over the published cells.
+
+**Content.** The result of recipe 15 for its example; llms.txt regenerated (catalog.ttl unchanged); README and the cookbook README: the tool, the recipe, what an empty result means (no such cell in the six columns in the pinned release; SDTM CT is carried for the codelists in scope only; the match is a substring), and that the MCP server runs on the user's own computer, with the clone route for an assistant that cannot start one.
