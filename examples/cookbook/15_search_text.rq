@@ -10,8 +10,8 @@
 # gives it once.
 #
 # An empty result means: no cell of these six columns contains the text, in the pinned release.
-# It says nothing about the content outside the graphs: SDTM CT is carried for the codelists in
-# scope only (README, Sources), and NCIt FLAT synonyms and the other COSMoS columns are not searched.
+# NCIt FLAT synonyms and the other columns are not searched. SDTM CT is carried in full; COSMoS is
+# the latest export (README, Sources).
 # The match is on the text as given, a substring: search a word or an abbreviation alone as well
 # ("Borg", "CR10") before reading an empty result as absence.
 #

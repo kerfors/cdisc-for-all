@@ -126,7 +126,7 @@ server = MCPServer(
     instructions=('CDISC and NCIt content as published, linked (https://kerfors.github.io/cdisc-for-all/). '
                   'Every value is a cell as its source publishes it; links rest on a published key or a stated rule; '
                   'what does not resolve is reported in Link_Check, not repaired. Do not present an inference as published content. '
-                  'Read the resource llms.txt first. The first tool call downloads and loads the graphs (about 115 MB, once).'),
+                  'Read the resource llms.txt first. The first tool call downloads and loads the graphs (about 160 MB, once).'),
 )
 
 
@@ -155,8 +155,8 @@ def search(text: str) -> str:
     bc_synonyms; COSMoS Dataset Specialization short_name. One row per matched cell: table, column,
     cell, the code of its row (SDTM CT Code, bc_id or vlm_group_id), and the codelist or the domain
     and bc_id (examples/cookbook/15_search_text.rq). Tab-separated rows.
-    No row: no cell of these columns contains the text, in the pinned release. SDTM CT is carried
-    for the codelists in scope only, and NCIt synonyms are not searched. The match is a substring of
+    No row: no cell of these columns contains the text, in the pinned release. NCIt synonyms are
+    not searched. The match is a substring of
     the text as given: also search a word or an abbreviation alone before reading no row as absence."""
     if not text:
         raise ToolError('text is empty')

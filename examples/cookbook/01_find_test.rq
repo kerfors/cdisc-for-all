@@ -8,7 +8,6 @@
 #
 # Parameter: the text, in the VALUES line. Example: "glucose".
 # Links followed: none (one base graph, SDTM CT).
-# Note: SDTM CT is carried for the codelists in scope only (README, Sources).
 
 PREFIX ct:    <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#>
 PREFIX ctl:   <https://kerfors.github.io/cdisc-for-all/link/sdtm-ct/SDTM%20Terminology#>
