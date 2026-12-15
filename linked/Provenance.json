@@ -6,9 +6,9 @@
   "base/sdtmig/sdtmig.ttl": "5bf04b0be7632bf7facb05c1fda2d7bbf912671f5697deee9efe05beb7fdfc85",
   "base/sdtmig-fragments/sdtmig-fragments.ttl": "bfff090c32096a4eb4a1c59c6132536cec50b77acc90944e6061b23806649048",
   "base/sdtm-model/sdtm-model.ttl": "2581f22c21e5e770f3499c0d6109de4b0a2b2e3e1ac4b752591ccb0d8483585f",
-  "base/sdtm-ct/sdtm-ct.ttl": "fb6a09d0456028ab99134e14f78b3907e653e251ba416ea88f04aa36c640143e",
-  "base/ncit-flat/ncit-flat.ttl": "b98dd5530b10c2b6169b0c954a55e74c89df3d6c8806ce6a387790cd9be2e60f",
-  "base/nci-code-cui-map/nci-code-cui-map.ttl": "2bb377b7b4046b66cd6f68b69e72d427146a8181892669f916cc1c68524837b4"
+  "base/sdtm-ct/sdtm-ct.ttl": "5791d4a9aef2495a6f10183c58c4fbe3d99263cc7e4bc33b8de40e23d83ef5bf",
+  "base/ncit-flat/ncit-flat.ttl": "f9ceefbfe3ade9f908ae9852329103535bde472b5cd50c6a4e84fff62fe03260",
+  "base/nci-code-cui-map/nci-code-cui-map.ttl": "9fb3245e3bbf641da8a76ad5b5974a0e214c00f3898b15ddd0bca210d2a84d19"
  },
  "schema": {
   "schema/links.yaml": "65c9d4ced5eb46949eb88c113e32beec3339c658e5732303c9ab8730fa77ed30",
@@ -18,8 +18,8 @@
   "links": {
    "file": "links.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/graph/links",
-   "triples": 147766,
-   "graph_sha256": "d8e8a7c088f3c36072c37896937fad149b804962ae45ab3c6ebe7e83cec9b1a7"
+   "triples": 218669,
+   "graph_sha256": "bff6fbe6f0c9f3c071e4efaeba552236a38e850408dee22e82f9736ac9ce17ab"
   },
   "by-rule": {
    "file": "by-rule.ttl",

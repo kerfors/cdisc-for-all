@@ -24,15 +24,15 @@
   "base/sdtm-ct/downloads/SDTM Terminology.txt": "9e8117a90e28e5aade3ac2d52fe1b60adfcccc92a8894891f04ad05c7cf1f88d"
  },
  "schema": {
-  "schema/sdtm_ct.yaml": "695fe4e83bea5d5211d25be91328276ee4bab4de8b1c4cab04074d60c8600b03",
+  "schema/sdtm_ct.yaml": "1d908e6f3df89a1de839940a4a13839d2d8100abc5fb1b43d303df48e57683ef",
   "schema/csvw/sdtm-ct.csv-metadata.json": "b7138d6c2c1d27158e1f3412008547aaae91364bb5b4a77ab0857eae9f3345cb",
   "schema/shacl/sdtm-ct.shacl.ttl": "0b290d9b0cd9ddb41e77cdea31064066251c492f0e51ba4602c24c05c41b25e5"
  },
- "triples": 186596,
- "graph_sha256": "131ed66e4ee68681882c8b82e544e6082fbccff69a49a7f3b4c6dcec840128b9",
+ "triples": 372833,
+ "graph_sha256": "6604bb2877c03cacfb11d9d3e9b48e73919564bc6dcdf187c8020b532404813c",
  "graph_sha256_method": "SHA-256 of the canonical N-Triples (RDFC-1.0; no blank nodes)",
- "source_text_sha256": "175cdf9eaa4e4d607a0347fa9405dfb9922c21d30fe183477b4f0f0b60fff1b1",
- "view_text_sha256": "175cdf9eaa4e4d607a0347fa9405dfb9922c21d30fe183477b4f0f0b60fff1b1",
+ "source_text_sha256": "c0e20ee7c194277e1d375b905a8a9db0adad4009ef07d2e8c5a87c4475c84498",
+ "view_text_sha256": "c0e20ee7c194277e1d375b905a8a9db0adad4009ef07d2e8c5a87c4475c84498",
  "text_sha256_method": "SHA-256 (UTF-8) of the JSON array [header, row, ...], each an array of strings (empty cell \"\"), rows sorted by the key columns in code point order, json.dumps(ensure_ascii=False, separators=(\",\", \":\")).",
  "tools": {
   "rdflib": "7.6.0",
@@ -42,22 +42,6 @@
   "pandas": "3.1.1"
  },
  "scope": {
-  "rule": "The codelists COSMoS refers to (cosmos graph, column codelist of cdisc_sdtm_dataset_specializations_latest) or SDTMIG v3.4 binds to a variable (sdtmig graph, column CDISC CT Codelist Code(s), codes separated by \";\" with surrounding spaces), as far as this file has a codelist row for them: the codelist row and every term row of each.",
-  "graphs_read": {
-   "cosmos": "daec8206d5bf617e6a0492882c2c2bd3a9f2721c7e986477d42ecc282dd1ceab",
-   "sdtmig": "979d8b4558a81614ac4e79dabb6427fdc32b05445fffc8d249568fe7a395db77"
-  },
-  "referred_to_without_codelist_row": {
-   "cosmos": [
-    "C66790",
-    "C74457"
-   ],
-   "sdtmig": [
-    "C102580",
-    "C66790",
-    "C74457",
-    "C85495"
-   ]
-  }
+  "rule": "Every row of the file: every codelist row and every term row."
  }
 }

@@ -1,4 +1,12 @@
 value,codelist_code,codelist_name,code,cdisc_synonyms,nci_preferred_term
+GLUCALTH,C106483,Device-In-Use Test Code,C170566,Glucose Alert Threshold,Glucose Alert Threshold
+GLUCTLEV,C106483,Device-In-Use Test Code,C170565,Glucose Target Level,Glucose Target Level
+Glucose Alert Threshold,C106482,Device-In-Use Test Name,C170566,Glucose Alert Threshold,Glucose Alert Threshold
+Glucose Target Level,C106482,Device-In-Use Test Name,C170565,Glucose Target Level,Glucose Target Level
+DDS0105,C161621,Diabetes Distress Scale for Adults with Type 1 Diabetes Questionnaire Test Code,C161708,DDS01-Discouraged See High Blood Glucose,T1-DDS - Discouraged See High Blood Glucose
+DDS0112,C161621,Diabetes Distress Scale for Adults with Type 1 Diabetes Questionnaire Test Code,C161715,DDS01-Don't Check Glucose as I Should,T1-DDS - Don't Check Glucose as I Should
+DDS01-Discouraged See High Blood Glucose,C161620,Diabetes Distress Scale for Adults with Type 1 Diabetes Questionnaire Test Name,C161708,DDS01-Discouraged See High Blood Glucose,T1-DDS - Discouraged See High Blood Glucose
+DDS01-Don't Check Glucose as I Should,C161620,Diabetes Distress Scale for Adults with Type 1 Diabetes Questionnaire Test Name,C161715,DDS01-Don't Check Glucose as I Should,T1-DDS - Don't Check Glucose as I Should
 GMI % FORMULA,C160922,Laboratory Analytical Method Calculation Formula,C174289,Glucose Management Indicator % Formula,Glucose Management Indicator Percentage Formula
 GMI MMOL/MOL FORMULA,C160922,Laboratory Analytical Method Calculation Formula,C174290,Glucose Management Indicator mmol/mol Formula,Glucose Management Indicator Mmol/mol Formula
 EAGLUC,C65047,Laboratory Test Code,C142275,"EAG; Estimated Average Glucose; Glucose, Estimated; Glucose, Estimated Average",Estimated Average Glucose Measurement

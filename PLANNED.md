@@ -53,10 +53,10 @@ Which questionnaire, functional test or clinical classification an item belongs 
 
 **In cdisc-for-all today**
 
-- The SDTM CT scope is the codelists that COSMoS refers to or SDTMIG v3.4 binds. So the three category codelists are in scope, and so are the test-code codelists that COSMoS refers to (APCH1TC, ADCTC), but not the others (ADC1TC, CSS01TC).
+- SDTM CT is carried in full (since 2026-12-15), so the three category codelists and all four test-code codelists (APCH1TC, ADCTC, ADC1TC, CSS01TC) are in the graphs.
 
 **Possible next steps**
 
-1. Widen the SDTM CT scope rule: also the test-code codelist named by the CDISC Synonym of a term of QSCAT, FTCAT or CCCAT followed by "TC". The NCIt scope follows, since it takes the concepts of the SDTM CT rows in scope with their ancestors.
+1. Done 2026-12-15: SDTM CT is carried in full, and the NCIt scope followed (the concepts of the SDTM CT rows with their ancestors).
 2. A link by rule from the instrument term to its test-code codelist, with that rule stated. Each test code term's membership then follows from its published Codelist Code.
 3. Membership only. The kind of item is not published, so it is not added (see BCD-91).

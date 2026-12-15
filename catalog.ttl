@@ -85,7 +85,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "2bb377b7b4046b66cd6f68b69e72d427146a8181892669f916cc1c68524837b4"^^xsd:hexBinary ;
+            spdx:checksumValue "9fb3245e3bbf641da8a76ad5b5974a0e214c00f3898b15ddd0bca210d2a84d19"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/nci-code-cui-map/nci-code-cui-map.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -97,7 +97,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "849490cc9099b9cd58575ae4c053abe13ea50936c5158ed6998a9dcb469cc6b7"^^xsd:hexBinary ;
+            spdx:checksumValue "f40fc03866df22bb1dbaa15130560864ebe956c96ed34d57655458a3e2372a9f"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/nci-code-cui-map/nci_code_cui_map.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -109,7 +109,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "e4f13366c3f1193a360dc8101fc0af5867b35f5f31c0ed4ea371879d39823933"^^xsd:hexBinary ;
+            spdx:checksumValue "41f5d2d0725fa0ec180a1040087b3944509ecc8573f4d4bdfa0673c90312143b"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/ncit-flat/Thesaurus.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -121,7 +121,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "b98dd5530b10c2b6169b0c954a55e74c89df3d6c8806ce6a387790cd9be2e60f"^^xsd:hexBinary ;
+            spdx:checksumValue "f9ceefbfe3ade9f908ae9852329103535bde472b5cd50c6a4e84fff62fe03260"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/ncit-flat/ncit-flat.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -157,7 +157,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "65161083c52bf29d58ce9b9769810990d4dcce684e3db79055765495a16bc5af"^^xsd:hexBinary ;
+            spdx:checksumValue "da3936b1f8392a0fad7c31ee8c7a1f6495c5bd65867c4b14cbb45b550885e732"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/sdtm-ct/SDTM_Terminology.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -169,7 +169,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "fb6a09d0456028ab99134e14f78b3907e653e251ba416ea88f04aa36c640143e"^^xsd:hexBinary ;
+            spdx:checksumValue "5791d4a9aef2495a6f10183c58c4fbe3d99263cc7e4bc33b8de40e23d83ef5bf"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/sdtm-ct/sdtm-ct.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -181,7 +181,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "9af8924b3d93080c3d45de2841b02bbf89d47d48f928da1bb9e6e07c068af646"^^xsd:hexBinary ;
+            spdx:checksumValue "73dfb6c91910579536f7951b3a490913c5a34fde5857d441d77fdbfa1d58b134"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/Link_Check.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -241,7 +241,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "c5ac1c11098f5cd8bfdacc9d7930ac97c3be2f25edf44a2604de375cdbada592"^^xsd:hexBinary ;
+            spdx:checksumValue "ed20c0adac8ca73763e2e617f2b8bb6f0b4ea44c3450ee9361bef5a59effc4f5"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/links.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -607,7 +607,7 @@ cat:sssom
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-ct_to_NCIt> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-model_variable_to_NCIt> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_variable_to_codelist> ;
-    void:triples 147766 ;
+    void:triples 218669 ;
     rdfs:comment "The links to and from the sign-in sources are in a -signin file, built locally and not published." ;
     dcat:distribution <https://kerfors.github.io/cdisc-for-all/catalog#file/linked/links.ttl> ;
 .
@@ -632,7 +632,7 @@ cat:sssom
     dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/nci_code_cui_map.dat> ;
     dcterms:title "NCIt code to CUI map (base graph)" ;
     void:dataDump <https://kerfors.github.io/cdisc-for-all/base/nci-code-cui-map/nci-code-cui-map.ttl> ;
-    void:triples 90705 ;
+    void:triples 152135 ;
     dcat:distribution
         <https://kerfors.github.io/cdisc-for-all/catalog#file/base/nci-code-cui-map/nci-code-cui-map.ttl> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#file/base/nci-code-cui-map/nci_code_cui_map.xlsx> ;
@@ -688,7 +688,7 @@ cat:sssom
     dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/Thesaurus_26.09d.FLAT.zip> ;
     dcterms:title "NCI Thesaurus, FLAT file (base graph)" ;
     void:dataDump <https://kerfors.github.io/cdisc-for-all/base/ncit-flat/ncit-flat.ttl> ;
-    void:triples 147732 ;
+    void:triples 249076 ;
     dcat:distribution
         <https://kerfors.github.io/cdisc-for-all/catalog#file/base/ncit-flat/Thesaurus.xlsx> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#file/base/ncit-flat/ncit-flat.ttl> ;
@@ -704,7 +704,7 @@ cat:sssom
     dcterms:source <https://evs.nci.nih.gov/ftp1/CDISC/SDTM/SDTM%20Terminology.txt> ;
     dcterms:title "SDTM Controlled Terminology (base graph)" ;
     void:dataDump <https://kerfors.github.io/cdisc-for-all/base/sdtm-ct/sdtm-ct.ttl> ;
-    void:triples 186596 ;
+    void:triples 372833 ;
     dcat:distribution
         <https://kerfors.github.io/cdisc-for-all/catalog#file/base/sdtm-ct/SDTM_Terminology.xlsx> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#file/base/sdtm-ct/sdtm-ct.ttl> ;
