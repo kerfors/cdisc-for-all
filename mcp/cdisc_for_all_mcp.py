@@ -150,14 +150,15 @@ SELECT ?code ?codelist_name ?submission_value ?nci_preferred_term ?row WHERE {{
 @server.tool()
 def search(text: str) -> str:
     """Is there a CT term, a BC or a Dataset Specialization for this text? Every published cell that
-    contains the text (case-insensitive), in one call over six columns: SDTM CT CDISC Submission
+    contains the text (case-insensitive), in one call over seven columns: SDTM CT CDISC Submission
     Value, CDISC Synonym(s) and NCI Preferred Term; COSMoS BC hierarchy bc_short_name and
-    bc_synonyms; COSMoS Dataset Specialization short_name. One row per matched cell: table, column,
-    cell, the code of its row (SDTM CT Code, bc_id or vlm_group_id), and the codelist or the domain
-    and bc_id (examples/cookbook/15_search_text.rq). Tab-separated rows.
-    No row: no cell of these columns contains the text, in the pinned release. NCIt synonyms are
-    not searched. The match is a substring of
-    the text as given: also search a word or an abbreviation alone before reading no row as absence."""
+    bc_synonyms; COSMoS Dataset Specialization short_name; NCIt FLAT synonyms (one cell per concept,
+    names separated by "|"). One row per matched cell: table, column, cell, the code of its row (SDTM
+    CT Code, bc_id, vlm_group_id or NCIt code), and the codelist or the domain and bc_id
+    (examples/cookbook/15_search_text.rq). Tab-separated rows.
+    No row: no cell of these columns contains the text, in the pinned release (NCIt is carried for
+    the concepts in scope). The match is a substring of the text as given: also search a word or
+    an abbreviation alone before reading no row as absence."""
     if not text:
         raise ToolError('text is empty')
     literal = text.replace('\\', '\\\\').replace('"', '\\"').replace('\n', '\\n').replace('\r', '\\r')
@@ -167,7 +168,7 @@ def search(text: str) -> str:
         raise ToolError('15_search_text.rq: expected one line VALUES ?text { "..." }')
     out = table(query(rq))
     if '\n' not in out:
-        out += '\n(no row: no cell of the six searched columns contains the text, in the pinned release)'
+        out += '\n(no row: no cell of the seven searched columns contains the text, in the pinned release)'
     return out
 
 

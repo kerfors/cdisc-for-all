@@ -3,9 +3,9 @@ text, from a clone, with no MCP server.
 
     python examples/search_text.py "Borg CR10"
 
-Reads the two published base graphs the recipe uses (SDTM CT and COSMoS), each checked against
+Reads the three published base graphs the recipe uses (SDTM CT, COSMoS, NCIt FLAT), each checked against
 the SHA-256 that catalog.ttl gives, and prints the result as tab-separated rows: one per published
-cell of the six searched columns that contains the text (case-insensitive). No row means no such
+cell of the seven searched columns that contains the text (case-insensitive). No row means no such
 cell in the pinned release (the recipe's header says what is and is not searched). Needs pyoxigraph
 (requirements.txt)."""
 import hashlib
@@ -17,7 +17,7 @@ from pyoxigraph import QueryResultsFormat, RdfFormat, Store
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 QUERY = REPO_ROOT / 'examples' / 'cookbook' / '15_search_text.rq'
-GRAPHS = ['base/sdtm-ct/sdtm-ct.ttl', 'base/cosmos/cosmos.ttl']
+GRAPHS = ['base/sdtm-ct/sdtm-ct.ttl', 'base/cosmos/cosmos.ttl', 'base/ncit-flat/ncit-flat.ttl']
 SITE = 'https://kerfors.github.io/cdisc-for-all/'
 VALUES = re.compile(r'VALUES \?text \{ "[^"]*" \}')
 SHA = '''
