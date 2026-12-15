@@ -30,7 +30,7 @@ PREFIX csdtm: <https://www.cdisc.org/cosmos/sdtm_v1.0/>
 Common tasks:
 
 - Find a test by text: MCP tool `find_test`, or cookbook recipe 01.
-- Is there a CT term, a BC or a Dataset Specialization for a text (or none)? MCP tool `search`, or cookbook recipe 15 (from a clone: `python examples/search_text.py "text"`): every cell of SDTM CT CDISC Submission Value, CDISC Synonym(s) and NCI Preferred Term, COSMoS bc_short_name and bc_synonyms and Dataset Specialization short_name that contains the text, with its table, column and code. No row means not found in those columns in the pinned release. The match is a substring: also try a word or an abbreviation alone.
+- Is there a CT term, a BC or a Dataset Specialization for a text (or none)? MCP tool `search`, or cookbook recipe 15 (from a clone: `python examples/search_text.py "text"`): every cell of SDTM CT CDISC Submission Value, CDISC Synonym(s) and NCI Preferred Term, COSMoS bc_short_name and bc_synonyms, Dataset Specialization short_name and NCIt FLAT synonyms that contains the text, with its table, column and code. No row means not found in those columns in the pinned release. The match is a substring: also try a word or an abbreviation alone.
 - The Dataset Specializations of a test, with the values each sets (specimen, category, method, units, LOINC code): MCP tool `dss_summary` with the test's C-code, or cookbook recipe 14: the Specializations whose --TESTCD row assigns the test. `dss_summary` with `by="bc"`, or recipe 13, also takes the route through the BC, which adds for example GLUCPE to GLUC. By the test code cell alone, in the base graph (the Specializations whose --TESTCD row assigns GLUC):
 
 ```sparql

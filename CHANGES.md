@@ -401,3 +401,11 @@ Kerstin, round 3 feedback (access and tooling, "a query for absence"): in a mapp
 **Code.** Cookbook recipe 15 (`examples/cookbook/15_search_text.rq`): one text, every published cell that contains it (case-insensitive) in six columns: SDTM CT CDISC Submission Value, CDISC Synonym(s) and NCI Preferred Term; the COSMoS BC hierarchy bc_short_name and bc_synonyms; the COSMoS Dataset Specialization short_name. One row per matched cell, with its table and column as published and the code of its row (SDTM CT Code, bc_id, vlm_group_id); a Specialization, one table row per variable, is given once. The MCP server gets the tool `search`, which runs the recipe; `examples/search_text.py` runs it from a clone, over the two base graphs it reads (SHA-256 checked against catalog.ttl), for use without the MCP server. The llms.txt text in `cfa.catalog` names the tool and the recipe. No graph changes: this is a query over the published cells.
 
 **Content.** The result of recipe 15 for its example; llms.txt regenerated (catalog.ttl unchanged); README and the cookbook README: the tool, the recipe, what an empty result means (no such cell in the six columns in the pinned release; SDTM CT is carried for the codelists in scope only; the match is a substring), and that the MCP server runs on the user's own computer, with the clone route for an assistant that cannot start one.
+
+## Search: NCIt synonyms as a seventh column (2026-12-15)
+
+Kerstin: also the NCIt synonyms.
+
+**Code.** Recipe 15 also searches the NCIt FLAT column synonyms (one cell per concept, the names separated by "|", as published); a hit gives the NCIt code. `examples/search_text.py` reads the NCIt FLAT graph too. The MCP tool `search` and the llms.txt text name the seventh column.
+
+**Content.** The result of recipe 15 for its example; llms.txt regenerated; README and the cookbook README.
