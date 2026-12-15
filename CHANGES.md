@@ -417,3 +417,7 @@ Kerstin: a hit in NCIt synonyms showed the whole cell, with its repeated names (
 **Code.** Recipe 15 returns `matched_name` for an NCIt synonyms cell: each name of the cell that contains the text, one result row per distinct name; the cell is split at "|", the separator the NCI EVS ReadMe gives. The cell stays in the result as published. The MCP tool `search` and the cookbook README describe the column.
 
 **Content.** The result of recipe 15 for its example.
+
+## CSVW cross-check text for the full SDTM CT (2026-12-15)
+
+**Code.** `checks/CSVW_Crosscheck.ipynb`: the SDTM CT section no longer says "scoped"; the base graph carries every row, so the comparison covers the whole file. The check itself is unchanged; re-run on the full SDTM CT, every base graph equals the rdf-tabular graph.
