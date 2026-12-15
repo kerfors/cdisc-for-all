@@ -409,3 +409,11 @@ Kerstin: also the NCIt synonyms.
 **Code.** Recipe 15 also searches the NCIt FLAT column synonyms (one cell per concept, the names separated by "|", as published); a hit gives the NCIt code. `examples/search_text.py` reads the NCIt FLAT graph too. The MCP tool `search` and the llms.txt text name the seventh column.
 
 **Content.** The result of recipe 15 for its example; llms.txt regenerated; README and the cookbook README.
+
+## Search: the matched name of an NCIt synonyms cell (2026-12-15)
+
+Kerstin: a hit in NCIt synonyms showed the whole cell, with its repeated names (C172564).
+
+**Code.** Recipe 15 returns `matched_name` for an NCIt synonyms cell: each name of the cell that contains the text, one result row per distinct name; the cell is split at "|", the separator the NCI EVS ReadMe gives. The cell stays in the result as published. The MCP tool `search` and the cookbook README describe the column.
+
+**Content.** The result of recipe 15 for its example.
