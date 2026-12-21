@@ -476,3 +476,11 @@ A review query should test what a published rule states, not an expectation of o
 
 **Content.** The results of the cookbook, the review queries page, llms.txt; README, the cookbook README and IDEAS.md.
 
+
+## The COSMoS curation guidelines pinned as a rule document (2026-12-21)
+
+Review queries are to test only what a published rule states. The rules for COSMoS content are in CDISC's "BC Curation Principles and Completion GLs.xlsx" (COSMoS `bc_starter_package/doc/`), so the file is pinned before a review query cites it.
+
+**Code.** `checks/release_check.py` quotes the path of a pinned COSMoS file in the raw GitHub URL, since this file name has spaces.
+
+**Content.** Reference_Versions.json pins the guidelines file in the COSMoS pin (same commit), read by the review queries as a rule document. The COSMoS Provenance, its Excel views (Provenance sheet) and the catalogue rebuilt; the graphs are unchanged.

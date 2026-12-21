@@ -24,6 +24,10 @@
    "model/cosmos_sdtm_model.yaml": {
     "sha256": "0f845febaf952e29d1dc62a0165962e92439b8125b1769bc3bfae8ef933235cc",
     "read_by": "linked (rule document: the COSMoS authored model)"
+   },
+   "bc_starter_package/doc/BC Curation Principles and Completion GLs.xlsx": {
+    "sha256": "55fbe35b9125a02ffd4d703c71b3937a0af5d73e4857d61b66e95e08378ce3b8",
+    "read_by": "examples (rule document: the COSMoS curation principles and completion guidelines, the rules the review queries test)"
    }
   }
  },
