@@ -13,7 +13,6 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 QUERIES = REPO_ROOT / 'examples'
 RESULTS = REPO_ROOT / 'examples' / 'cookbook' / 'results'
-GITHUB = 'https://github.com/kerfors/cdisc-for-all/blob/main/'
 # Result tables shown in groups: the column whose first value (before the separator) names the group
 GROUP_BY = {}
 
