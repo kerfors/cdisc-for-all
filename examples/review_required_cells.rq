@@ -1,0 +1,41 @@
+# Review query: rows of the COSMoS BC table and Dataset Specialization table with no value in
+# a column that the COSMoS curation guidelines mark Required.
+#
+# Rule: "BC Curation Principles and Completion GLs.xlsx" (pinned in Reference_Versions.json),
+# sheet "Curation and Mapping Guidelines", column "Required" = Y. Conceptual BC Template:
+# package_date (D2), bc_categories (D3), bc_id (D6), short_name (D15), definition (D23); for a
+# Data Element Concept, that is a row with a dec_id: dec_label (D35) and data_type (D37). SDTM
+# Dataset Specialization Template: package_date (D41), sdtmig_start_version (D44), domain (D47),
+# vlm_source (D48), vlm_group_id (D51), short_name (D56), sdtm_variable (D57), nsv_flag (D59).
+# data_type of a Dataset Specialization (D68) is required only on vlm_target rows (B68) and is
+# not tested here. A BC table row without a dec_id is a BC without Data Element Concepts: its
+# dec_label and data_type are not tested. Returned: the table, the row's key cells and the
+# column with no value.
+
+SELECT ?table ?bc_id ?dec_id ?domain ?vlm_group_id ?sdtm_variable ?column
+WHERE {
+    {
+        BIND("cdisc_biomedical_concepts_latest" AS ?table)
+        ?row a <https://kerfors.github.io/cdisc-for-all/def/cosmos#cdisc_biomedical_concepts_latest> .
+        OPTIONAL { ?row <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#bc_id> ?bc_id }
+        OPTIONAL { ?row <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#dec_id> ?dec_id }
+        VALUES (?column ?dec_only) {
+            ("package_date" false) ("bc_categories" false) ("bc_id" false) ("short_name" false) ("definition" false)
+            ("dec_label" true) ("data_type" true)
+        }
+        FILTER(!?dec_only || BOUND(?dec_id))
+        BIND(IRI(CONCAT("https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#", ?column)) AS ?p)
+    }
+    UNION
+    {
+        BIND("cdisc_sdtm_dataset_specializations_latest" AS ?table)
+        ?row a <https://kerfors.github.io/cdisc-for-all/def/cosmos#cdisc_sdtm_dataset_specializations_latest> .
+        OPTIONAL { ?row <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#domain> ?domain }
+        OPTIONAL { ?row <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_group_id> ?vlm_group_id }
+        OPTIONAL { ?row <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ?sdtm_variable }
+        VALUES ?column { "package_date" "sdtmig_start_version" "domain" "vlm_source" "vlm_group_id" "short_name" "sdtm_variable" "nsv_flag" }
+        BIND(IRI(CONCAT("https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#", ?column)) AS ?p)
+    }
+    FILTER NOT EXISTS { ?row ?p ?any }
+}
+ORDER BY ?table ?column ?bc_id ?dec_id ?domain ?vlm_group_id ?sdtm_variable
