@@ -514,3 +514,9 @@ Link_Check states where the published content does not resolve for one set of pi
 **Code.** `examples/link_check_diff.py` reads `linked/link-check.ttl` and Reference_Versions.json at two git refs and writes one HTML page: per link, the results only in the older report, only in the newer, and in both with another shape, Value or reason; for a result in one report only, whether its row is in the base graph at the other ref. A result is the same when its IRI is the same. The page states no cause. The llms.txt text in `cfa.catalog` names the page.
 
 **Content.** The page for the two latest release tags; README, the example pages README, the start page and llms.txt name it.
+
+## Review queries page: what this is (2026-12-21)
+
+**Code.** `examples/review_queries_page.py`: the page opens with what the review queries are (questions in SPARQL over the published tables read as linked RDF graphs, each testing one rule of the pinned COSMoS curation guidelines as written) and what the links add (one language over one pinned set of sources; the query that crosses standards; the checks across standards on the Link_Check page).
+
+**Content.** The review queries page rewritten.
