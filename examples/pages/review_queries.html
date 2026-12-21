@@ -17,6 +17,7 @@ summary { cursor: pointer; margin: 0.3em 0; } .muted { color: #666; }
 <tr><td><a href="#review_assigned_value_without_term">review_assigned_value_without_term</a></td><td>Dataset Specialization variable rows that assign a value and name a codelist, but give no assigned term (no NCIt code for the value).</td><td class="n">17</td></tr>
 <tr><td><a href="#review_dec_data_type_valid_values">review_dec_data_type_valid_values</a></td><td>Data Element Concept rows of the Biomedical Concept table whose data_type is not one of the valid values of the COSMoS curation guidelines.</td><td class="n">8</td></tr>
 <tr><td><a href="#review_dss_valid_values">review_dss_valid_values</a></td><td>Dataset Specialization rows with a cell whose value is not one of the valid values the COSMoS curation guidelines give for that column.</td><td class="n">0</td></tr>
+<tr><td><a href="#review_required_cells">review_required_cells</a></td><td>rows of the COSMoS BC table and Dataset Specialization table with no value in a column that the COSMoS curation guidelines mark Required.</td><td class="n">0</td></tr>
 <tr><td><a href="#review_result_scales_valid_values">review_result_scales_valid_values</a></td><td>Biomedical Concept rows whose result_scales give a value that is not one of the valid Result Scale entries of the COSMoS curation guidelines.</td><td class="n">0</td></tr>
 </table>
 <h2 id="review_assigned_value_without_term">review_assigned_value_without_term <span class="muted">(17 rows)</span></h2>
@@ -146,6 +147,54 @@ WHERE {
 ORDER BY ?column ?domain ?vlm_group_id ?sdtm_variable
 </pre></details>
 <table><tr><th>domain</th><th>vlm_group_id</th><th>sdtm_variable</th><th>column</th><th>value</th></tr>
+</table>
+<h2 id="review_required_cells">review_required_cells <span class="muted">(0 rows)</span></h2>
+<p><b>rows of the COSMoS BC table and Dataset Specialization table with no value in a column that the COSMoS curation guidelines mark Required.</b></p>
+<p class="comment">Rule: &quot;BC Curation Principles and Completion GLs.xlsx&quot; (pinned in Reference_Versions.json), sheet &quot;Curation and Mapping Guidelines&quot;, column &quot;Required&quot; = Y. Conceptual BC Template: package_date (D2), bc_categories (D3), bc_id (D6), short_name (D15), definition (D23); for a Data Element Concept, that is a row with a dec_id: dec_label (D35) and data_type (D37). SDTM Dataset Specialization Template: package_date (D41), sdtmig_start_version (D44), domain (D47), vlm_source (D48), vlm_group_id (D51), short_name (D56), sdtm_variable (D57), nsv_flag (D59). data_type of a Dataset Specialization (D68) is required only on vlm_target rows (B68) and is not tested here. A BC table row without a dec_id is a BC without Data Element Concepts: its dec_label and data_type are not tested. Returned: the table, the row&#x27;s key cells and the column with no value.</p>
+<p class="muted"><a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/review_required_cells.rq">review_required_cells.rq</a> · <a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/cookbook/results/review_required_cells.csv">review_required_cells.csv</a></p>
+<details><summary>Query</summary><pre># Review query: rows of the COSMoS BC table and Dataset Specialization table with no value in
+# a column that the COSMoS curation guidelines mark Required.
+#
+# Rule: &quot;BC Curation Principles and Completion GLs.xlsx&quot; (pinned in Reference_Versions.json),
+# sheet &quot;Curation and Mapping Guidelines&quot;, column &quot;Required&quot; = Y. Conceptual BC Template:
+# package_date (D2), bc_categories (D3), bc_id (D6), short_name (D15), definition (D23); for a
+# Data Element Concept, that is a row with a dec_id: dec_label (D35) and data_type (D37). SDTM
+# Dataset Specialization Template: package_date (D41), sdtmig_start_version (D44), domain (D47),
+# vlm_source (D48), vlm_group_id (D51), short_name (D56), sdtm_variable (D57), nsv_flag (D59).
+# data_type of a Dataset Specialization (D68) is required only on vlm_target rows (B68) and is
+# not tested here. A BC table row without a dec_id is a BC without Data Element Concepts: its
+# dec_label and data_type are not tested. Returned: the table, the row&#x27;s key cells and the
+# column with no value.
+
+SELECT ?table ?bc_id ?dec_id ?domain ?vlm_group_id ?sdtm_variable ?column
+WHERE {
+    {
+        BIND(&quot;cdisc_biomedical_concepts_latest&quot; AS ?table)
+        ?row a &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos#cdisc_biomedical_concepts_latest&gt; .
+        OPTIONAL { ?row &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#bc_id&gt; ?bc_id }
+        OPTIONAL { ?row &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#dec_id&gt; ?dec_id }
+        VALUES (?column ?dec_only) {
+            (&quot;package_date&quot; false) (&quot;bc_categories&quot; false) (&quot;bc_id&quot; false) (&quot;short_name&quot; false) (&quot;definition&quot; false)
+            (&quot;dec_label&quot; true) (&quot;data_type&quot; true)
+        }
+        FILTER(!?dec_only || BOUND(?dec_id))
+        BIND(IRI(CONCAT(&quot;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#&quot;, ?column)) AS ?p)
+    }
+    UNION
+    {
+        BIND(&quot;cdisc_sdtm_dataset_specializations_latest&quot; AS ?table)
+        ?row a &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos#cdisc_sdtm_dataset_specializations_latest&gt; .
+        OPTIONAL { ?row &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#domain&gt; ?domain }
+        OPTIONAL { ?row &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_group_id&gt; ?vlm_group_id }
+        OPTIONAL { ?row &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable&gt; ?sdtm_variable }
+        VALUES ?column { &quot;package_date&quot; &quot;sdtmig_start_version&quot; &quot;domain&quot; &quot;vlm_source&quot; &quot;vlm_group_id&quot; &quot;short_name&quot; &quot;sdtm_variable&quot; &quot;nsv_flag&quot; }
+        BIND(IRI(CONCAT(&quot;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#&quot;, ?column)) AS ?p)
+    }
+    FILTER NOT EXISTS { ?row ?p ?any }
+}
+ORDER BY ?table ?column ?bc_id ?dec_id ?domain ?vlm_group_id ?sdtm_variable
+</pre></details>
+<table><tr><th>table</th><th>bc_id</th><th>dec_id</th><th>domain</th><th>vlm_group_id</th><th>sdtm_variable</th><th>column</th></tr>
 </table>
 <h2 id="review_result_scales_valid_values">review_result_scales_valid_values <span class="muted">(0 rows)</span></h2>
 <p><b>Biomedical Concept rows whose result_scales give a value that is not one of the valid Result Scale entries of the COSMoS curation guidelines.</b></p>

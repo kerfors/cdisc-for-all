@@ -492,3 +492,9 @@ The first review queries that test a rule of the pinned COSMoS curation guidelin
 **Code.** Three review queries in `examples/`: `review_result_scales_valid_values.rq` (BC result_scales, each part at ";", in the BC table and the BC hierarchy table), `review_dec_data_type_valid_values.rq` (DEC data_type; the comment states that COSMoS's own model also allows float, and the query tests the guidelines as written) and `review_dss_valid_values.rq` (the Dataset Specialization columns that have valid values, one result row per cell). Each comment quotes the guideline cell it tests. An empty cell is not returned. The llms.txt text in `cfa.catalog` names the queries.
 
 **Content.** The results of the three queries for the current pins, the review queries page, llms.txt; README and the cookbook README name them.
+
+## Review query: the Required columns of the COSMoS curation guidelines (2026-12-21)
+
+**Code.** `examples/review_required_cells.rq`: BC table and Dataset Specialization table rows with no value in a column the guidelines mark Required. A BC table row without a dec_id is a BC without Data Element Concepts (the Curation Principles: a parent BC does not include DECs), so its DEC columns are not tested; Dataset Specialization data_type, required only on vlm_target rows, is left to a conditional query. The llms.txt text in `cfa.catalog` names the query.
+
+**Content.** Its result for the current pins, the review queries page, llms.txt; README and the cookbook README name it.
