@@ -1,0 +1,33 @@
+# Review query: Dataset Specialization rows with a cell whose value is not one of the valid
+# values the COSMoS curation guidelines give for that column.
+#
+# Rule: "BC Curation Principles and Completion GLs.xlsx" (pinned in Reference_Versions.json),
+# sheet "Curation and Mapping Guidelines", SDTM Dataset Specialization Template, column "Valid
+# Values": nsv_flag N; Y (C59); role Qualifier; Timing; Topic; Identifier (C67); data_type
+# datetime; float; integer; text; durationDatetime (C68); mandatory_variable N; Y (C77);
+# mandatory_value N; Y (C83); origin_type Assigned; Collected; Derived; Predecessor; Protocol
+# (C90); origin_source Investigator; Sponsor; Subject; Vendor (C92); comparator EQ; IN (C94);
+# vlm_target Y (C95). Returned: domain, vlm_group_id, sdtm_variable, the column and its value as
+# published. An empty cell is not returned here.
+
+SELECT ?domain ?vlm_group_id ?sdtm_variable ?column ?value
+WHERE {
+    VALUES (?column ?valid) {
+        ("nsv_flag" "N|Y")
+        ("role" "Qualifier|Timing|Topic|Identifier")
+        ("data_type" "datetime|float|integer|text|durationDatetime")
+        ("mandatory_variable" "N|Y")
+        ("mandatory_value" "N|Y")
+        ("origin_type" "Assigned|Collected|Derived|Predecessor|Protocol")
+        ("origin_source" "Investigator|Sponsor|Subject|Vendor")
+        ("comparator" "EQ|IN")
+        ("vlm_target" "Y")
+    }
+    BIND(IRI(CONCAT("https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#", ?column)) AS ?p)
+    ?row ?p ?value ;
+         <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#domain> ?domain ;
+         <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_group_id> ?vlm_group_id ;
+         <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ?sdtm_variable .
+    FILTER(!REGEX(?value, CONCAT("^(", ?valid, ")$")))
+}
+ORDER BY ?column ?domain ?vlm_group_id ?sdtm_variable

@@ -1,0 +1,21 @@
+# Review query: Data Element Concept rows of the Biomedical Concept table whose data_type is
+# not one of the valid values of the COSMoS curation guidelines.
+#
+# Rule: "BC Curation Principles and Completion GLs.xlsx" (pinned in Reference_Versions.json),
+# sheet "Curation and Mapping Guidelines", Conceptual BC Template, data_type: "Enter a data
+# type that corresponds with the BC attribute" (B37); valid values boolean; date; datetime;
+# decimal; integer; string; duration; uri (C37). COSMoS's own model (model/cosmos_bc_model.yaml,
+# pinned in Reference_Versions.json, DataElementConceptDataTypeEnum) lists the same values and
+# float; this query tests the guidelines as written. Returned: bc_id, short_name, dec_id, dec_label
+# and data_type as published. A row without a data_type cell is not returned here.
+
+SELECT ?bc_id ?short_name ?dec_id ?dec_label ?data_type
+WHERE {
+    ?row <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#data_type> ?data_type ;
+         <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#bc_id> ?bc_id .
+    OPTIONAL { ?row <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#short_name> ?short_name }
+    OPTIONAL { ?row <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#dec_id> ?dec_id }
+    OPTIONAL { ?row <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#dec_label> ?dec_label }
+    FILTER(?data_type NOT IN ("boolean", "date", "datetime", "decimal", "integer", "string", "duration", "uri"))
+}
+ORDER BY ?bc_id ?dec_id

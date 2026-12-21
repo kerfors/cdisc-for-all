@@ -1,0 +1,30 @@
+# Review query: Biomedical Concept rows whose result_scales give a value that is not one of
+# the valid Result Scale entries of the COSMoS curation guidelines.
+#
+# Rule: "BC Curation Principles and Completion GLs.xlsx" (pinned in Reference_Versions.json),
+# sheet "Curation and Mapping Guidelines", Conceptual BC Template, result_scales: "Valid Result
+# Scale entries are:" (B18) Quantitative; Ordinal; Nominal; Narrative; Temporal (C18).
+# A result_scales cell may give more than one scale, separated by ";" (as COSMoS's own model
+# reads it, schema/cosmos_model.yaml). Both COSMoS tables that publish result_scales are
+# read: the BC table (one row per DEC) and the BC hierarchy table. Returned: the table, bc_id,
+# short_name and the result_scales cell as published, once per distinct row values. An empty
+# cell is not returned (result_scales is not marked Required).
+
+SELECT DISTINCT ?table ?bc_id ?short_name ?result_scales
+WHERE {
+    VALUES (?table ?p_scales ?p_bc ?p_name) {
+        ("cdisc_biomedical_concepts_latest"
+         <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#result_scales>
+         <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#bc_id>
+         <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#short_name>)
+        ("cdisc_biomedical_concepts_hierarchy_latest"
+         <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#result_scales>
+         <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#bc_id>
+         <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#bc_short_name>)
+    }
+    ?row ?p_scales ?result_scales ;
+         ?p_bc ?bc_id .
+    OPTIONAL { ?row ?p_name ?short_name }
+    FILTER(!REGEX(?result_scales, "^(Quantitative|Ordinal|Nominal|Narrative|Temporal)(;(Quantitative|Ordinal|Nominal|Narrative|Temporal))*$"))
+}
+ORDER BY ?table ?bc_id
