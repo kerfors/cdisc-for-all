@@ -22,8 +22,8 @@
 #   "siblings (shared parent)"   the two concepts have a parent in common;
 #   "no direct NCIt path"        none of these (a more distant common ancestor is not looked for).
 #
-# COSMoS Package 19 with SDTM CT 2026-09-25 and NCIt 26.09d: seven Dataset Specializations
-# (EGINTP, GLUCPE, HCGCNCTSERPL, HEIGHT, MICROCYRBC, URORGLN, WEIGHT).
+# COSMoS Package 20 with SDTM CT 2026-09-25 and NCIt 26.09d: seven Dataset Specializations
+# (EGINTP, GLUCPE, HCGCNCTSERPL, HEIGHT, UROBILURINPRES, URORGLN, WEIGHT).
 
 SELECT ?domain ?vlm_group_id ?sdtm_variable ?assigned_term ?test_concept
        ?bc_short_name ?bc_concept ?relation

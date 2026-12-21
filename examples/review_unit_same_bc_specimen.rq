@@ -19,7 +19,7 @@
 #
 # Without the same-specimen condition, units differ for good reasons (RBCBLD 10^12/L, RBCURIN 10^6/L).
 #
-# COSMoS Package 19 with SDTM CT 2026-09-25 and NCIt 26.09d: one pair, GLUCSERPL (mmol/L) and
+# COSMoS Package 20 with SDTM CT 2026-09-25 and NCIt 26.09d: one pair, GLUCSERPL (mmol/L) and
 # GLUCSERPLMT (pmol/L), both SERUM OR PLASMA, BC Glucose Measurement.
 
 SELECT DISTINCT ?bc_short_name ?specimen ?vlm_group_id_1 ?unit_1 ?vlm_group_id_2 ?unit_2
