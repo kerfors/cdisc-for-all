@@ -95,8 +95,6 @@ def page(queries):
         parts.append(f'<h2 id="{e(name)}">{e(name)} <span class="muted">({len(rows)} rows)</span></h2>')
         parts.append(f'<p><b>{e(title)}</b></p>')
         parts += [f'<p class="comment">{e(p)}</p>' for p in paragraphs]
-        parts.append(f'<p class="muted"><a href="{GITHUB}examples/{e(name)}.rq">{e(name)}.rq</a> · '
-                     f'<a href="{GITHUB}examples/cookbook/results/{e(name)}.csv">{e(name)}.csv</a></p>')
         parts.append(f'<details><summary>Query</summary><pre>{e(query)}</pre></details>')
         if name in GROUP_BY:
             column, sep = GROUP_BY[name]
