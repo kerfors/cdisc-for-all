@@ -70,7 +70,7 @@ def check_cosmos(pin):
     if main == pin['commit']:
         return 'current', f"main is the pinned commit {pin['commit'][:7]} ({pin['version']})"
     changed = [path for path, f in pin['files'].items()
-               if sha256(fetch(COSMOS_RAW.format(commit=main, path=path))[0]) != f['sha256']]
+               if sha256(fetch(COSMOS_RAW.format(commit=main, path=urllib.parse.quote(path)))[0]) != f['sha256']]
     if changed:
         return 'newer release', f"main is {main[:7]}, pin {pin['commit'][:7]}; changed on main: {', '.join(changed)}"
     return 'current', f"main is {main[:7]}, pin {pin['commit'][:7]}; every pinned file is the same on main"
