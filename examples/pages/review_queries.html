@@ -15,6 +15,9 @@ summary { cursor: pointer; margin: 0.3em 0; } .muted { color: #666; }
 <p>Questions asked of the published content, as SPARQL over the published graphs, with their results for the current pins (as checked by <code>examples/cookbook/run.py</code>). A row is a place to look, not a finding of this repository. Each query runs over the union of the published base graphs, the link graphs and the COSMoS model graph; no sign-in content is used. Every place where a stated link does not resolve is on the <a href="link_check.html">Link_Check page</a>; these queries ask what Link_Check cannot.</p>
 <table><tr><th>Query</th><th>Question</th><th class="n">Rows</th></tr>
 <tr><td><a href="#review_assigned_value_without_term">review_assigned_value_without_term</a></td><td>Dataset Specialization variable rows that assign a value and name a codelist, but give no assigned term (no NCIt code for the value).</td><td class="n">17</td></tr>
+<tr><td><a href="#review_dec_data_type_valid_values">review_dec_data_type_valid_values</a></td><td>Data Element Concept rows of the Biomedical Concept table whose data_type is not one of the valid values of the COSMoS curation guidelines.</td><td class="n">8</td></tr>
+<tr><td><a href="#review_dss_valid_values">review_dss_valid_values</a></td><td>Dataset Specialization rows with a cell whose value is not one of the valid values the COSMoS curation guidelines give for that column.</td><td class="n">0</td></tr>
+<tr><td><a href="#review_result_scales_valid_values">review_result_scales_valid_values</a></td><td>Biomedical Concept rows whose result_scales give a value that is not one of the valid Result Scale entries of the COSMoS curation guidelines.</td><td class="n">0</td></tr>
 </table>
 <h2 id="review_assigned_value_without_term">review_assigned_value_without_term <span class="muted">(17 rows)</span></h2>
 <p><b>Dataset Specialization variable rows that assign a value and name a codelist, but give no assigned term (no NCIt code for the value).</b></p>
@@ -67,5 +70,118 @@ ORDER BY ?in_codelist ?domain ?vlm_group_id ?sdtm_variable
 <tr><td>QS</td><td>PATCHSURVEYAPPEARANCE</td><td>QSCAT</td><td>C100129</td><td>QSCAT</td><td>TTS ACCEPTABILITY SURVEY - LZZT</td><td>no</td><td>Yes</td></tr>
 <tr><td>QS</td><td>PATCHSURVEYDURABILITY</td><td>QSCAT</td><td>C100129</td><td>QSCAT</td><td>TTS ACCEPTABILITY SURVEY - LZZT</td><td>no</td><td>Yes</td></tr>
 <tr><td>QS</td><td>PATCHSURVEYSIZE</td><td>QSCAT</td><td>C100129</td><td>QSCAT</td><td>TTS ACCEPTABILITY SURVEY - LZZT</td><td>no</td><td>Yes</td></tr>
+</table>
+<h2 id="review_dec_data_type_valid_values">review_dec_data_type_valid_values <span class="muted">(8 rows)</span></h2>
+<p><b>Data Element Concept rows of the Biomedical Concept table whose data_type is not one of the valid values of the COSMoS curation guidelines.</b></p>
+<p class="comment">Rule: &quot;BC Curation Principles and Completion GLs.xlsx&quot; (pinned in Reference_Versions.json), sheet &quot;Curation and Mapping Guidelines&quot;, Conceptual BC Template, data_type: &quot;Enter a data type that corresponds with the BC attribute&quot; (B37); valid values boolean; date; datetime; decimal; integer; string; duration; uri (C37). COSMoS&#x27;s own model (model/cosmos_bc_model.yaml, pinned in Reference_Versions.json, DataElementConceptDataTypeEnum) lists the same values and float; this query tests the guidelines as written. Returned: bc_id, short_name, dec_id, dec_label and data_type as published. A row without a data_type cell is not returned here.</p>
+<p class="muted"><a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/review_dec_data_type_valid_values.rq">review_dec_data_type_valid_values.rq</a> · <a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/cookbook/results/review_dec_data_type_valid_values.csv">review_dec_data_type_valid_values.csv</a></p>
+<details><summary>Query</summary><pre># Review query: Data Element Concept rows of the Biomedical Concept table whose data_type is
+# not one of the valid values of the COSMoS curation guidelines.
+#
+# Rule: &quot;BC Curation Principles and Completion GLs.xlsx&quot; (pinned in Reference_Versions.json),
+# sheet &quot;Curation and Mapping Guidelines&quot;, Conceptual BC Template, data_type: &quot;Enter a data
+# type that corresponds with the BC attribute&quot; (B37); valid values boolean; date; datetime;
+# decimal; integer; string; duration; uri (C37). COSMoS&#x27;s own model (model/cosmos_bc_model.yaml,
+# pinned in Reference_Versions.json, DataElementConceptDataTypeEnum) lists the same values and
+# float; this query tests the guidelines as written. Returned: bc_id, short_name, dec_id, dec_label
+# and data_type as published. A row without a data_type cell is not returned here.
+
+SELECT ?bc_id ?short_name ?dec_id ?dec_label ?data_type
+WHERE {
+    ?row &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#data_type&gt; ?data_type ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#bc_id&gt; ?bc_id .
+    OPTIONAL { ?row &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#short_name&gt; ?short_name }
+    OPTIONAL { ?row &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#dec_id&gt; ?dec_id }
+    OPTIONAL { ?row &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#dec_label&gt; ?dec_label }
+    FILTER(?data_type NOT IN (&quot;boolean&quot;, &quot;date&quot;, &quot;datetime&quot;, &quot;decimal&quot;, &quot;integer&quot;, &quot;string&quot;, &quot;duration&quot;, &quot;uri&quot;))
+}
+ORDER BY ?bc_id ?dec_id
+</pre></details>
+<table><tr><th>bc_id</th><th>short_name</th><th>dec_id</th><th>dec_label</th><th>data_type</th></tr>
+<tr><td>C170562</td><td>Prepared Amount</td><td>C70856</td><td>Observation Result</td><td>float</td></tr>
+<tr><td>C170563</td><td>Remaining Amount</td><td>C70856</td><td>Observation Result</td><td>float</td></tr>
+<tr><td>C174311</td><td>Oxygen Saturation/Fraction Inspired O2</td><td>C70856</td><td>Observation Result</td><td>float</td></tr>
+<tr><td>C189430</td><td>Lost Amount</td><td>C70856</td><td>Observation Result</td><td>float</td></tr>
+<tr><td>C202343</td><td>Expected Remaining Amount</td><td>C70856</td><td>Observation Result</td><td>float</td></tr>
+<tr><td>C38082</td><td>Fraction of Inspired Oxygen</td><td>C70856</td><td>Observation Result</td><td>float</td></tr>
+<tr><td>C78721</td><td>Dispensed Amount</td><td>C70856</td><td>Observation Result</td><td>float</td></tr>
+<tr><td>C78722</td><td>Returned Amount</td><td>C70856</td><td>Observation Result</td><td>float</td></tr>
+</table>
+<h2 id="review_dss_valid_values">review_dss_valid_values <span class="muted">(0 rows)</span></h2>
+<p><b>Dataset Specialization rows with a cell whose value is not one of the valid values the COSMoS curation guidelines give for that column.</b></p>
+<p class="comment">Rule: &quot;BC Curation Principles and Completion GLs.xlsx&quot; (pinned in Reference_Versions.json), sheet &quot;Curation and Mapping Guidelines&quot;, SDTM Dataset Specialization Template, column &quot;Valid Values&quot;: nsv_flag N; Y (C59); role Qualifier; Timing; Topic; Identifier (C67); data_type datetime; float; integer; text; durationDatetime (C68); mandatory_variable N; Y (C77); mandatory_value N; Y (C83); origin_type Assigned; Collected; Derived; Predecessor; Protocol (C90); origin_source Investigator; Sponsor; Subject; Vendor (C92); comparator EQ; IN (C94); vlm_target Y (C95). Returned: domain, vlm_group_id, sdtm_variable, the column and its value as published. An empty cell is not returned here.</p>
+<p class="muted"><a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/review_dss_valid_values.rq">review_dss_valid_values.rq</a> · <a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/cookbook/results/review_dss_valid_values.csv">review_dss_valid_values.csv</a></p>
+<details><summary>Query</summary><pre># Review query: Dataset Specialization rows with a cell whose value is not one of the valid
+# values the COSMoS curation guidelines give for that column.
+#
+# Rule: &quot;BC Curation Principles and Completion GLs.xlsx&quot; (pinned in Reference_Versions.json),
+# sheet &quot;Curation and Mapping Guidelines&quot;, SDTM Dataset Specialization Template, column &quot;Valid
+# Values&quot;: nsv_flag N; Y (C59); role Qualifier; Timing; Topic; Identifier (C67); data_type
+# datetime; float; integer; text; durationDatetime (C68); mandatory_variable N; Y (C77);
+# mandatory_value N; Y (C83); origin_type Assigned; Collected; Derived; Predecessor; Protocol
+# (C90); origin_source Investigator; Sponsor; Subject; Vendor (C92); comparator EQ; IN (C94);
+# vlm_target Y (C95). Returned: domain, vlm_group_id, sdtm_variable, the column and its value as
+# published. An empty cell is not returned here.
+
+SELECT ?domain ?vlm_group_id ?sdtm_variable ?column ?value
+WHERE {
+    VALUES (?column ?valid) {
+        (&quot;nsv_flag&quot; &quot;N|Y&quot;)
+        (&quot;role&quot; &quot;Qualifier|Timing|Topic|Identifier&quot;)
+        (&quot;data_type&quot; &quot;datetime|float|integer|text|durationDatetime&quot;)
+        (&quot;mandatory_variable&quot; &quot;N|Y&quot;)
+        (&quot;mandatory_value&quot; &quot;N|Y&quot;)
+        (&quot;origin_type&quot; &quot;Assigned|Collected|Derived|Predecessor|Protocol&quot;)
+        (&quot;origin_source&quot; &quot;Investigator|Sponsor|Subject|Vendor&quot;)
+        (&quot;comparator&quot; &quot;EQ|IN&quot;)
+        (&quot;vlm_target&quot; &quot;Y&quot;)
+    }
+    BIND(IRI(CONCAT(&quot;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#&quot;, ?column)) AS ?p)
+    ?row ?p ?value ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#domain&gt; ?domain ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_group_id&gt; ?vlm_group_id ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable&gt; ?sdtm_variable .
+    FILTER(!REGEX(?value, CONCAT(&quot;^(&quot;, ?valid, &quot;)$&quot;)))
+}
+ORDER BY ?column ?domain ?vlm_group_id ?sdtm_variable
+</pre></details>
+<table><tr><th>domain</th><th>vlm_group_id</th><th>sdtm_variable</th><th>column</th><th>value</th></tr>
+</table>
+<h2 id="review_result_scales_valid_values">review_result_scales_valid_values <span class="muted">(0 rows)</span></h2>
+<p><b>Biomedical Concept rows whose result_scales give a value that is not one of the valid Result Scale entries of the COSMoS curation guidelines.</b></p>
+<p class="comment">Rule: &quot;BC Curation Principles and Completion GLs.xlsx&quot; (pinned in Reference_Versions.json), sheet &quot;Curation and Mapping Guidelines&quot;, Conceptual BC Template, result_scales: &quot;Valid Result Scale entries are:&quot; (B18) Quantitative; Ordinal; Nominal; Narrative; Temporal (C18). A result_scales cell may give more than one scale, separated by &quot;;&quot; (as COSMoS&#x27;s own model reads it, schema/cosmos_model.yaml). Both COSMoS tables that publish result_scales are read: the BC table (one row per DEC) and the BC hierarchy table. Returned: the table, bc_id, short_name and the result_scales cell as published, once per distinct row values. An empty cell is not returned (result_scales is not marked Required).</p>
+<p class="muted"><a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/review_result_scales_valid_values.rq">review_result_scales_valid_values.rq</a> · <a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/cookbook/results/review_result_scales_valid_values.csv">review_result_scales_valid_values.csv</a></p>
+<details><summary>Query</summary><pre># Review query: Biomedical Concept rows whose result_scales give a value that is not one of
+# the valid Result Scale entries of the COSMoS curation guidelines.
+#
+# Rule: &quot;BC Curation Principles and Completion GLs.xlsx&quot; (pinned in Reference_Versions.json),
+# sheet &quot;Curation and Mapping Guidelines&quot;, Conceptual BC Template, result_scales: &quot;Valid Result
+# Scale entries are:&quot; (B18) Quantitative; Ordinal; Nominal; Narrative; Temporal (C18).
+# A result_scales cell may give more than one scale, separated by &quot;;&quot; (as COSMoS&#x27;s own model
+# reads it, schema/cosmos_model.yaml). Both COSMoS tables that publish result_scales are
+# read: the BC table (one row per DEC) and the BC hierarchy table. Returned: the table, bc_id,
+# short_name and the result_scales cell as published, once per distinct row values. An empty
+# cell is not returned (result_scales is not marked Required).
+
+SELECT DISTINCT ?table ?bc_id ?short_name ?result_scales
+WHERE {
+    VALUES (?table ?p_scales ?p_bc ?p_name) {
+        (&quot;cdisc_biomedical_concepts_latest&quot;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#result_scales&gt;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#bc_id&gt;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#short_name&gt;)
+        (&quot;cdisc_biomedical_concepts_hierarchy_latest&quot;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#result_scales&gt;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#bc_id&gt;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#bc_short_name&gt;)
+    }
+    ?row ?p_scales ?result_scales ;
+         ?p_bc ?bc_id .
+    OPTIONAL { ?row ?p_name ?short_name }
+    FILTER(!REGEX(?result_scales, &quot;^(Quantitative|Ordinal|Nominal|Narrative|Temporal)(;(Quantitative|Ordinal|Nominal|Narrative|Temporal))*$&quot;))
+}
+ORDER BY ?table ?bc_id
+</pre></details>
+<table><tr><th>table</th><th>bc_id</th><th>short_name</th><th>result_scales</th></tr>
 </table>
 </body></html>

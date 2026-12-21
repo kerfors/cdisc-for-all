@@ -1,0 +1,9 @@
+bc_id,short_name,dec_id,dec_label,data_type
+C170562,Prepared Amount,C70856,Observation Result,float
+C170563,Remaining Amount,C70856,Observation Result,float
+C174311,Oxygen Saturation/Fraction Inspired O2,C70856,Observation Result,float
+C189430,Lost Amount,C70856,Observation Result,float
+C202343,Expected Remaining Amount,C70856,Observation Result,float
+C38082,Fraction of Inspired Oxygen,C70856,Observation Result,float
+C78721,Dispensed Amount,C70856,Observation Result,float
+C78722,Returned Amount,C70856,Observation Result,float

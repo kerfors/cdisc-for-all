@@ -484,3 +484,11 @@ Review queries are to test only what a published rule states. The rules for COSM
 **Code.** `checks/release_check.py` quotes the path of a pinned COSMoS file in the raw GitHub URL, since this file name has spaces.
 
 **Content.** Reference_Versions.json pins the guidelines file in the COSMoS pin (same commit), read by the review queries as a rule document. The COSMoS Provenance, its Excel views (Provenance sheet) and the catalogue rebuilt; the graphs are unchanged.
+
+## Review queries: the valid values of the COSMoS curation guidelines (2026-12-21)
+
+The first review queries that test a rule of the pinned COSMoS curation guidelines: the column "Valid Values" of the sheet "Curation and Mapping Guidelines".
+
+**Code.** Three review queries in `examples/`: `review_result_scales_valid_values.rq` (BC result_scales, each part at ";", in the BC table and the BC hierarchy table), `review_dec_data_type_valid_values.rq` (DEC data_type; the comment states that COSMoS's own model also allows float, and the query tests the guidelines as written) and `review_dss_valid_values.rq` (the Dataset Specialization columns that have valid values, one result row per cell). Each comment quotes the guideline cell it tests. An empty cell is not returned. The llms.txt text in `cfa.catalog` names the queries.
+
+**Content.** The results of the three queries for the current pins, the review queries page, llms.txt; README and the cookbook README name them.
