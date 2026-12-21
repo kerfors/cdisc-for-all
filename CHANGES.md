@@ -520,3 +520,5 @@ Link_Check states where the published content does not resolve for one set of pi
 **Code.** `examples/review_queries_page.py`: the page opens with what the review queries are (questions in SPARQL over the published tables read as linked RDF graphs, each testing one rule of the pinned COSMoS curation guidelines as written) and what the links add (one language over one pinned set of sources; the query that crosses standards; the checks across standards on the Link_Check page).
 
 **Content.** The review queries page rewritten.
+
+The page no longer links each query to its .rq and .csv files: the query text is on the page, and the result table is the .csv.
