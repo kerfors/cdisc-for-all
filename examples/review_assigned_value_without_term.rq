@@ -7,6 +7,13 @@
 # specialization to codelist) has a term row with that CDISC Submission Value, else "no"; and
 # codelist_extensible: that codelist's cell "Codelist Extensible (Yes/No)" as published in SDTM CT.
 # A row without a codelist (assigned_value only, such as a --CAT text) is not returned.
+#
+# Rule: "BC Curation Principles and Completion GLs.xlsx" (pinned in Reference_Versions.json),
+# sheet "Curation Principles", Assigned Value: "An assigned value is usually a value in an SDTM
+# codelist, and the submission value should be used." (B74); "An assigned value may be included
+# when it is not associated with a codelist, e.g., --CAT, etc." (B75). Sheet "Curation and
+# Mapping Guidelines": "Assigned term is the NCI term C-code" (B65); "Enter an Assigned Value
+# that aligns with the associated Assigned Term." (B66).
 
 SELECT ?domain ?vlm_group_id ?sdtm_variable ?codelist ?codelist_submission_value ?assigned_value ?in_codelist ?codelist_extensible
 WHERE {

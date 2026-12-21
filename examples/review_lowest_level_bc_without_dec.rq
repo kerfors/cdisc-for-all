@@ -1,0 +1,22 @@
+# Review query: Biomedical Concepts at the lowest level of the BC hierarchy that have no Data
+# Element Concept.
+#
+# Rule: "BC Curation Principles and Completion GLs.xlsx" (pinned in Reference_Versions.json),
+# sheet "Curation Principles", Conceptual BC Principles: "BCs which are at the lowest level
+# within a hierarchy should include DECs, e.g., systolic blood pressure will include decs, but
+# the parent Blood Pressure BC will not." (B27; also B13). A BC is at the lowest level when no
+# row of the BC table names its bc_id as parent_bc_id. A BC has a DEC when a row of the BC
+# table with its bc_id has a dec_id. A BC whose short_name ends in "[RETIRED]", the marker COSMoS
+# publishes for a retired BC, is not returned (Link_Check reports the links to retired BCs).
+# Returned: bc_id and short_name as published.
+
+SELECT DISTINCT ?bc_id ?short_name
+WHERE {
+    ?row <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#bc_id> ?bc_id ;
+         <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#short_name> ?short_name .
+    FILTER(!STRENDS(?short_name, "[RETIRED]"))
+    FILTER NOT EXISTS { ?child <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#parent_bc_id> ?bc_id }
+    FILTER NOT EXISTS { ?dec <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#bc_id> ?bc_id ;
+                             <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#dec_id> ?d }
+}
+ORDER BY ?bc_id

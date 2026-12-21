@@ -1,0 +1,21 @@
+# Review query: Dataset Specialization Topic rows for a --TESTCD variable with no assigned value.
+#
+# Rule: "BC Curation Principles and Completion GLs.xlsx" (pinned in Reference_Versions.json),
+# sheet "Curation Principles", SDTM Dataset Specialization Principles: "The Topic variable for
+# findings classification will always include an assigned value" (B34); "Dataset
+# Specializations for the CDISC finding classification must include the topic (--TESTCD)
+# describing what is being measured" (B38). The SDTM class of a domain is not in the public
+# COSMoS export (it is in the SDTMIG, sign-in content), so the findings Topic is read as B38
+# names it: a row whose role is Topic and whose sdtm_variable ends in TESTCD. Returned: domain,
+# vlm_group_id and sdtm_variable.
+
+SELECT ?domain ?vlm_group_id ?sdtm_variable
+WHERE {
+    ?row <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#role> "Topic" ;
+         <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ?sdtm_variable ;
+         <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#domain> ?domain ;
+         <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_group_id> ?vlm_group_id .
+    FILTER(STRENDS(?sdtm_variable, "TESTCD"))
+    FILTER NOT EXISTS { ?row <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#assigned_value> ?v }
+}
+ORDER BY ?domain ?vlm_group_id
