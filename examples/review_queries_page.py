@@ -62,11 +62,30 @@ def page(queries):
     parts = ['<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8">',
              '<title>cdisc-for-all: review queries</title>', f'<style>{STYLE}</style></head><body>',
              '<h1>Review queries</h1>',
-             '<p>Questions asked of the published content, as SPARQL over the published graphs, with their results for '
-             'the current pins (as checked by <code>examples/cookbook/run.py</code>). A row is a place to look, not a '
-             'finding of this repository. Each query runs over the union of the published base graphs, the link graphs and '
-             'the COSMoS model graph; no sign-in content is used. Every place where a stated link does not resolve is on the '
-             '<a href="link_check.html">Link_Check page</a>; these queries ask what Link_Check cannot.</p>',
+             '<h2>What this is</h2>',
+             '<p>CDISC publishes the Biomedical Concepts and SDTM Dataset Specializations (COSMoS) as tables, and SDTM '
+             'Controlled Terminology and NCIt as tables too. cdisc-for-all reads each table as published into an RDF graph: '
+             'one node per row, one property per column, the cell text unchanged. The graphs are linked where the published '
+             'content gives a key, for example a Dataset Specialization row to its SDTM CT term, a Biomedical Concept to its '
+             'NCIt concept, a Dataset Specialization to its Biomedical Concept. All of it can then be asked as one graph, '
+             'with SPARQL, the W3C query language for RDF.</p>',
+             '<p>A review query is such a question. Each query on this page tests one rule as CDISC wrote it in '
+             '"BC Curation Principles and Completion GLs.xlsx" (COSMoS <code>bc_starter_package/doc/</code>), pinned in '
+             '<code>Reference_Versions.json</code> like the content it is tested on. The comment of each query quotes the '
+             'guideline cell it tests. A result row names the row of the export that does not meet the rule as written; it is '
+             'a place to look, not a finding of this repository.</p>',
+             '<h2>What the links add</h2>',
+             '<p>Most of these queries read one table, and a filter in a spreadsheet could find the same rows. Here they are '
+             'asked in one language, of one pinned set of sources, and each result names the package, the rule cell and the '
+             'row. One query crosses standards: "assigned value without term" checks a Dataset Specialization row against the '
+             'SDTM CT codelist it names. The checks across standards as a whole are on the '
+             '<a href="link_check.html">Link_Check page</a>: every place where a published key does not resolve, for example '
+             'an assigned term that is not in its codelist in the pinned SDTM CT, or a Biomedical Concept NCIt code that is '
+             'not in the pinned NCIt.</p>',
+             '<p>The results are for the current pins (as checked by <code>examples/cookbook/run.py</code>). Each query runs '
+             'over the union of the published base graphs, the link graphs and the COSMoS model graph; no sign-in content is '
+             'used.</p>',
+             '<h2>The queries</h2>',
              '<table><tr><th>Query</th><th>Question</th><th class="n">Rows</th></tr>']
     for name, title, paragraphs, header, rows, query in queries:
         parts.append(f'<tr><td><a href="#{e(name)}">{e(name)}</a></td><td>{e(title)}</td>'
