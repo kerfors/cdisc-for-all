@@ -11,8 +11,8 @@
   "base/nci-code-cui-map/nci-code-cui-map.ttl": "bd4d613c82d9f2237c2f30af9bb26660e9f434d6428ecaf250cd84c8bd3a3859"
  },
  "schema": {
-  "schema/links.yaml": "2519c140c3b44e12ea051973e5fef259cdb46b915d4ea380670503902c24731e",
-  "schema/shacl/links.shacl.ttl": "b3f8644bf084c854f1660ed8f18c99b9e5a6546cbdc63bcaf9b15ed429fc6be3"
+  "schema/links.yaml": "54afeea3d681218f99ffa894556767fd4e74e9ec9967a7c09fafafd6d10ba868",
+  "schema/shacl/links.shacl.ttl": "3aa11b7f52b9a359a5003684d82f4810f45ffd512224618637738c6d923e6b6a"
  },
  "link_graphs": {
   "links": {
@@ -58,7 +58,7 @@
    "graph": "https://kerfors.github.io/cdisc-for-all/check/link-check",
    "results": 385,
    "triples": 4237,
-   "graph_sha256": "68e339e26a9ba0a4750fe96fed6add5b3c74bab3ab9c8422e4f8657e93d42128"
+   "graph_sha256": "93faa952f63f9387e7819b4cfd7906c605346e5ad4ad6e08c9192b0600d7d174"
   },
   "link-check-signin": {
    "file": "link-check-signin.ttl",
@@ -69,7 +69,7 @@
   }
  },
  "graph_sha256_method": "SHA-256 of the canonical N-Triples (RDFC-1.0; no blank nodes)",
- "link_check_text_sha256": "ac9fc6c698c9cc5606912787dec26b13737b5e87b8ffe2199061ce77c08ec3d7",
+ "link_check_text_sha256": "0faf32851cd49295c5e4984acd00b62abd3e7564411025384b974de077bf26d9",
  "link_check_signin_text_sha256": "3ef05a0bd0b47cdc892d309f519fb19a53e8b7d4ea42fcd02f91cabf6f70f2c9",
  "text_sha256_method": "SHA-256 (UTF-8) of the JSON array [header, row, ...], each an array of strings (empty cell \"\"), rows sorted by the key columns in code point order, json.dumps(ensure_ascii=False, separators=(\",\", \":\")).",
  "tools": {

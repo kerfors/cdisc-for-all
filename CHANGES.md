@@ -435,3 +435,19 @@ In Package 20, TUMIDENT_RECIST1_1 uses PRVIR and PRVIRP, the names as the NSV Re
 **Code.** The rule of "cosmos dataset specialization to nsv" (`cfa/link.py`, the rule text in `schema/links.yaml`): sdtm_variable with the domain prefix removed if it starts with the domain, else sdtm_variable as it is, equals the registry Variable Name. The SSSOM comment (`cfa/sssom.py`) says which of the two matched.
 
 **Content.** The links by rule, their SSSOM file, Link_Check, the vocabulary, the catalogue, llms.txt, the link map and the result of recipe 09 rebuilt. A name without the prefix that is not in the registry is now reported as "no row" rather than "no key".
+
+## Relationship objects in another domain (2026-12-21)
+
+Some Dataset Specialization rows name as relationship object a variable of another domain (for example a TR row whose object is an RS variable). The row does not name the Dataset Specialization of that other domain, so the link stays unresolved; Link_Check now reports these rows under a result of their own, apart from the other rows without a link.
+
+**Code.** A new stated annotation in `schema/links.yaml`, `other_domain` with `other_domain_rule`, used on "cosmos relationship object": a row without the link whose object begins with other two characters than its subject is reported by its own SHACL shape and result, with a reason that names both values. `cfa/link.py` reads and checks the annotation; the vocabulary, the Links sheet, llms.txt, the link map, the Link_Check page and the CI check know the new shape.
+
+**Content.** Link_Check, the SHACL shapes, the vocabulary, the catalogue, llms.txt, the link map and the Link_Check page rebuilt.
+
+## Review checks: three general review queries and a Link_Check page (2026-12-21)
+
+The COSMoS Package 20 review found some points through Link_Check and the review queries, and others only by looking by hand. The hand-made checks are now general review queries, run on every release with the cookbook.
+
+**Code.** Three review queries in `examples/`: `review_assigned_value_without_term.rq` (a Dataset Specialization row that assigns a value and names a codelist but gives no assigned term, and whether the codelist has the value; such a row has no key, so Link_Check cannot report it), `review_bc_without_specialization.rq` (BCs that no Dataset Specialization uses, with no child BC and not marked "[RETIRED]"), `review_dec_concept_subsets.rq` (Data Element Concepts whose NCIt concept is in no CDISC subset, with the subsets NCIt gives). `examples/link_check_page.py` writes Link_Check as one HTML page from `linked/link-check.ttl` and `schema/links.yaml`: per link what it states, and every result with its reason as the report gives it; the results of "cosmos relationship object" grouped by Value, with where the Value is a variable of a Dataset Specialization in the same table. The llms.txt text in `cfa.catalog` names the queries and the page.
+
+**Content.** The results of the five review queries for the current pins (the two existing ones now state their Package 20 result), the Link_Check page, llms.txt; README, the cookbook README, the pages README and the start page name them.

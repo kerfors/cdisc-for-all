@@ -181,7 +181,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "76365d897a00163d6ab17806c2cdab007e7b1cbaac0e0e44bd7a6a1bd8264f48"^^xsd:hexBinary ;
+            spdx:checksumValue "c4739e94b84f71348098814904e507750559e22a7e2272824614171401f4cd2a"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/Link_Check.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -229,7 +229,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "a3e9aeb87d22fb9ab12fa781b72dc285321c0af8a2116b88abe99ac230748a3f"^^xsd:hexBinary ;
+            spdx:checksumValue "aaa5c304c5c7cb9de3e25f1b66c94a5da808b734d2efe7c641228d04abddd2cb"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/link-check.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -253,7 +253,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "9480175af7fbf5bbbf08169cec63a778160096522eefb91edd273dce76ee1560"^^xsd:hexBinary ;
+            spdx:checksumValue "a4b47c50e3549ccb11265344efc721f30fa1fa6fee3b319a7c00cd3d3e4dc459"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/schema/vocabulary.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;

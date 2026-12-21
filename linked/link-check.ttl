@@ -318,6 +318,31 @@ check:link-check
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRCMLDOS> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRTRTINT> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADTHERAPHYBREASTCANCER/PRTRTINT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/BESTRESP/RSLNKGRP> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP/RSLNKGRP> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP_LUGANO/RSLNKGRP> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP_RANO/RSLNKGRP> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/RDIORESP_RANO/RSLNKGRP> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM/TRLNKGRP> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM/TRLNKID> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM_RECIST1_1/TRLNKGRP> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM_RECIST1_1/TRLNKID> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE/TRLNKGRP> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE/TRLNKID> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE_RECIST1_1/TRLNKGRP> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE_RECIST1_1/TRLNKID> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP/TRLNKGRP> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP/TRLNKID> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP_RECIST1_1/TRLNKGRP> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP_RECIST1_1/TRLNKID> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/NEW_TUMSTATE_RECIST1_1/TRLNKGRP> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/NONNODAL_TUMSTATE_RECIST1_1/TRLNKGRP> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/TUMSTATE/TRLNKGRP> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMERGE/TUREFID> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMERGE_RECIST1_1/TUREFID> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/TUREFID> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUSPLIT/TUREFID> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUSPLIT_RECIST1_1/TUREFID> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/AE/AE/AETERM> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/AE/AEPRESP/AETERM> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/BE/COLLECTING/BECAT> ,
@@ -328,11 +353,6 @@ check:link-check
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHPRESP> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHSTDTC> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHHGHSYDDIAG/MHTERM> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/BESTRESP/RSLNKGRP> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP/RSLNKGRP> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP_LUGANO/RSLNKGRP> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP_RANO/RSLNKGRP> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/RDIORESP_RANO/RSLNKGRP> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/EGESTAGE/SCSTRESU> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/ALCOHOLHX/SUTRT> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/BEERHX/SUTRT> ,
@@ -347,21 +367,6 @@ check:link-check
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/TEAHIX/SUTRT> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/TOBACCOHX/SUTRT> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/WINEHX/SUTRT> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM/TRLNKGRP> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM/TRLNKID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM_RECIST1_1/TRLNKGRP> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM_RECIST1_1/TRLNKID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE/TRLNKGRP> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE/TRLNKID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE_RECIST1_1/TRLNKGRP> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE_RECIST1_1/TRLNKID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP/TRLNKGRP> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP/TRLNKID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP_RECIST1_1/TRLNKGRP> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP_RECIST1_1/TRLNKID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/NEW_TUMSTATE_RECIST1_1/TRLNKGRP> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/NONNODAL_TUMSTATE_RECIST1_1/TRLNKGRP> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/TUMSTATE/TRLNKGRP> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TS/AGEMAX/TSVCDREF> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TS/AGEMIN/TSVCDREF> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TS/CAGTNAM/TSVCDREF> ,
@@ -381,11 +386,6 @@ check:link-check
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TS/SENDTC/TSVCDREF> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TS/SSTDTC/TSVCDREF> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TS/TRGFUDUR/TSVCDREF> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMERGE/TUREFID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMERGE_RECIST1_1/TUREFID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/TUREFID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUSPLIT/TUREFID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUSPLIT_RECIST1_1/TUREFID> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/DM/ETHNIC/ETHNIC> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/DM/RACE/RACE> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRDECOD> ,
@@ -4761,6 +4761,356 @@ check:link-check
     sh:value "PRTRTINT" ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/BESTRESP/RSLNKGRP>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/BESTRESP/RSLNKGRP> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"RSLNKGRP\" and object \"TRLNKGRP\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"RS\", vlm_group_id \"BESTRESP\" and sdtm_variable \"TRLNKGRP\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "TRLNKGRP" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP/RSLNKGRP>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP/RSLNKGRP> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"RSLNKGRP\" and object \"TRLNKGRP\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"RS\", vlm_group_id \"OVRLRESP\" and sdtm_variable \"TRLNKGRP\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "TRLNKGRP" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP_LUGANO/RSLNKGRP>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP_LUGANO/RSLNKGRP> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"RSLNKGRP\" and object \"TRLNKGRP\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"RS\", vlm_group_id \"OVRLRESP_LUGANO\" and sdtm_variable \"TRLNKGRP\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "TRLNKGRP" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP_RANO/RSLNKGRP>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP_RANO/RSLNKGRP> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"RSLNKGRP\" and object \"TRLNKGRP\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"RS\", vlm_group_id \"OVRLRESP_RANO\" and sdtm_variable \"TRLNKGRP\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "TRLNKGRP" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/RDIORESP_RANO/RSLNKGRP>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/RDIORESP_RANO/RSLNKGRP> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"RSLNKGRP\" and object \"TRLNKGRP\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"RS\", vlm_group_id \"RDIORESP_RANO\" and sdtm_variable \"TRLNKGRP\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "TRLNKGRP" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM/TRLNKGRP>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM/TRLNKGRP> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TRLNKGRP\" and object \"RSLNKGRP\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LDIAM\" and sdtm_variable \"RSLNKGRP\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "RSLNKGRP" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM/TRLNKID>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM/TRLNKID> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TRLNKID\" and object \"TULNKID\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LDIAM\" and sdtm_variable \"TULNKID\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "TULNKID" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM_RECIST1_1/TRLNKGRP>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM_RECIST1_1/TRLNKGRP> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TRLNKGRP\" and object \"RSLNKGRP\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LDIAM_RECIST1_1\" and sdtm_variable \"RSLNKGRP\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "RSLNKGRP" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM_RECIST1_1/TRLNKID>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM_RECIST1_1/TRLNKID> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TRLNKID\" and object \"TULNKID\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LDIAM_RECIST1_1\" and sdtm_variable \"TULNKID\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "TULNKID" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE/TRLNKGRP>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE/TRLNKGRP> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TRLNKGRP\" and object \"RSLNKGRP\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LNSTATE\" and sdtm_variable \"RSLNKGRP\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "RSLNKGRP" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE/TRLNKID>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE/TRLNKID> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TRLNKID\" and object \"TULNKID\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LNSTATE\" and sdtm_variable \"TULNKID\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "TULNKID" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE_RECIST1_1/TRLNKGRP>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE_RECIST1_1/TRLNKGRP> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TRLNKGRP\" and object \"RSLNKGRP\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LNSTATE_RECIST1_1\" and sdtm_variable \"RSLNKGRP\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "RSLNKGRP" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE_RECIST1_1/TRLNKID>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE_RECIST1_1/TRLNKID> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TRLNKID\" and object \"TULNKID\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LNSTATE_RECIST1_1\" and sdtm_variable \"TULNKID\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "TULNKID" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP/TRLNKGRP>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP/TRLNKGRP> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TRLNKGRP\" and object \"RSLNKGRP\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LPERP\" and sdtm_variable \"RSLNKGRP\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "RSLNKGRP" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP/TRLNKID>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP/TRLNKID> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TRLNKID\" and object \"TULNKID\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LPERP\" and sdtm_variable \"TULNKID\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "TULNKID" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP_RECIST1_1/TRLNKGRP>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP_RECIST1_1/TRLNKGRP> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TRLNKGRP\" and object \"RSLNKGRP\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LPERP_RECIST1_1\" and sdtm_variable \"RSLNKGRP\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "RSLNKGRP" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP_RECIST1_1/TRLNKID>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP_RECIST1_1/TRLNKID> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TRLNKID\" and object \"TULNKID\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LPERP_RECIST1_1\" and sdtm_variable \"TULNKID\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "TULNKID" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/NEW_TUMSTATE_RECIST1_1/TRLNKGRP>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/NEW_TUMSTATE_RECIST1_1/TRLNKGRP> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TRLNKGRP\" and object \"RSLNKGRP\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"NEW_TUMSTATE_RECIST1_1\" and sdtm_variable \"RSLNKGRP\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "RSLNKGRP" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/NONNODAL_TUMSTATE_RECIST1_1/TRLNKGRP>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/NONNODAL_TUMSTATE_RECIST1_1/TRLNKGRP> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TRLNKGRP\" and object \"RSLNKGRP\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"NONNODAL_TUMSTATE_RECIST1_1\" and sdtm_variable \"RSLNKGRP\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "RSLNKGRP" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/TUMSTATE/TRLNKGRP>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/TUMSTATE/TRLNKGRP> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TRLNKGRP\" and object \"RSLNKGRP\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"TUMSTATE\" and sdtm_variable \"RSLNKGRP\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "RSLNKGRP" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMERGE/TUREFID>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMERGE/TUREFID> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TUREFID\" and object \"PRTRT\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TU\", vlm_group_id \"TUMERGE\" and sdtm_variable \"PRTRT\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "PRTRT" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMERGE_RECIST1_1/TUREFID>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMERGE_RECIST1_1/TUREFID> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TUREFID\" and object \"PRTRT\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TU\", vlm_group_id \"TUMERGE_RECIST1_1\" and sdtm_variable \"PRTRT\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "PRTRT" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/TUREFID>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/TUREFID> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TUREFID\" and object \"PRTRT\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TU\", vlm_group_id \"TUMIDENT\" and sdtm_variable \"PRTRT\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "PRTRT" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUSPLIT/TUREFID>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUSPLIT/TUREFID> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TUREFID\" and object \"PRTRT\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TU\", vlm_group_id \"TUSPLIT\" and sdtm_variable \"PRTRT\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "PRTRT" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUSPLIT_RECIST1_1/TUREFID>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUSPLIT_RECIST1_1/TUREFID> ;
+    sh:resultMessage
+        "cosmos relationship object: object in another domain than subject" ,
+        "subject \"TUREFID\" and object \"PRTRT\" begin with other two characters; no row of cdisc_sdtm_dataset_specializations_latest has domain \"TU\", vlm_group_id \"TUSPLIT_RECIST1_1\" and sdtm_variable \"PRTRT\"." ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain> ;
+    sh:value "PRTRT" ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/AE/AE/AETERM>
     a sh:ValidationResult ;
     sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/AE/AE/AETERM> ;
@@ -4899,76 +5249,6 @@ check:link-check
     sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
     sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
     sh:value "MHDECOD" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/BESTRESP/RSLNKGRP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/BESTRESP/RSLNKGRP> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"RS\", vlm_group_id \"BESTRESP\" and sdtm_variable \"TRLNKGRP\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "TRLNKGRP" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP/RSLNKGRP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP/RSLNKGRP> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"RS\", vlm_group_id \"OVRLRESP\" and sdtm_variable \"TRLNKGRP\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "TRLNKGRP" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP_LUGANO/RSLNKGRP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP_LUGANO/RSLNKGRP> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"RS\", vlm_group_id \"OVRLRESP_LUGANO\" and sdtm_variable \"TRLNKGRP\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "TRLNKGRP" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP_RANO/RSLNKGRP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP_RANO/RSLNKGRP> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"RS\", vlm_group_id \"OVRLRESP_RANO\" and sdtm_variable \"TRLNKGRP\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "TRLNKGRP" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/RDIORESP_RANO/RSLNKGRP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/RDIORESP_RANO/RSLNKGRP> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"RS\", vlm_group_id \"RDIORESP_RANO\" and sdtm_variable \"TRLNKGRP\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "TRLNKGRP" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/EGESTAGE/SCSTRESU>
@@ -5165,216 +5445,6 @@ check:link-check
     sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
     sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
     sh:value "SUDECOD" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM/TRLNKGRP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM/TRLNKGRP> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LDIAM\" and sdtm_variable \"RSLNKGRP\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "RSLNKGRP" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM/TRLNKID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM/TRLNKID> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LDIAM\" and sdtm_variable \"TULNKID\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "TULNKID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM_RECIST1_1/TRLNKGRP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM_RECIST1_1/TRLNKGRP> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LDIAM_RECIST1_1\" and sdtm_variable \"RSLNKGRP\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "RSLNKGRP" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM_RECIST1_1/TRLNKID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LDIAM_RECIST1_1/TRLNKID> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LDIAM_RECIST1_1\" and sdtm_variable \"TULNKID\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "TULNKID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE/TRLNKGRP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE/TRLNKGRP> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LNSTATE\" and sdtm_variable \"RSLNKGRP\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "RSLNKGRP" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE/TRLNKID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE/TRLNKID> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LNSTATE\" and sdtm_variable \"TULNKID\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "TULNKID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE_RECIST1_1/TRLNKGRP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE_RECIST1_1/TRLNKGRP> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LNSTATE_RECIST1_1\" and sdtm_variable \"RSLNKGRP\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "RSLNKGRP" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE_RECIST1_1/TRLNKID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LNSTATE_RECIST1_1/TRLNKID> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LNSTATE_RECIST1_1\" and sdtm_variable \"TULNKID\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "TULNKID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP/TRLNKGRP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP/TRLNKGRP> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LPERP\" and sdtm_variable \"RSLNKGRP\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "RSLNKGRP" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP/TRLNKID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP/TRLNKID> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LPERP\" and sdtm_variable \"TULNKID\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "TULNKID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP_RECIST1_1/TRLNKGRP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP_RECIST1_1/TRLNKGRP> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LPERP_RECIST1_1\" and sdtm_variable \"RSLNKGRP\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "RSLNKGRP" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP_RECIST1_1/TRLNKID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/LPERP_RECIST1_1/TRLNKID> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"LPERP_RECIST1_1\" and sdtm_variable \"TULNKID\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "TULNKID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/NEW_TUMSTATE_RECIST1_1/TRLNKGRP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/NEW_TUMSTATE_RECIST1_1/TRLNKGRP> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"NEW_TUMSTATE_RECIST1_1\" and sdtm_variable \"RSLNKGRP\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "RSLNKGRP" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/NONNODAL_TUMSTATE_RECIST1_1/TRLNKGRP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/NONNODAL_TUMSTATE_RECIST1_1/TRLNKGRP> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"NONNODAL_TUMSTATE_RECIST1_1\" and sdtm_variable \"RSLNKGRP\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "RSLNKGRP" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/TUMSTATE/TRLNKGRP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TR/TUMSTATE/TRLNKGRP> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TR\", vlm_group_id \"TUMSTATE\" and sdtm_variable \"RSLNKGRP\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "RSLNKGRP" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TS/AGEMAX/TSVCDREF>
@@ -5641,76 +5711,6 @@ check:link-check
     sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
     sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
     sh:value "TSVALCD" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMERGE/TUREFID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMERGE/TUREFID> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TU\", vlm_group_id \"TUMERGE\" and sdtm_variable \"PRTRT\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "PRTRT" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMERGE_RECIST1_1/TUREFID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMERGE_RECIST1_1/TUREFID> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TU\", vlm_group_id \"TUMERGE_RECIST1_1\" and sdtm_variable \"PRTRT\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "PRTRT" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/TUREFID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/TUREFID> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TU\", vlm_group_id \"TUMIDENT\" and sdtm_variable \"PRTRT\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "PRTRT" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUSPLIT/TUREFID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUSPLIT/TUREFID> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TU\", vlm_group_id \"TUSPLIT\" and sdtm_variable \"PRTRT\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "PRTRT" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUSPLIT_RECIST1_1/TUREFID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUSPLIT_RECIST1_1/TUREFID> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TU\", vlm_group_id \"TUSPLIT_RECIST1_1\" and sdtm_variable \"PRTRT\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "PRTRT" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/DM/ETHNIC/ETHNIC>

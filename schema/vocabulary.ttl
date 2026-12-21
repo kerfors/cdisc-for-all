@@ -1397,6 +1397,7 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     dcterms:type "by rule" ;
     rdfs:comment
         "A Dataset Specialization variable row to the variable row named in its object, in the same Dataset Specialization." ,
+        "A row without this link whose object begins with other two characters than its subject (another domain) is reported with its own result; the target row would be in a Dataset Specialization of another domain, which the row does not name." ,
         "Rule: object equals the sdtm_variable of a row with the same domain and vlm_group_id." ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
