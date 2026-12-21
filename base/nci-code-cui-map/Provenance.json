@@ -20,11 +20,11 @@
   "schema/csvw/nci-code-cui-map.csv-metadata.json": "4d79193cc183b34cac3d951ba75e998e10fc48db4a9c220febdd316bd54d0eea",
   "schema/shacl/nci-code-cui-map.shacl.ttl": "8dbe7324f92b488a4a9d1aea173a23794843ec6fec364f8402899472ea75a1d5"
  },
- "triples": 152135,
- "graph_sha256": "6b278f34640b6df689a61cd960fe5a905310db05709945c54582a61136ffbfa6",
+ "triples": 152140,
+ "graph_sha256": "53f93939a03bc2593bb7783aa187c4c3b4d6f950f2668c60343bff5422b76924",
  "graph_sha256_method": "SHA-256 of the canonical N-Triples (RDFC-1.0; no blank nodes)",
- "source_text_sha256": "3a8e9063c0c53d01f561c5b98965f1b673dfbd6a25fdfb1138a31205094734a8",
- "view_text_sha256": "3a8e9063c0c53d01f561c5b98965f1b673dfbd6a25fdfb1138a31205094734a8",
+ "source_text_sha256": "e1e0f38d9f359c42bd47eb03640c9a474f225023aa6032c15e772c42bd37b888",
+ "view_text_sha256": "e1e0f38d9f359c42bd47eb03640c9a474f225023aa6032c15e772c42bd37b888",
  "text_sha256_method": "SHA-256 (UTF-8) of the JSON array [header, row, ...], each an array of strings (empty cell \"\"), rows sorted by the key columns in code point order, json.dumps(ensure_ascii=False, separators=(\",\", \":\")).",
  "tools": {
   "rdflib": "7.6.0",
@@ -36,7 +36,7 @@
  "scope": {
   "rule": "The NCIt codes of the ncit-flat graph (its column code).",
   "graphs_read": {
-   "ncit-flat": "6c48a09beb96f872af560db4bf8cb33ea82f1ddd5d96083c8d5d88953e38bb5a"
+   "ncit-flat": "28aab034bc3bab22ccfef1d8f0b11f35e136b711156c0b3aa3394216bfc7986b"
   },
   "ncit_flat_codes_without_row": [
    "C156629",
@@ -605,6 +605,7 @@
    "C227310",
    "C227319",
    "C227322",
+   "C227344",
    "C227824",
    "C227825",
    "C228082",

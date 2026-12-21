@@ -23,9 +23,9 @@ check:link-check
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229124/C70856> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229124/C82515> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229125/C127786> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229125/C171000> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229125/C25372> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229125/C25692> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229125/C82510> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229125/C82520> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229125/C82557> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229125/C82558> ,
@@ -41,6 +41,16 @@ check:link-check
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229125/C83416> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229125/C83419> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229125/C83431> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C117511> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C117512> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C117529> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C117530> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C127786> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C13717> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C171000> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C25185> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C25372> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C25692> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/FT/ADCCMD/FTTEST> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/FT/ADCCMD/FTTESTCD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/FT/ADCMZ02/FTORRESU> ,
@@ -59,6 +69,8 @@ check:link-check
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/HM/VOLSPLEEN/HMTESTCD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/HM/WIDTHSPLEEN/HMTEST> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/HM/WIDTHSPLEEN/HMTESTCD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MICROCYRBC/LBTEST> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MICROCYRBC/LBTESTCD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBTEST> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBTESTCD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/TPLAB/MBTEST> ,
@@ -75,13 +87,12 @@ check:link-check
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/MI/SLNDPNUMBREAST/MITESTCD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/MI/TMFOCALBREAST/MITEST> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/MI/TMFOCALBREAST/MITESTCD> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/GPBAEST/MKTEST> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/GPBAEST/MKTESTCD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/DIALYSIS/PRDECOD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/GASTROSTOMY/PRDECOD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/KIDNEYTRANSPLANT/PRDECOD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/LIVERTRANSPLANT/PRDECOD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/NEPHRECTOMY/PRDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/PETSCAN/PRDECOD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SPLENECTOMY/PRDECOD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/TOTALMASTECTOMY/PRDECOD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/ULTRASOUND/PRDECOD> ,
@@ -222,24 +233,6 @@ check:link-check
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/CE/CEHYPOGLYEVENT/WHENOCC> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORBREASTCANCER/CMTRTINT> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORCANCER/CMTRTINT> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARALTEXON/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARATIO/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARINTP/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARNUMGCPY/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGINTP/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGSCORE/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREAREADDEPTH/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE1/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE2/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARIMPCLASS/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARPREINFRIND/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARTYPE/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVGENOTYPE/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRAMACHG/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRCSEQCHG/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVREADEPTH/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVAREADEPTHRD/GFPRVID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVARIMPCLASS/GFPRVID> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GI/DEPTHLIVER/GICAT> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GI/DEPTHLIVER/GILOC> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GI/DEPTHLIVER/GIMETHOD> ,
@@ -322,38 +315,25 @@ check:link-check
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/HM/WIDTHSPLEEN/HMTESTCD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/IE/EXCL01/TIVERS> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/IE/INCL01/TIVERS> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MEDHISTPRESP/MHEVTTYP> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHBRCADIAG/MHEVTTYP> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHBRCARELAPSE/MHEVTTYP> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRCMLDOS> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRTRTINT> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADTHERAPHYBREASTCANCER/PRTRTINT> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/PRVIR> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/PRVIRP> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/AE/AE/AETERM> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/AE/AEPRESP/AETERM> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/BE/COLLECTING/BECAT> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/BE/COLLECTING/BESPEC> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/EMERGENCYVISIT/HOENDTC> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPITALSTAY/HOENDTC> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHCAT> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHDECOD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHOCCUR> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHPRESP> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHSTDTC> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHHGHSYDDIAG/MHTERM> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPSTRESU> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPSTRESU> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPSTRESU> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPSTRESU> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPSTRESU> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/BESTRESP/RSLNKGRP> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP/RSLNKGRP> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP_LUGANO/RSLNKGRP> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP_RANO/RSLNKGRP> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/RDIORESP_RANO/RSLNKGRP> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/EGESTAGE/SCSTRESU> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCSTRESU> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/ALCOHOLHX/SUTRT> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/BEERHX/SUTRT> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CAFFEINEHX/SUTRT> ,
@@ -404,15 +384,13 @@ check:link-check
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMERGE/TUREFID> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMERGE_RECIST1_1/TUREFID> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/TUREFID> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TUREFID> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUSPLIT/TUREFID> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUSPLIT_RECIST1_1/TUREFID> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/DM/ETHNIC/ETHNIC> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/DM/RACE/RACE> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/FA/ACMITYPE/FAMETHOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRDECOD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADTHERAPHYBREASTCANCER/PRDECOD> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SURGBRCAPRESP/PRDECOD> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/ULTRASOUND/PRLOC> ;
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SURGBRCAPRESP/PRDECOD> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229123/C171435>
@@ -653,20 +631,6 @@ check:link-check
     sh:value "C229125" ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229125/C171000>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C171000> ;
-    sh:resultMessage
-        "No row of Thesaurus has code \"C229125\"." ,
-        "cosmos biomedical concept to NCIt: no published key link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#ncit_code> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt> ;
-    sh:value "C229125" ;
-.
-
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229125/C25372>
     a sh:ValidationResult ;
     sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C25372> ;
@@ -684,6 +648,20 @@ check:link-check
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229125/C25692>
     a sh:ValidationResult ;
     sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C25692> ;
+    sh:resultMessage
+        "No row of Thesaurus has code \"C229125\"." ,
+        "cosmos biomedical concept to NCIt: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#ncit_code> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt> ;
+    sh:value "C229125" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229125/C82510>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C82510> ;
     sh:resultMessage
         "No row of Thesaurus has code \"C229125\"." ,
         "cosmos biomedical concept to NCIt: no published key link for the value" ;
@@ -903,6 +881,146 @@ check:link-check
     sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
     sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt> ;
     sh:value "C229125" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C117511>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C117511> ;
+    sh:resultMessage
+        "No row of Thesaurus has code \"C229427\"." ,
+        "cosmos biomedical concept to NCIt: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#ncit_code> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt> ;
+    sh:value "C229427" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C117512>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C117512> ;
+    sh:resultMessage
+        "No row of Thesaurus has code \"C229427\"." ,
+        "cosmos biomedical concept to NCIt: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#ncit_code> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt> ;
+    sh:value "C229427" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C117529>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C117529> ;
+    sh:resultMessage
+        "No row of Thesaurus has code \"C229427\"." ,
+        "cosmos biomedical concept to NCIt: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#ncit_code> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt> ;
+    sh:value "C229427" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C117530>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C117530> ;
+    sh:resultMessage
+        "No row of Thesaurus has code \"C229427\"." ,
+        "cosmos biomedical concept to NCIt: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#ncit_code> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt> ;
+    sh:value "C229427" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C127786>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C127786> ;
+    sh:resultMessage
+        "No row of Thesaurus has code \"C229427\"." ,
+        "cosmos biomedical concept to NCIt: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#ncit_code> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt> ;
+    sh:value "C229427" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C13717>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C13717> ;
+    sh:resultMessage
+        "No row of Thesaurus has code \"C229427\"." ,
+        "cosmos biomedical concept to NCIt: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#ncit_code> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt> ;
+    sh:value "C229427" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C171000>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C171000> ;
+    sh:resultMessage
+        "No row of Thesaurus has code \"C229427\"." ,
+        "cosmos biomedical concept to NCIt: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#ncit_code> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt> ;
+    sh:value "C229427" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C25185>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C25185> ;
+    sh:resultMessage
+        "No row of Thesaurus has code \"C229427\"." ,
+        "cosmos biomedical concept to NCIt: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#ncit_code> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt> ;
+    sh:value "C229427" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C25372>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C25372> ;
+    sh:resultMessage
+        "No row of Thesaurus has code \"C229427\"." ,
+        "cosmos biomedical concept to NCIt: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#ncit_code> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt> ;
+    sh:value "C229427" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229427/C25692>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C25692> ;
+    sh:resultMessage
+        "No row of Thesaurus has code \"C229427\"." ,
+        "cosmos biomedical concept to NCIt: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#ncit_code> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt> ;
+    sh:value "C229427" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/FT/ADCCMD/FTTEST>
@@ -1157,6 +1275,34 @@ check:link-check
     sh:value "C25345" ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MICROCYRBC/LBTEST>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MICROCYRBC/LBTEST> ;
+    sh:resultMessage
+        "No row of SDTM Terminology has Codelist Code \"C67154\" and Code \"C201227\"." ,
+        "cosmos dataset specialization to assigned term: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#assigned_term> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20assigned%20term-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20assigned%20term> ;
+    sh:value "C201227" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MICROCYRBC/LBTESTCD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MICROCYRBC/LBTESTCD> ;
+    sh:resultMessage
+        "No row of SDTM Terminology has Codelist Code \"C65047\" and Code \"C201227\"." ,
+        "cosmos dataset specialization to assigned term: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#assigned_term> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20assigned%20term-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20assigned%20term> ;
+    sh:value "C201227" ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBTEST>
     a sh:ValidationResult ;
     sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBTEST> ;
@@ -1381,34 +1527,6 @@ check:link-check
     sh:value "C157425" ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/GPBAEST/MKTEST>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/GPBAEST/MKTEST> ;
-    sh:resultMessage
-        "No row of SDTM Terminology has Codelist Code \"C127270\" and Code \"C181502\"." ,
-        "cosmos dataset specialization to assigned term: no published key link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#assigned_term> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20assigned%20term-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20assigned%20term> ;
-    sh:value "C181502" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/GPBAEST/MKTESTCD>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/GPBAEST/MKTESTCD> ;
-    sh:resultMessage
-        "No row of SDTM Terminology has Codelist Code \"C127269\" and Code \"C181502\"." ,
-        "cosmos dataset specialization to assigned term: no published key link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#assigned_term> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20assigned%20term-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20assigned%20term> ;
-    sh:value "C181502" ;
-.
-
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/DIALYSIS/PRDECOD>
     a sh:ValidationResult ;
     sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/DIALYSIS/PRDECOD> ;
@@ -1477,6 +1595,20 @@ check:link-check
     sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
     sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20assigned%20term> ;
     sh:value "C15284" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/PETSCAN/PRDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/PETSCAN/PRDECOD> ;
+    sh:resultMessage
+        "No row of SDTM Terminology has Codelist Code \"C101858\" and Code \"C17007\"." ,
+        "cosmos dataset specialization to assigned term: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#assigned_term> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20assigned%20term-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20assigned%20term> ;
+    sh:value "C17007" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20assigned%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SPLENECTOMY/PRDECOD>
@@ -3401,7 +3533,7 @@ check:link-check
     a sh:ValidationResult ;
     sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CE/CEHYPOGLYEVENT/WHENOCC> ;
     sh:resultMessage
-        "The rule gives no key to look for in Approved NSVs-alpha for domain \"CE\" and sdtm_variable \"WHENOCC\"." ,
+        "No row of Approved NSVs-alpha has Variable Name \"WHENOCC\"." ,
         "cosmos dataset specialization to nsv: no by rule link for the value" ;
     sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
     sh:resultSeverity sh:Info ;
@@ -3437,258 +3569,6 @@ check:link-check
     sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
     sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
     sh:value "CMTRTINT" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARALTEXON/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARALTEXON/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARATIO/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARATIO/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARINTP/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARINTP/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARNUMGCPY/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARNUMGCPY/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGINTP/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGINTP/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGSCORE/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGSCORE/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREAREADDEPTH/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREAREADDEPTH/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE1/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE1/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE2/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE2/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARIMPCLASS/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARIMPCLASS/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARPREINFRIND/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARPREINFRIND/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARTYPE/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARTYPE/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVGENOTYPE/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVGENOTYPE/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRAMACHG/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRAMACHG/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRCSEQCHG/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRCSEQCHG/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVREADEPTH/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVREADEPTH/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVAREADEPTHRD/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVAREADEPTHRD/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVARIMPCLASS/GFPRVID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVARIMPCLASS/GFPRVID> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"PRVID\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "GFPRVID" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/GI/DEPTHLIVER/GICAT>
@@ -4815,7 +4695,7 @@ check:link-check
     a sh:ValidationResult ;
     sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IE/EXCL01/TIVERS> ;
     sh:resultMessage
-        "The rule gives no key to look for in Approved NSVs-alpha for domain \"IE\" and sdtm_variable \"TIVERS\"." ,
+        "No row of Approved NSVs-alpha has Variable Name \"TIVERS\"." ,
         "cosmos dataset specialization to nsv: no by rule link for the value" ;
     sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
     sh:resultSeverity sh:Info ;
@@ -4829,7 +4709,7 @@ check:link-check
     a sh:ValidationResult ;
     sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IE/INCL01/TIVERS> ;
     sh:resultMessage
-        "The rule gives no key to look for in Approved NSVs-alpha for domain \"IE\" and sdtm_variable \"TIVERS\"." ,
+        "No row of Approved NSVs-alpha has Variable Name \"TIVERS\"." ,
         "cosmos dataset specialization to nsv: no by rule link for the value" ;
     sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
     sh:resultSeverity sh:Info ;
@@ -4837,48 +4717,6 @@ check:link-check
     sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
     sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
     sh:value "TIVERS" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MEDHISTPRESP/MHEVTTYP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MEDHISTPRESP/MHEVTTYP> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"EVTTYP\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "MHEVTTYP" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHBRCADIAG/MHEVTTYP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHBRCADIAG/MHEVTTYP> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"EVTTYP\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "MHEVTTYP" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHBRCARELAPSE/MHEVTTYP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHBRCARELAPSE/MHEVTTYP> ;
-    sh:resultMessage
-        "No row of Approved NSVs-alpha has Variable Name \"EVTTYP\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "MHEVTTYP" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRCMLDOS>
@@ -4921,34 +4759,6 @@ check:link-check
     sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
     sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
     sh:value "PRTRTINT" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/PRVIR>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/PRVIR> ;
-    sh:resultMessage
-        "The rule gives no key to look for in Approved NSVs-alpha for domain \"TU\" and sdtm_variable \"PRVIR\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "PRVIR" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/PRVIRP>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/PRVIRP> ;
-    sh:resultMessage
-        "The rule gives no key to look for in Approved NSVs-alpha for domain \"TU\" and sdtm_variable \"PRVIRP\"." ,
-        "cosmos dataset specialization to nsv: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
-    sh:value "PRVIRP" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/AE/AE/AETERM>
@@ -5005,34 +4815,6 @@ check:link-check
     sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
     sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
     sh:value "BETERM" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/EMERGENCYVISIT/HOENDTC>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/EMERGENCYVISIT/HOENDTC> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"HO\", vlm_group_id \"EMERGENCYVISIT\" and sdtm_variable \"HOTRT\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "HOTRT" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPITALSTAY/HOENDTC>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPITALSTAY/HOENDTC> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"HO\", vlm_group_id \"HOSPITALSTAY\" and sdtm_variable \"HOTRT\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "HOTRT" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHCAT>
@@ -5119,76 +4901,6 @@ check:link-check
     sh:value "MHDECOD" ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPSTRESU>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPSTRESU> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"RP\", vlm_group_id \"MENARAGE\" and sdtm_variable \"RPSTRESN\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "RPSTRESN" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPSTRESU>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPSTRESU> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"RP\", vlm_group_id \"MENFDUR\" and sdtm_variable \"RPSTRESN\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "RPSTRESN" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPSTRESU>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPSTRESU> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"RP\", vlm_group_id \"MENOAGE\" and sdtm_variable \"RPSTRESN\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "RPSTRESN" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPSTRESU>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPSTRESU> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"RP\", vlm_group_id \"MENSDUR\" and sdtm_variable \"RPSTRESN\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "RPSTRESN" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPSTRESU>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPSTRESU> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"RP\", vlm_group_id \"MENSDURA\" and sdtm_variable \"RPSTRESN\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "RPSTRESN" ;
-.
-
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/BESTRESP/RSLNKGRP>
     a sh:ValidationResult ;
     sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/BESTRESP/RSLNKGRP> ;
@@ -5264,20 +4976,6 @@ check:link-check
     sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/EGESTAGE/SCSTRESU> ;
     sh:resultMessage
         "No row of cdisc_sdtm_dataset_specializations_latest has domain \"SC\", vlm_group_id \"EGESTAGE\" and sdtm_variable \"SCSTRES\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "SCSTRES" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCSTRESU>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCSTRESU> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"SC\", vlm_group_id \"GSTABRTH\" and sdtm_variable \"SCSTRES\"." ,
         "cosmos relationship object: no by rule link for the value" ;
     sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
     sh:resultSeverity sh:Info ;
@@ -5987,20 +5685,6 @@ check:link-check
     sh:value "PRTRT" ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TUREFID>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TUREFID> ;
-    sh:resultMessage
-        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"TU\", vlm_group_id \"TUMIDENT_RECIST1_1\" and sdtm_variable \"PRTRT\"." ,
-        "cosmos relationship object: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#object> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object> ;
-    sh:value "PRTRT" ;
-.
-
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUSPLIT/TUREFID>
     a sh:ValidationResult ;
     sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUSPLIT/TUREFID> ;
@@ -6057,32 +5741,32 @@ check:link-check
     sh:value "AMERICAN INDIAN OR ALASKA NATIVE;ASIAN;BLACK OR AFRICAN AMERICAN;NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER;NOT REPORTED;OTHER;UNKNOWN;WHITE" ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/FA/ACMITYPE/FAMETHOD>
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRDECOD>
     a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/FA/ACMITYPE/FAMETHOD> ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRDECOD> ;
     sh:resultMessage
-        "No row of SDTM Terminology has Codelist Code \"C85492\" and CDISC Submission Value \"AUTOPSY\"." ,
+        "No row of SDTM Terminology has Codelist Code \"C101858\" and CDISC Submission Value \"RADIOSURGERY\", \"STEREOTACTIC BODY RADIATION THERAPY\", \"TOTAL BODY IRRADIATION\" or \"RADIOEMBOLIZATION\"." ,
         "cosmos value list to term: no by rule link for the value" ;
     sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#value_list> ;
     sh:resultSeverity sh:Info ;
     sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20value%20list%20to%20term-sparql> ;
     sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
     sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20value%20list%20to%20term> ;
-    sh:value "CORONARY ANGIOGRAPHY;AUTOPSY" ;
+    sh:value "3D CONFORMAL RADIATION THERAPY;INTENSITY-MODULATED RADIATION THERAPY;RADIOSURGERY;STEREOTACTIC BODY RADIATION THERAPY;TOTAL BODY IRRADIATION;BRACHYTHERAPY, INTRACAVITARY;BRACHYTHERAPY, INTERSTITIAL;RADIOEMBOLIZATION" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADTHERAPHYBREASTCANCER/PRDECOD>
     a sh:ValidationResult ;
     sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADTHERAPHYBREASTCANCER/PRDECOD> ;
     sh:resultMessage
-        "No row of SDTM Terminology has Codelist Code \"C101858\" and CDISC Submission Value \"RADIOSURGERY\" or \"STEREOTACTIC BODY RADIATION THERAPY\"." ,
+        "No row of SDTM Terminology has Codelist Code \"C101858\" and CDISC Submission Value \"RADIOSURGERY\", \"STEREOTACTIC BODY RADIATION THERAPY\", \"TOTAL BODY IRRADIATION\" or \"RADIOEMBOLIZATION\"." ,
         "cosmos value list to term: no by rule link for the value" ;
     sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#value_list> ;
     sh:resultSeverity sh:Info ;
     sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20value%20list%20to%20term-sparql> ;
     sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
     sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20value%20list%20to%20term> ;
-    sh:value "3D CONFORMAL RADIATION THERAPY;INTENSITY-MODULATED RADIATION THERAPY;RADIOSURGERY;STEREOTACTIC BODY RADIATION THERAPY;BRACHYTHERAPY, INTRACAVITARY;BRACHYTHERAPY, INTERSTITIAL" ;
+    sh:value "3D CONFORMAL RADIATION THERAPY;INTENSITY-MODULATED RADIATION THERAPY;RADIOSURGERY;STEREOTACTIC BODY RADIATION THERAPY;TOTAL BODY IRRADIATION;BRACHYTHERAPY, INTRACAVITARY;BRACHYTHERAPY, INTERSTITIAL;RADIOEMBOLIZATION" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SURGBRCAPRESP/PRDECOD>
@@ -6097,18 +5781,4 @@ check:link-check
     sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
     sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20value%20list%20to%20term> ;
     sh:value "SIMPLE MASTECTOMY;LYMPH NODE DISSECTION;TOTAL MASTECTOMY;MODIFIED RADICAL MASTECTOMY;RADICAL MASTECTOMY;LUMPECTOMY" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/ULTRASOUND/PRLOC>
-    a sh:ValidationResult ;
-    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/ULTRASOUND/PRLOC> ;
-    sh:resultMessage
-        "No row of SDTM Terminology has Codelist Code \"C74456\" and CDISC Submission Value \"ABDOMEN\"." ,
-        "cosmos value list to term: no by rule link for the value" ;
-    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#value_list> ;
-    sh:resultSeverity sh:Info ;
-    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20value%20list%20to%20term-sparql> ;
-    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
-    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20value%20list%20to%20term> ;
-    sh:value "ABDOMEN;PELVIS;HEART;BREAST" ;
 .

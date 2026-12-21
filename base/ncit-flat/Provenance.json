@@ -31,11 +31,11 @@
   "schema/csvw/ncit-flat.csv-metadata.json": "95188a88ed0896f3089c86d5202e93bd78a85f294f6fbab650ff258791c5accc",
   "schema/shacl/ncit-flat.shacl.ttl": "fda9f4572f2f9d718fc7b81b557a7b88e40cc0b7842725b87b37b7ef521fdce4"
  },
- "triples": 249076,
- "graph_sha256": "6c48a09beb96f872af560db4bf8cb33ea82f1ddd5d96083c8d5d88953e38bb5a",
+ "triples": 249091,
+ "graph_sha256": "28aab034bc3bab22ccfef1d8f0b11f35e136b711156c0b3aa3394216bfc7986b",
  "graph_sha256_method": "SHA-256 of the canonical N-Triples (RDFC-1.0; no blank nodes)",
- "source_text_sha256": "23b0c6d8227e1377ac837a056ce75a425687ae12088b439323a46314a46ef12a",
- "view_text_sha256": "23b0c6d8227e1377ac837a056ce75a425687ae12088b439323a46314a46ef12a",
+ "source_text_sha256": "65fff2ec114e444178c7875d5ecc724abb7825a1fab4d71600a4bfd3ad005288",
+ "view_text_sha256": "65fff2ec114e444178c7875d5ecc724abb7825a1fab4d71600a4bfd3ad005288",
  "text_sha256_method": "SHA-256 (UTF-8) of the JSON array [header, row, ...], each an array of strings (empty cell \"\"), rows sorted by the key columns in code point order, json.dumps(ensure_ascii=False, separators=(\",\", \":\")).",
  "tools": {
   "rdflib": "7.6.0",
@@ -48,7 +48,7 @@
   "rule": "The concepts of the SDTM CT rows in scope (sdtm-ct graph, column Code, codelist and term rows), the COSMoS Biomedical Concepts (cosmos graph, column ncit_code of cdisc_biomedical_concepts_latest), the COSMoS data element concepts (column ncit_dec_code of the same table) and the SDTM v2.0 Model variable C-codes (sdtm-model graph, column Variable C-Code), with all their ancestors by the column parents (codes separated by \"|\"). A concept of the scope without a row in this file is listed, not an error; a parent without a row stops the reader.",
   "graphs_read": {
    "sdtm-ct": "6604bb2877c03cacfb11d9d3e9b48e73919564bc6dcdf187c8020b532404813c",
-   "cosmos": "daec8206d5bf617e6a0492882c2c2bd3a9f2721c7e986477d42ecc282dd1ceab",
+   "cosmos": "6596a48f9eda7249b6a6e5467178ac2ef7d0c3f6e11532b89e08efed367b9582",
    "sdtm-model": "9ab685c419ab17ed9d4be0a3af972b5a2c8abb3015ec292c7915a55478984fd9"
   },
   "without_row": {
@@ -56,7 +56,8 @@
    "cosmos ncit_code": [
     "C229123",
     "C229124",
-    "C229125"
+    "C229125",
+    "C229427"
    ],
    "cosmos ncit_dec_code": [],
    "sdtm-model Variable C-Code": []

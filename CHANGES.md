@@ -421,3 +421,17 @@ Kerstin: a hit in NCIt synonyms showed the whole cell, with its repeated names (
 ## CSVW cross-check text for the full SDTM CT (2026-12-15)
 
 **Code.** `checks/CSVW_Crosscheck.ipynb`: the SDTM CT section no longer says "scoped"; the base graph carries every row, so the comparison covers the whole file. The check itself is unchanged; re-run on the full SDTM CT, every base graph equals the rdf-tabular graph.
+
+## COSMoS Package 20 (2026-12-20)
+
+CDISC published COSMoS Package 20 (package date 2026-12-16) in the public export. It carries the Package 19 feedback (BCD-86, 88, 93, 94, 95, 96, 98) and other curation changes.
+
+**Content.** The COSMoS pin moves to Package 20 (commit 153668c); the COSMoS model files are unchanged. Rebuilt from it: the COSMoS base graph and its views, the NCIt FLAT and NCIt code–CUI map graphs (their scope reads the COSMoS concepts), the COSMoS model graph, the links, the links by rule and their SSSOM file, Link_Check, the catalogue and llms.txt, the test concept pages and link map, and the cookbook results. The other pins are unchanged. README, PLANNED.md (BCD-98: no BC uses the result scale Temporal any more; the model still lists it) and the pages README (MBAB now has a BC with DECs and two Specializations) follow the new content.
+
+## NSV rule: a name that does not start with the domain (2026-12-20)
+
+In Package 20, TUMIDENT_RECIST1_1 uses PRVIR and PRVIRP, the names as the NSV Registry gives them (BCD-96); TUMIDENT already did. The rule only removed a domain prefix, so for these names it gave no key and the rows were reported.
+
+**Code.** The rule of "cosmos dataset specialization to nsv" (`cfa/link.py`, the rule text in `schema/links.yaml`): sdtm_variable with the domain prefix removed if it starts with the domain, else sdtm_variable as it is, equals the registry Variable Name. The SSSOM comment (`cfa/sssom.py`) says which of the two matched.
+
+**Content.** The links by rule, their SSSOM file, Link_Check, the vocabulary, the catalogue, llms.txt, the link map and the result of recipe 09 rebuilt. A name without the prefix that is not in the registry is now reported as "no row" rather than "no key".

@@ -227480,6 +227480,14 @@ PREFIX cui: <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map/nci_co
     cui:field%204 "Concomitant Medication Dose" ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/nci-code-cui-map/nci_code_cui_map/C83222>
+    a <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map#nci_code_cui_map> ;
+    cui:CUI "C2826812" ;
+    cui:code "C83222" ;
+    cui:field%203 "Concomitant Medication Dose Regimen" ;
+    cui:field%204 "Concomitant Medication Dose Regimen" ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/nci-code-cui-map/nci_code_cui_map/C83225>
     a <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map#nci_code_cui_map> ;
     cui:CUI "C2826815" ;

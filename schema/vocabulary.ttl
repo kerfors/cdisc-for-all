@@ -1409,8 +1409,8 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:label "cosmos dataset specialization to nsv" ;
     dcterms:type "by rule" ;
     rdfs:comment
-        "A Dataset Specialization variable row that has no link to an SDTMIG or an SDTM Model variable row, to the NSV Registry rows of its name without the domain prefix." ,
-        "Rule: Only where the row has no link to an SDTMIG or an SDTM Model variable. sdtm_variable with the domain prefix removed (only if it starts with the domain) equals the registry Variable Name as published (no trimming). Every matching registry row is linked (the registry key is Variable Name + Source(s))." ;
+        "A Dataset Specialization variable row that has no link to an SDTMIG or an SDTM Model variable row, to the NSV Registry rows of its name without the domain prefix, or of its name as it is if it does not start with the domain." ,
+        "Rule: Only where the row has no link to an SDTMIG or an SDTM Model variable. sdtm_variable with the domain prefix removed (if it starts with the domain), or sdtm_variable as it is (if it does not), equals the registry Variable Name as published (no trimming). Every matching registry row is linked (the registry key is Variable Name + Source(s))." ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
     rdfs:range def_nsv_registry:Approved%20NSVs-alpha ;

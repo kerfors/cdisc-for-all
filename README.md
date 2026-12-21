@@ -58,7 +58,7 @@ Every pin is in [`Reference_Versions.json`](Reference_Versions.json): version, f
 
 | Source | Publisher | Access |
 |---|---|---|
-| COSMoS Biomedical Concepts and SDTM Dataset Specializations (latest export, Package 19) | CDISC | public (github.com/cdisc-org/COSMoS, `export/`) |
+| COSMoS Biomedical Concepts and SDTM Dataset Specializations (latest export, Package 20) | CDISC | public (github.com/cdisc-org/COSMoS, `export/`) |
 | SDTM Controlled Terminology 2026-09-25 | CDISC, via NCI EVS | public |
 | NCI Thesaurus, FLAT file, release 26.09d (built 2026-09-29) | NCI EVS | public |
 | NCIt code to CUI map (no release; pinned by date and SHA-256) | NCI EVS | public |
@@ -126,7 +126,7 @@ Not built yet, in no fixed order. The last two are described in detail in [PLANN
 - **SSSOM** for the other links by rule.
 - **A DOI per release** (Zenodo), citable.
 - **Named relations, in a separate repository.** cdisc-for-all states what the sources publish: that two rows are linked, by a published key or a stated rule, without saying what the link means. A separate repository will add that meaning as named relations, for example that a Dataset Specialization specializes a BC, or that one concept is broader than another. It starts from competency questions, the questions a study designer asks of the content, answering those with the fewest dependencies first. Every statement there is marked as interpretation and points back to the cdisc-for-all link it rests on, so a reader can always tell what CDISC and NCI published from what that layer adds. It reuses existing vocabularies (SKOS, the OBO Relation Ontology) where their meaning fits.
-- **Codes for COSMoS Result Scale and Result Data Type**: COSMoS publishes both as words only; asked of CDISC as BCD-98. Possible: a link by rule from Result Scale to SDTM CT C177910. Details in [PLANNED.md](PLANNED.md#1-cosmos-result-scale-and-result-data-type-words-not-codes).
+- **Codes for COSMoS Result Scale and Result Data Type**: COSMoS publishes both as words only; asked of CDISC as BCD-98. Since Package 20 no BC uses the result scale Temporal. Possible: a link by rule from Result Scale to SDTM CT C177910. Details in [PLANNED.md](PLANNED.md#1-cosmos-result-scale-and-result-data-type-words-not-codes).
 - **Instrument membership**: which instrument (QSCAT, FTCAT, CCCAT) an item belongs to, by the test-code codelist named after the instrument. Needs a wider SDTM CT scope rule; raised with CDISC as BCD-91. Details in [PLANNED.md](PLANNED.md#2-instrument-membership).
 
 Further out, not planned: [IDEAS.md](IDEAS.md) (a QUDT unit layer).

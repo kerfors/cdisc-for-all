@@ -2,20 +2,20 @@
  "cosmos": {
   "publisher": "CDISC",
   "title": "COSMoS Biomedical Concepts and SDTM Dataset Specializations (public export)",
-  "version": "Package 19",
-  "readme_as_of": "2026-11-02",
+  "version": "Package 20",
+  "readme_as_of": "2026-12-16",
   "access": "public",
   "repository": "https://github.com/cdisc-org/COSMoS",
-  "commit": "41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4",
+  "commit": "153668c560a9f85d9a2f1a2ec72584ebfa06c2b5",
   "files": {
    "export/cdisc_biomedical_concepts_latest.csv": {
-    "sha256": "5f1927a3e08a7b009e9181d4951bffc3b15baa8ab4dc5e908b5abad053c210fa"
+    "sha256": "666af053e01b9a6a8fa6b9bc8206f71bccc4963c6aca191e5dce4f0390b15e1e"
    },
    "export/cdisc_biomedical_concepts_hierarchy_latest.csv": {
-    "sha256": "9e2855349c6d8cd3476565bff0747d40ba67c75dbffc1c8225895d67a7f88e92"
+    "sha256": "149805c64ac3c447289650fa009179d611741aacca3c01c40b38d4c5d51ea007"
    },
    "export/cdisc_sdtm_dataset_specializations_latest.csv": {
-    "sha256": "21981bcffc6739bab02510d87fead6de8c0e10634f77b2eb2aa6f2bb5e8839d7"
+    "sha256": "cf956d5f550697ae2b7bc6a6f14b64ac78289efa92eb89f71bfdeb3eab2308f6"
    },
    "model/cosmos_bc_model.yaml": {
     "sha256": "77e4d4ea525de369b3051e2277974327cd2d3797b76a95f85a7c6f566b319eee",

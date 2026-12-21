@@ -2241,6 +2241,10 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMHYPOTREATMENTDRINKPRESP/CMOCCUR>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMHYPOTREATMENTDRINKPRESP/CMTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMHYPOTREATMENTDRINKPRESP/CMOCCUR> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMHYPOTREATMENTDRINKPRESP/CMPRESP>
@@ -2361,6 +2365,10 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMHYPOTREATMENTFOODPRESP/CMOCCUR>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMHYPOTREATMENTFOODPRESP/CMTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMHYPOTREATMENTFOODPRESP/CMOCCUR> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMHYPOTREATMENTFOODPRESP/CMPRESP>
@@ -2481,6 +2489,10 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMHYPOTREATMENTMEDICATIONPRESP/CMOCCUR>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMHYPOTREATMENTMEDICATIONPRESP/CMTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMHYPOTREATMENTMEDICATIONPRESP/CMOCCUR> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMHYPOTREATMENTMEDICATIONPRESP/CMPRESP>
@@ -2541,7 +2553,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRESP/CMPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRESP/CMTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRESP/CMPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRESP/CMROUTE>
@@ -2712,6 +2723,10 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORANTIHYPERGLYCEMICPRESP/CMOCCUR>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORANTIHYPERGLYCEMICPRESP/CMTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORANTIHYPERGLYCEMICPRESP/CMOCCUR> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORANTIHYPERGLYCEMICPRESP/CMPRESP>
@@ -3175,6 +3190,10 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULINPRESP/CMOCCUR>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULINPRESP/CMTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULINPRESP/CMOCCUR> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULINPRESP/CMPRESP>
@@ -3265,11 +3284,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULIN_LISPRO/CMDOSFRQ>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULIN_LISPRO/CMDOSE> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULIN_LISPRO/CMDOSFRQ> ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULIN_LISPRO/CMDOSTOT>
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULIN_LISPRO/CMTRT> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULIN_LISPRO/CMDOSTOT> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULIN_LISPRO/CMDOSTXT>
@@ -7204,9 +7218,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C85492/C44282> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARALTEXON/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARALTEXON/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARALTEXON/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARALTEXON/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARALTEXON/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARALTEXON/GFSEQID>
@@ -7283,9 +7297,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C85492/C44282> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARATIO/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARATIO/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARATIO/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARATIO/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARATIO/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARATIO/GFSEQID>
@@ -7362,9 +7376,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C85492/C44282> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARINTP/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARINTP/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARINTP/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARINTP/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARINTP/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARINTP/GFSEQID>
@@ -7436,9 +7450,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C85492/C44282> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARNUMGCPY/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARNUMGCPY/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARNUMGCPY/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARNUMGCPY/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARNUMGCPY/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/CPNUMVARNUMGCPY/GFSEQID>
@@ -7516,9 +7530,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGINTP/GFMETHOD> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGINTP/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGINTP/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGINTP/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGINTP/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGINTP/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGINTP/GFSEQID>
@@ -7591,9 +7605,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGSCORE/GFMETHOD> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGSCORE/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGSCORE/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGSCORE/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGSCORE/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGSCORE/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGSCORE/GFSEQID>
@@ -7746,9 +7760,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREAREADDEPTH/GFMETHOD> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREAREADDEPTH/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREAREADDEPTH/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREAREADDEPTH/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREAREADDEPTH/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREAREADDEPTH/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREAREADDEPTH/GFSEQID>
@@ -7821,9 +7835,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE1/GFMETHOD> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE1/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE1/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE1/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE1/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE1/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE1/GFSEQID>
@@ -7891,9 +7905,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE2/GFMETHOD> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE2/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE2/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE2/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE2/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE2/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARGENE2/GFSEQID>
@@ -7961,9 +7975,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARIMPCLASS/GFMETHOD> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARIMPCLASS/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARIMPCLASS/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARIMPCLASS/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARIMPCLASS/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARIMPCLASS/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARIMPCLASS/GFSEQID>
@@ -8031,9 +8045,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARPREINFRIND/GFMETHOD> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARPREINFRIND/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARPREINFRIND/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARPREINFRIND/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARPREINFRIND/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARPREINFRIND/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARPREINFRIND/GFSEQID>
@@ -8101,9 +8115,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARTYPE/GFMETHOD> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARTYPE/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARTYPE/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARTYPE/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARTYPE/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARTYPE/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SEQREARTYPE/GFSEQID>
@@ -8492,9 +8506,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVGENOTYPE/GFMETHOD> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVGENOTYPE/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVGENOTYPE/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVGENOTYPE/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVGENOTYPE/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVGENOTYPE/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVGENOTYPE/GFSEQID>
@@ -8562,9 +8576,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRAMACHG/GFMETHOD> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRAMACHG/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRAMACHG/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRAMACHG/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRAMACHG/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRAMACHG/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRAMACHG/GFSEQID>
@@ -8632,9 +8646,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRCSEQCHG/GFMETHOD> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRCSEQCHG/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRCSEQCHG/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRCSEQCHG/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRCSEQCHG/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRCSEQCHG/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVPRCSEQCHG/GFSEQID>
@@ -8702,9 +8716,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVREADEPTH/GFMETHOD> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVREADEPTH/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVREADEPTH/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVREADEPTH/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVREADEPTH/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVREADEPTH/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVREADEPTH/GFSEQID>
@@ -8785,9 +8799,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C71620/C44256> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVAREADEPTHRD/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVAREADEPTHRD/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVAREADEPTHRD/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVAREADEPTHRD/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVAREADEPTHRD/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVAREADEPTHRD/GFSEQID>
@@ -8863,9 +8877,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVARIMPCLASS/GFMETHOD> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVARIMPCLASS/GFPRVID>
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVARIMPCLASS/GFPVRID>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVARIMPCLASS/GFORRES> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVARIMPCLASS/GFPRVID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVARIMPCLASS/GFPVRID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SNVVARIMPCLASS/GFSEQID>
@@ -9987,6 +10001,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/ADULTDAYCAREFACILITYVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/ADULTDAYCAREFACILITYVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10020,6 +10035,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/CARDIACCATHETERIZATIONLABORATORYVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/CARDIACCATHETERIZATIONLABORATORYVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10053,6 +10069,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/CARDIACINTENSIVECAREUNITSTAY/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/CARDIACINTENSIVECAREUNITSTAY/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10086,6 +10103,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/CARDIOLOGYUNITVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/CARDIOLOGYUNITVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10119,6 +10137,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/DAYHOSPITALVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/DAYHOSPITALVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10152,6 +10171,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/DIETARYSPECIALISTVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/DIETARYSPECIALISTVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10177,6 +10197,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/EMERGENCYVISIT/HOENDTC>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/EMERGENCYVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/EMERGENCYVISIT/HOENDTC> ;
 .
 
@@ -10184,6 +10205,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/EMERGENCYVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/EMERGENCYVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10217,6 +10239,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/GENERALWARDSTAY/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/GENERALWARDSTAY/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10250,6 +10273,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HEALTHCAREPROFESSIONALOFFICEVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HEALTHCAREPROFESSIONALOFFICEVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10283,6 +10307,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HEALTHCAREPROFESSIONALVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HEALTHCAREPROFESSIONALVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10316,6 +10341,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOMEHEALTHCAREVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOMEHEALTHCAREVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10349,6 +10375,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOMEHOSPICEVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOMEHOSPICEVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10382,6 +10409,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPICEFACILITYSTAY/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPICEFACILITYSTAY/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10407,6 +10435,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPITALSTAY/HOENDTC>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPITALSTAY/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPITALSTAY/HOENDTC> ;
 .
 
@@ -10414,6 +10443,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPITALSTAY/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPITALSTAY/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10447,6 +10477,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/IMAGINGCENTERVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/IMAGINGCENTERVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10480,6 +10511,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/INFUSIONCENTERVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/INFUSIONCENTERVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10513,6 +10545,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/INTENSIVECAREUNITSTAY/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/INTENSIVECAREUNITSTAY/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10546,6 +10579,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/LABORATORYVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/LABORATORYVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10579,6 +10613,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/LONGTERMACUTECARESTAY/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/LONGTERMACUTECARESTAY/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10612,6 +10647,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/LONGTERMSUBACUTECARESTAY/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/LONGTERMSUBACUTECARESTAY/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10645,6 +10681,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/MENTALHEALTHSPECIALISTVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/MENTALHEALTHSPECIALISTVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10678,6 +10715,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/NEUROINTENSIVECAREUNITSTAY/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/NEUROINTENSIVECAREUNITSTAY/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10711,6 +10749,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/NURSINGHOMESTAY/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/NURSINGHOMESTAY/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10744,6 +10783,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/OPERATINGROOMVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/OPERATINGROOMVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10777,6 +10817,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/OUTPATIENTCLINICVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/OUTPATIENTCLINICVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10810,6 +10851,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/PALLIATIVECAREUNITSTAY/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/PALLIATIVECAREUNITSTAY/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10843,6 +10885,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/PHYSICALTHERAPYFACILITYVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/PHYSICALTHERAPYFACILITYVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10876,6 +10919,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/POSTANESTHESIACAREUNITVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/POSTANESTHESIACAREUNITVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10909,6 +10953,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/PRIMARYCAREPHYSICIANSOFFICEVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/PRIMARYCAREPHYSICIANSOFFICEVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10942,6 +10987,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/PSYCHIATRICWARDSTAY/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/PSYCHIATRICWARDSTAY/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -10975,6 +11021,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/REHABILITATIONFACILITYSTAY/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/REHABILITATIONFACILITYSTAY/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -11008,6 +11055,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/SHORTTERMACUTECARESTAY/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/SHORTTERMACUTECARESTAY/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -11041,6 +11089,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/SKILLEDNURSINGFACILITYSTAY/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/SKILLEDNURSINGFACILITYSTAY/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -11074,6 +11123,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/SPECIALTYCAREPHYSICIANSOFFICEVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/SPECIALTYCAREPHYSICIANSOFFICEVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -11107,6 +11157,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/SURGICALINTENSIVECAREUNITSTAY/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/SURGICALINTENSIVECAREUNITSTAY/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -11140,6 +11191,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/SURGICALUNITVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/SURGICALUNITVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -11173,6 +11225,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/URGENTCARECENTERVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/URGENTCARECENTERVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -11206,6 +11259,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/VIRTUALVISIT/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/VIRTUALVISIT/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -11239,6 +11293,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/VIRTUALVISITTELEPHONE/HOTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/VIRTUALVISITTELEPHONE/HOOCCUR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
@@ -22338,6 +22393,97 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C181170/C181549> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISBDAGNT>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISBDAGNT> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISDTC>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISDTC> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISMETHOD>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISMETHOD> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISORRES>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISORRES> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISSCAT>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISCAT> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISSCAT> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISSPEC>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISSPEC> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C78734/C103411> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C78734/C12434> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C78734/C13278> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C78734/C13325> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C78734/C150895> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISSTRESC>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISSTRESC> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISTSTDTL>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISTSTDTL> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISBDAGNT>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISBDAGNT> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISDTC>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISDTC> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISMETHOD>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISMETHOD> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISORRES>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISORRES> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISSCAT>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISCAT> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISSCAT> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISSPEC>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISSPEC> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C78734/C12692> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C78734/C13236> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C78734/C13283> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C78734/C13325> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISSTRESC>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISSTRESC> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISTSTDTL>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISTSTDTL> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBIGGABAA/ISBDAGNT>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBIGGABAA/ISTESTCD> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBIGGABAA/ISBDAGNT> ;
@@ -31707,9 +31853,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/HBA1CHGBBLD/LBORRESU>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/HBA1CHGBBLD/LBORRES> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/HBA1CHGBBLD/LBORRESU> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
-        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C71620/C111253> ,
-        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C71620/C25613> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C71620/C111253> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/HBA1CHGBBLD/LBSPEC>
@@ -31747,6 +31891,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/HBCOHGB/LBORRESU> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C71620/C105484> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C71620/C111253> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C71620/C25613> ;
 .
 
@@ -33074,6 +33219,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MICROCYRBC/LBORRESU>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MICROCYRBC/LBORRES> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MICROCYRBC/LBORRESU> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C71620/C105484> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C71620/C25613> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MICROCYRBC/LBSPEC>
@@ -36595,7 +36743,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MEDHISTPRESP/MHPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MEDHISTPRESP/MHTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MEDHISTPRESP/MHPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MEDHISTPRESP/MHSCAT>
@@ -36684,7 +36831,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHBRCADIAG/MHPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHBRCADIAG/MHTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHBRCADIAG/MHPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHBRCADIAG/MHSCAT>
@@ -36708,7 +36854,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHBRCARELAPSE/MHPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHBRCARELAPSE/MHTERM> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHBRCARELAPSE/MHPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHBRCARELAPSE/MHSCAT>
@@ -38264,6 +38409,45 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BODYFATP/MKSTRESU> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKDTC>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKDTC> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKLAT>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKLOC> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKLAT> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C99073/C25228> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C99073/C25229> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKMETHOD>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKMETHOD> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKORRESU>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKORRES> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKORRESU> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66781/C29846> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66781/C29848> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKSTRESC>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKSTRESC> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKSTRESU>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKSTRESN> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKSTRESU> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66781/C29846> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66781/C29848> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/ENDURM/MKDTC>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/ENDURM/MKTESTCD> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/ENDURM/MKDTC> ;
@@ -39725,7 +39909,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/CTSCAN/PRPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/CTSCAN/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/CTSCAN/PRPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/CTSCAN/PRSTDTC>
@@ -39754,7 +39937,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/CTSCANABDOMIN/PRPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/CTSCANABDOMIN/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/CTSCANABDOMIN/PRPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/CTSCANABDOMIN/PRSTDTC>
@@ -39783,7 +39965,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/CTSCANCHEST/PRPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/CTSCANCHEST/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/CTSCANCHEST/PRPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/CTSCANCHEST/PRSTDTC>
@@ -39812,7 +39993,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/CTSCANPELVIS/PRPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/CTSCANPELVIS/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/CTSCANPELVIS/PRPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/CTSCANPELVIS/PRSTDTC>
@@ -39984,7 +40164,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/MRI/PRPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/MRI/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/MRI/PRPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/MRI/PRSTDTC>
@@ -40013,7 +40192,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/MRIBRAIN/PRPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/MRIBRAIN/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/MRIBRAIN/PRPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/MRIBRAIN/PRSTDTC>
@@ -40078,7 +40256,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/PETSCAN/PRPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/PETSCAN/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/PETSCAN/PRPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/PETSCAN/PRSTDTC>
@@ -40111,7 +40288,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/PHOTOGRAPHY/PRPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/PHOTOGRAPHY/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/PHOTOGRAPHY/PRPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/PHOTOGRAPHY/PRSTDTC>
@@ -40187,9 +40363,13 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRINDC> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRLOC>
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRTRT> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRLOC> ;
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRLAT>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRLOC> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRLAT> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C99073/C13332> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C99073/C25228> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C99073/C25229> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PROCCUR>
@@ -40282,6 +40462,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADTHERAPHYBREASTCANCER/PRTRTSTT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C124308/C124450> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C124308/C124451> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C124308/C124452> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C124308/C124453> ;
 .
@@ -40339,7 +40520,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SCINTIGRAPHY/PRPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SCINTIGRAPHY/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SCINTIGRAPHY/PRPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SCINTIGRAPHY/PRSTDTC>
@@ -40368,7 +40548,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SCINTIGRAPHYBONE/PRPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SCINTIGRAPHYBONE/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SCINTIGRAPHYBONE/PRPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SCINTIGRAPHYBONE/PRSTDTC>
@@ -40659,7 +40838,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/XRAY/PRPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/XRAY/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/XRAY/PRPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/XRAY/PRSTDTC>
@@ -40688,7 +40866,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/XRAYCHEST/PRPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/XRAYCHEST/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/XRAYCHEST/PRPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/XRAYCHEST/PRSTDTC>
@@ -45405,6 +45582,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPSTRESU>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPSTRESN> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPSTRESU> ;
 .
 
@@ -45452,6 +45630,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPSTRESU>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPSTRESN> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPSTRESU> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C71620/C25301> ,
@@ -45499,6 +45678,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPSTRESU>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPSTRESN> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPSTRESU> ;
 .
 
@@ -45563,6 +45743,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPSTRESU>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPSTRESN> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPSTRESU> ;
 .
 
@@ -45587,6 +45768,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPSTRESU>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPSTRESN> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPSTRESU> ;
 .
 
@@ -51736,12 +51918,8 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCSTRESC> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCSTRESN>
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCTESTCD> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCSTRESN> ;
-.
-
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCSTRESU>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCSTRESN> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCSTRESU> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C71620/C25301> ,
@@ -52286,11 +52464,19 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/PREMBRTH/SCORRES>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/PREMBRTH/SCTESTCD> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/PREMBRTH/SCORRES> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/PREMBRTH/SCSTRESC>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/PREMBRTH/SCTESTCD> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/PREMBRTH/SCSTRESC> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C17998> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/PRICON/SCCAT>
@@ -53283,7 +53469,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/ALCOHOLHX/SUPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/ALCOHOLHX/SUTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/ALCOHOLHX/SUPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/ALCOHOLHX/SUSTDTC>
@@ -53336,7 +53521,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/BEERHX/SUPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/BEERHX/SUTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/BEERHX/SUPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/BEERHX/SUSTDTC>
@@ -53389,7 +53573,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CAFFEINEHX/SUPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CAFFEINEHX/SUTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CAFFEINEHX/SUPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CAFFEINEHX/SUSTDTC>
@@ -53444,7 +53627,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CIGARETTEHX/SUPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CIGARETTEHX/SUTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CIGARETTEHX/SUPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CIGARETTEHX/SUSTDTC>
@@ -53473,7 +53655,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CIGARHX/SUDOSU>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CIGARHX/SUTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CIGARHX/SUDOSU> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C71620/C116244> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CIGARHX/SUDUR>
@@ -53497,7 +53678,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CIGARHX/SUPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CIGARHX/SUTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CIGARHX/SUPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/CIGARHX/SUSTDTC>
@@ -53550,7 +53730,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/COFFEEHX/SUPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/COFFEEHX/SUTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/COFFEEHX/SUPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/COFFEEHX/SUSTDTC>
@@ -53597,7 +53776,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/COLAHX/SUPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/COLAHX/SUTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/COLAHX/SUPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/COLAHX/SUSTDTC>
@@ -53644,7 +53822,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/DISTILLEDSPIRITSHX/SUPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/DISTILLEDSPIRITSHX/SUTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/DISTILLEDSPIRITSHX/SUPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/DISTILLEDSPIRITSHX/SUSTDTC>
@@ -53746,7 +53923,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/PIPEHX/SUPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/PIPEHX/SUTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/PIPEHX/SUPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/PIPEHX/SUSTDTC>
@@ -53793,7 +53969,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/TEAHIX/SUPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/TEAHIX/SUTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/TEAHIX/SUPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/TEAHIX/SUSTDTC>
@@ -53852,7 +54027,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/TOBACCOHX/SUPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/TOBACCOHX/SUTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/TOBACCOHX/SUPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/TOBACCOHX/SUSTDTC>
@@ -53899,7 +54073,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/WINEHX/SUPRESP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/WINEHX/SUTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/WINEHX/SUPRESP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SU/WINEHX/SUSTDTC>
@@ -55514,6 +55687,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/PRVIR>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/TULNKID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_sdtm_variable_nsv-registry:Approved%20NSVs-alpha <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PRVIR/QRS%3A%20RECIST%20V1.1%20v1.0> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/PRVIR> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
@@ -55522,6 +55696,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/PRVIRP>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/TULNKID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_sdtm_variable_nsv-registry:Approved%20NSVs-alpha <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PRVIRP/QRS%3A%20RECIST%20V1.1%20v1.0> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT/PRVIRP> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
@@ -55595,6 +55770,24 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C123650/C94522> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/PRVIR>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TULNKID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_sdtm_variable_nsv-registry:Approved%20NSVs-alpha <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PRVIR/QRS%3A%20RECIST%20V1.1%20v1.0> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/PRVIR> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/PRVIRP>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TULNKID> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_sdtm_variable_nsv-registry:Approved%20NSVs-alpha <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PRVIRP/QRS%3A%20RECIST%20V1.1%20v1.0> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/PRVIRP> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TUDIR>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TULOC> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TUDIR> ;
@@ -55653,28 +55846,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C123650/C94520> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C123650/C94521> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C123650/C94522> ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TUPRVIR>
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TULNKID> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_sdtm_variable_nsv-registry:Approved%20NSVs-alpha <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PRVIR/QRS%3A%20RECIST%20V1.1%20v1.0> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TUPRVIR> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
-        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
-        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TUPRVIRP>
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TULNKID> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_sdtm_variable_nsv-registry:Approved%20NSVs-alpha <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PRVIRP/QRS%3A%20RECIST%20V1.1%20v1.0> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TUPRVIRP> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
-        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49487> ,
-        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66742/C49488> ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TUREFID>
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TUREFID> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/TU/TUMIDENT_RECIST1_1/TUSTRESC>
@@ -63821,6 +63992,26 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/ATIGMABTTPN/ISTEST> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISCAT>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISCAT> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISTEST>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISTEST> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISCAT>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISCAT> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISTEST>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISTEST> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBIGGABAA/ISCAT>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBIGGABAA/ISTESTCD> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBIGGABAA/ISCAT> ;
@@ -68874,6 +69065,26 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BODYFATP/MKTEST> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKLOC>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKLOC> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKORRES>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKORRES> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKSTRESN>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKSTRESN> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKTEST>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKTEST> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/ENDURM/MKLOC>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/ENDURM/MKTESTCD> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/ENDURM/MKLOC> ;
@@ -69592,11 +69803,21 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRDECOD>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRDECOD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C101858/C16035> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C101858/C16135> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C101858/C28049> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C101858/C66891> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRDOSE>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRDOSE> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRLOC>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRTRT> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRLOC> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADTHERAPHYBREASTCANCER/PRDECOD>
@@ -69617,11 +69838,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADTHERAPHYBREASTCANCER/PRLOC>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADTHERAPHYBREASTCANCER/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADTHERAPHYBREASTCANCER/PRLOC> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
-        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C74456/C12744> ,
-        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C74456/C12903> ,
-        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C74456/C12904> ,
-        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C74456/C12971> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RRT/PRDECOD>
@@ -69686,10 +69902,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/ULTRASOUND/PRLOC>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/ULTRASOUND/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/ULTRASOUND/PRLOC> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
-        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C74456/C12727> ,
-        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C74456/C12767> ,
-        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C74456/C12971> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/ULTRASOUNDELAST/PRDECOD>
@@ -71924,6 +72136,11 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPORRES> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPSTRESN>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPSTRESN> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPTEST>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPTESTCD> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPTEST> ;
@@ -71939,6 +72156,11 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPORRES> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPSTRESN>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPSTRESN> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPTEST>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPTESTCD> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPTEST> ;
@@ -71952,6 +72174,11 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPORRES>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPTESTCD> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPORRES> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPSTRESN>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPSTRESN> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPTEST>
@@ -71974,6 +72201,11 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPORRES> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPSTRESN>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPSTRESN> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPTEST>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPTESTCD> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPTEST> ;
@@ -71982,6 +72214,11 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPORRES>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPTESTCD> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPORRES> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPSTRESN>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPSTRESN> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPTEST>
@@ -73513,6 +73750,11 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCORRES>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCTESTCD> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCORRES> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCSTRESN>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCTESTCD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCSTRESN> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/SC/GSTABRTH/SCTEST>
@@ -77473,7 +77715,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SURGBRCAPRESP/PRLOC>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SURGBRCAPRESP/PRTRT> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SURGBRCAPRESP/PRLOC> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C74456/C12971> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/QS/PATCHSURVEYACCEPTABILITY/QSTEST>
@@ -79559,29 +79800,14 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/LMPSTDTC/RPTESTCD> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPTESTCD>
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPTEST> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPTESTCD> ;
-.
-
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARIND/RPTESTCD>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARIND/RPTEST> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARIND/RPTESTCD> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPTESTCD>
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPTEST> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPTESTCD> ;
-.
-
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFRD/RPTESTCD>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFRD/RPTEST> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFRD/RPTESTCD> ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPTESTCD>
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPTEST> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPTESTCD> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOSTAT/RPTESTCD>
@@ -79592,16 +79818,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENREG/RPTESTCD>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENREG/RPTEST> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENREG/RPTESTCD> ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPTESTCD>
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPTEST> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPTESTCD> ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPTESTCD>
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPTEST> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPTESTCD> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MRSXIDTC/RPTESTCD>
@@ -80619,16 +80835,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/SHRTVAREADEPTHRD/GFORRES> ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/EMERGENCYVISIT/HOTERM>
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/EMERGENCYVISIT/HODECOD> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/EMERGENCYVISIT/HOTERM> ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPITALSTAY/HOTERM>
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPITALSTAY/HODECOD> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPITALSTAY/HOTERM> ;
-.
-
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MEDHISTPRESP/MHTERM>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MEDHISTPRESP/MHDECOD> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MEDHISTPRESP/MHTERM> ;
@@ -81022,6 +81228,31 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MASSIND/RPTESTCD>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MASSIND/RPTEST> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MASSIND/RPTESTCD> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPTESTCD>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPTEST> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENARAGE/RPTESTCD> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPTESTCD>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPTEST> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENFDUR/RPTESTCD> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPTESTCD>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPTEST> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENOAGE/RPTESTCD> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPTESTCD>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPTEST> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDUR/RPTESTCD> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPTESTCD>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPTEST> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MENSDURA/RPTESTCD> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/RP/MTENDIND/RPTESTCD>
@@ -81869,6 +82100,11 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/DIETARYSPECIALISTVISIT/HOTERM> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/EMERGENCYVISIT/HOTERM>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/EMERGENCYVISIT/HODECOD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/EMERGENCYVISIT/HOTERM> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/GENERALWARDSTAY/HOTERM>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/GENERALWARDSTAY/HODECOD> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/GENERALWARDSTAY/HOTERM> ;
@@ -81897,6 +82133,11 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPICEFACILITYSTAY/HOTERM>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPICEFACILITYSTAY/HODECOD> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPICEFACILITYSTAY/HOTERM> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPITALSTAY/HOTERM>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPITALSTAY/HODECOD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/HOSPITALSTAY/HOTERM> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/HO/IMAGINGCENTERVISIT/HOTERM>
@@ -82097,6 +82338,11 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BMDZ/MKTESTCD>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BMDZ/MKTEST> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BMDZ/MKTESTCD> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKTESTCD>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKTEST> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/BONEAEST/MKTESTCD> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MK/ENDURM/MKTESTCD>
@@ -83740,6 +83986,16 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/ATIGMABTTPN/ISTESTCD> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISTESTCD>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISTEST> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABSARS2DET/ISTESTCD> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISTESTCD>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISTEST> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBABTPLABDET/ISTESTCD> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBIGGABAA/ISTESTCD>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBIGGABAA/ISTEST> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/IS/MBIGGABAA/ISTESTCD> ;
@@ -84821,6 +85077,11 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMFREE/CMTRT> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULIN_LISPRO/CMTRT>
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULIN_LISPRO/CMDECOD> ;
+    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULIN_LISPRO/CMTRT> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/EG/PPSM/EGTESTCD>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/EG/PPSM/EGTEST> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/EG/PPSM/EGTESTCD> ;
@@ -85794,11 +86055,6 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULIN_GLARGINE/CMTRT>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULIN_GLARGINE/CMDECOD> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULIN_GLARGINE/CMTRT> ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULIN_LISPRO/CMTRT>
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULIN_LISPRO/CMDECOD> ;
-    rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORINSULIN_LISPRO/CMTRT> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/GF/GENESIGSCORE/GFTESTCD>

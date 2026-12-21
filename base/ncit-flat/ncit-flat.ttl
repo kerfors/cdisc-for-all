@@ -274222,6 +274222,16 @@ ncit:C227322
     flat:synonyms "Non-Host Organism Identifier" ;
 .
 
+ncit:C227344
+    a <https://kerfors.github.io/cdisc-for-all/def/ncit-flat#Thesaurus> ;
+    flat:code "C227344" ;
+    flat:concept%20IRI "<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C227344>" ;
+    flat:definition "The explanation for why the drug, procedure, or product was discontinued from use." ;
+    flat:parents "C25638" ;
+    flat:semantic%20type "Idea or Concept" ;
+    flat:synonyms "Reason Treatment or Product Discontinued" ;
+.
+
 ncit:C227824
     a <https://kerfors.github.io/cdisc-for-all/def/ncit-flat#Thesaurus> ;
     flat:code "C227824" ;
@@ -321085,6 +321095,17 @@ ncit:C83221
     flat:parents "C25488" ;
     flat:semantic%20type "Quantitative Concept" ;
     flat:synonyms "Concomitant Medication Dose|CMDOSE" ;
+.
+
+ncit:C83222
+    a <https://kerfors.github.io/cdisc-for-all/def/ncit-flat#Thesaurus> ;
+    flat:code "C83222" ;
+    flat:concept%20IRI "<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C83222>" ;
+    flat:concept%20in%20subset "CDISC Variable Terminology" ;
+    flat:definition "The dose regimen of a concomitant medication." ;
+    flat:parents "C71137" ;
+    flat:semantic%20type "Functional Concept" ;
+    flat:synonyms "Concomitant Medication Dose Regimen|CMDOSRGM" ;
 .
 
 ncit:C83225

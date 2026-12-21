@@ -28,7 +28,9 @@ TR,LNSTATE_RECIST1_1,TRREASNE,REASNE,Reason Response Not Evaluable,Approved
 TR,LPERP_RECIST1_1,TRREASNE,REASNE,Reason Response Not Evaluable,Approved
 TR,NONNODAL_TUMSTATE_RECIST1_1,TRREASNE,REASNE,Reason Response Not Evaluable,Approved
 TU,TUMERGE_RECIST1_1,TULOCDTL,LOCDTL,Location Detail,Approved
+TU,TUMIDENT,PRVIR,PRVIR,Previously Irradiated Indicator,Approved
+TU,TUMIDENT,PRVIRP,PRVIRP,Previously Irradiated Progression,Approved
+TU,TUMIDENT_RECIST1_1,PRVIR,PRVIR,Previously Irradiated Indicator,Approved
+TU,TUMIDENT_RECIST1_1,PRVIRP,PRVIRP,Previously Irradiated Progression,Approved
 TU,TUMIDENT_RECIST1_1,TULOCDTL,LOCDTL,Location Detail,Approved
-TU,TUMIDENT_RECIST1_1,TUPRVIR,PRVIR,Previously Irradiated Indicator,Approved
-TU,TUMIDENT_RECIST1_1,TUPRVIRP,PRVIRP,Previously Irradiated Progression,Approved
 TU,TUSPLIT_RECIST1_1,TULOCDTL,LOCDTL,Location Detail,Approved

@@ -2,30 +2,30 @@
  "layer": "linked",
  "inputs": {
   "base/nsv-registry/nsv-registry.ttl": "9f2d99fa6af2fe9c8d2c1f03d4565cf12ed6428f0a902329b806a17f8386a5f0",
-  "base/cosmos/cosmos.ttl": "ccbe3202c832e4513e93dd3e2b6d0ef4e8cd50f075194e0e6a40b1f6df991f26",
+  "base/cosmos/cosmos.ttl": "c6d021ee20935c65a9a956feccd1ccf92aea6494763224490346619b7216cb6c",
   "base/sdtmig/sdtmig.ttl": "5bf04b0be7632bf7facb05c1fda2d7bbf912671f5697deee9efe05beb7fdfc85",
   "base/sdtmig-fragments/sdtmig-fragments.ttl": "bfff090c32096a4eb4a1c59c6132536cec50b77acc90944e6061b23806649048",
   "base/sdtm-model/sdtm-model.ttl": "2581f22c21e5e770f3499c0d6109de4b0a2b2e3e1ac4b752591ccb0d8483585f",
   "base/sdtm-ct/sdtm-ct.ttl": "5791d4a9aef2495a6f10183c58c4fbe3d99263cc7e4bc33b8de40e23d83ef5bf",
-  "base/ncit-flat/ncit-flat.ttl": "f9ceefbfe3ade9f908ae9852329103535bde472b5cd50c6a4e84fff62fe03260",
-  "base/nci-code-cui-map/nci-code-cui-map.ttl": "9fb3245e3bbf641da8a76ad5b5974a0e214c00f3898b15ddd0bca210d2a84d19"
+  "base/ncit-flat/ncit-flat.ttl": "1298077a194941a3ce0384040327004e960a9212b4924422b6a6ddc9d1c45b0c",
+  "base/nci-code-cui-map/nci-code-cui-map.ttl": "bd4d613c82d9f2237c2f30af9bb26660e9f434d6428ecaf250cd84c8bd3a3859"
  },
  "schema": {
-  "schema/links.yaml": "65c9d4ced5eb46949eb88c113e32beec3339c658e5732303c9ab8730fa77ed30",
+  "schema/links.yaml": "2519c140c3b44e12ea051973e5fef259cdb46b915d4ea380670503902c24731e",
   "schema/shacl/links.shacl.ttl": "b3f8644bf084c854f1660ed8f18c99b9e5a6546cbdc63bcaf9b15ed429fc6be3"
  },
  "link_graphs": {
   "links": {
    "file": "links.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/graph/links",
-   "triples": 218669,
-   "graph_sha256": "bff6fbe6f0c9f3c071e4efaeba552236a38e850408dee22e82f9736ac9ce17ab"
+   "triples": 219066,
+   "graph_sha256": "c0454d28546c524ef113f9bdee389dd629c45e282744dca3b1da25f75e114225"
   },
   "by-rule": {
    "file": "by-rule.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/graph/by-rule",
-   "triples": 37616,
-   "graph_sha256": "380c0c6e36b8bcaa129606844b2661d5e0f1d5d58a27bad19dc6c1da05b68f7b"
+   "triples": 37749,
+   "graph_sha256": "50e2dd8854445abd8b3379b7d01bcb7b83fceffc3990b08a3c55e5403bc734e8"
   },
   "links-signin": {
    "file": "links-signin.ttl",
@@ -36,15 +36,15 @@
   "by-rule-signin": {
    "file": "by-rule-signin.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/graph/by-rule",
-   "triples": 17908,
-   "graph_sha256": "4fe00ef5a243503db6f401dbf557bdfd2b1714553f7ce1666d64f9141d9e6c27"
+   "triples": 17966,
+   "graph_sha256": "83da612f7398d9c3250bdf3d49d3f2797aa277153585b32f6d5d5cc03ac60359"
   }
  },
  "sssom": {
   "by-rule": {
    "file": "by-rule.sssom.tsv",
-   "rows": 33,
-   "sha256": "ae766e36e832b8e59949f759bfe6f803a6b6c4b1daaf21aef4640de51dcb7c0c"
+   "rows": 35,
+   "sha256": "51681d116ffec13dda11fdb0e64a7b3c98bee2353fdbec1a5a48155b5c80f51b"
   },
   "by-rule-signin": {
    "file": "by-rule-signin.sssom.tsv",
@@ -56,21 +56,21 @@
   "link-check": {
    "file": "link-check.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/check/link-check",
-   "results": 407,
-   "triples": 4479,
-   "graph_sha256": "466cfb052fca4f0c1da0baf542e1022f1cdfe1d46155d0df25903f416962fd3f"
+   "results": 385,
+   "triples": 4237,
+   "graph_sha256": "68e339e26a9ba0a4750fe96fed6add5b3c74bab3ab9c8422e4f8657e93d42128"
   },
   "link-check-signin": {
    "file": "link-check-signin.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/check/link-check-signin",
-   "results": 506,
-   "triples": 5568,
-   "graph_sha256": "a68f054456c2f3063b050b0e534b836c1a3876f1433875b24844493f9188e8c0"
+   "results": 464,
+   "triples": 5106,
+   "graph_sha256": "2017229f74c8d7001dff836322aad118b6983404511d923cd6e112d71da448a8"
   }
  },
  "graph_sha256_method": "SHA-256 of the canonical N-Triples (RDFC-1.0; no blank nodes)",
- "link_check_text_sha256": "946ff38da25d6be79b280f3cbee968d1460c6f189011941953e1e2d2ea843105",
- "link_check_signin_text_sha256": "a40c33fcfe21533bf93f0e1ca9054c542a10899588ce1365329f205485dcfe25",
+ "link_check_text_sha256": "ac9fc6c698c9cc5606912787dec26b13737b5e87b8ffe2199061ce77c08ec3d7",
+ "link_check_signin_text_sha256": "3ef05a0bd0b47cdc892d309f519fb19a53e8b7d4ea42fcd02f91cabf6f70f2c9",
  "text_sha256_method": "SHA-256 (UTF-8) of the JSON array [header, row, ...], each an array of strings (empty cell \"\"), rows sorted by the key columns in code point order, json.dumps(ensure_ascii=False, separators=(\",\", \":\")).",
  "tools": {
   "rdflib": "7.6.0",

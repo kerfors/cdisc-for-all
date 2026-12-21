@@ -2,13 +2,14 @@
 
 Two of the [planned](README.md#planned) items, with what the sources publish today and the possible next steps. Nothing here is built yet. Both would follow [the rules](README.md#the-rules): a link rests on a published key or on a stated rule, and what does not resolve is reported in Link_Check, not repaired.
 
-Facts below are from the pins in [`Reference_Versions.json`](Reference_Versions.json) (COSMoS Package 19, SDTM CT 2026-09-25, NCIt 26.09d), unless another release is named.
+Facts below are from the pins in [`Reference_Versions.json`](Reference_Versions.json) (COSMoS Package 20, SDTM CT 2026-09-25, NCIt 26.09d), unless another release is named.
 
 ## 1. COSMoS Result Scale and Result Data Type: words, not codes
 
 **What is published**
 
 - COSMoS's BC model (`model/cosmos_bc_model.yaml`) has two pick-lists whose values are words only, with no codelist and no NCIt code: BiomedicalConceptResultScaleEnum (Nominal, Ordinal, Quantitative, Narrative, Temporal) and DataElementConceptDataTypeEnum (boolean, string, integer, float, decimal, date, datetime, duration, uri). In the export they are the columns `result_scales` and `data_type`.
+- Since Package 20 the export uses four of the five Result Scale values: the 29 BCs that had Temporal now have Quantitative. The model (unchanged since Package 19) still lists Temporal.
 - Two pick-lists of COSMoS's SDTM model (`model/cosmos_sdtm_model.yaml`) do carry codes: Origin Type (code set C170449) and Origin Source (C170450), with an NCIt code per value.
 - SDTM CT has C177910 Result Scale Response (RSLSCLRS): NARRATIVE C80446, NOMINAL C47798, ORDINAL C47797, QUANTITATIVE C70766, SEMI-QUANTITATIVE C178986. SDTMIG v3.4 binds it to LBRESSCL and CPRESSCL. COSMoS does not refer to it.
 - Temporal is not in C177910. NCIt has C73990 Temporal; it is in no CDISC codelist.
@@ -19,12 +20,12 @@ Facts below are from the pins in [`Reference_Versions.json`](Reference_Versions.
 - Both columns are cell text in the COSMoS base graph, and their values are in the COSMoS model graph as published. There is no link from them: no published key.
 - C177910 is in the SDTM CT graph, since SDTMIG v3.4 binds it.
 
-**Asked of CDISC:** [BCD-98](https://jira.cdisc.org/browse/BCD-98) (2026-11-29). A codelist reference and an NCIt code per value for both pick-lists, as Origin Type and Origin Source have. Result Scale: refer to C177910, and decide on Temporal (add it to C177910, where NCIt C73990 exists, or move it to Result Data Type). Result Data Type: a new codelist that reuses the NCIt data-type concepts.
+**Asked of CDISC:** [BCD-98](https://jira.cdisc.org/browse/BCD-98) (2026-11-29). A codelist reference and an NCIt code per value for both pick-lists, as Origin Type and Origin Source have. Result Scale: refer to C177910, and decide on Temporal (add it to C177910, where NCIt C73990 exists, or move it to Result Data Type). Result Data Type: a new codelist that reuses the NCIt data-type concepts. In Package 20, CDISC moved the Temporal BCs to Quantitative; the codelist reference and the codes are not in the model yet.
 
 **Possible next steps**
 
 1. A link by rule from each Result Scale value of a BC to the term of C177910. The rule: the COSMoS value equals the term's CDISC Submission Value, compared without regard to case (COSMoS "Nominal", SDTM CT "NOMINAL"). The link goes in the by-rule graph.
-2. Temporal has no target in C177910, so it is listed in Link_Check.
+2. A value with no target in C177910 is listed in Link_Check. In Package 20 there is none: Temporal is no longer used.
 3. Result Data Type stays text until CDISC publishes a codelist for it.
 4. If CDISC adds the codes to COSMoS's model, the COSMoS model graph carries them as published, and a published-key link replaces the link by rule.
 
