@@ -238,7 +238,7 @@ slots:
       rule: "Only where the row has no link to an SDTMIG variable. The class of the domain is the Class the SDTMIG table gives for that Dataset Name; with it, the rule of \"sdtmig variable to model variable\" (domain as Dataset Name, sdtm_variable as Variable Name). A domain that is not an SDTMIG dataset has no class: only Class General Observations is tried."
 
   "cosmos dataset specialization to nsv":
-    description: A Dataset Specialization variable row that has no link to an SDTMIG or an SDTM Model variable row, to the NSV Registry rows of its name without the domain prefix.
+    description: A Dataset Specialization variable row that has no link to an SDTMIG or an SDTM Model variable row, to the NSV Registry rows of its name without the domain prefix, or of its name as it is if it does not start with the domain.
     slot_uri: https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable/nsv-registry/Approved%20NSVs-alpha
     domain: cdisc_sdtm_dataset_specializations_latest
     range: "Approved NSVs-alpha"
@@ -249,7 +249,7 @@ slots:
       unless: '["cosmos dataset specialization to sdtmig variable", "cosmos dataset specialization to model variable"]'
       targets: all
       rule_function: cosmos-nsv
-      rule: "Only where the row has no link to an SDTMIG or an SDTM Model variable. sdtm_variable with the domain prefix removed (only if it starts with the domain) equals the registry Variable Name as published (no trimming). Every matching registry row is linked (the registry key is Variable Name + Source(s))."
+      rule: "Only where the row has no link to an SDTMIG or an SDTM Model variable. sdtm_variable with the domain prefix removed (if it starts with the domain), or sdtm_variable as it is (if it does not), equals the registry Variable Name as published (no trimming). Every matching registry row is linked (the registry key is Variable Name + Source(s))."
 
   "cosmos value list to term":
     description: A Dataset Specialization variable row to the SDTM CT term row of each value in its value_list, within its codelist.

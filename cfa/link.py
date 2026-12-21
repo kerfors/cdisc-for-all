@@ -454,7 +454,7 @@ def _cosmos_nsv(g):
         domain, variable = vals
         if variable.startswith(domain) and len(variable) > len(domain):
             return [(variable[len(domain):],)]
-        return []
+        return [(variable,)]
     return keys
 
 

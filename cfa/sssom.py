@@ -28,6 +28,8 @@ def branch(rule_function, vals, key):
         return f'general name {name} (for {variable}) among the variables the Model publishes for Class {cls}'
     if rule_function == 'cosmos-nsv':
         domain, variable = vals
+        if key[0] == variable:
+            return f'sdtm_variable {variable} (it does not start with the domain {domain}) equals the registry Variable Name {key[0]}'
         return f'sdtm_variable {variable} with the domain prefix {domain} removed equals the registry Variable Name {key[0]}'
     raise ValueError(f'no SSSOM branch for rule function {rule_function!r}')
 
