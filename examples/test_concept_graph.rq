@@ -17,8 +17,7 @@
 #   dataset specialization to assigned term) and that is the test row of its Specialization, to
 #   its BC in the BC hierarchy table (link: cosmos dataset specialization to biomedical concept)
 #   and the BC rows of that BC (COSMoS BC model: dataElementConcepts). The test row is the
-#   --TESTCD row: the row whose sdtm_variable is the domain followed by TESTCD (the rule of
-#   review_testcd_vs_bc.rq). This reaches the BC COSMoS puts the test under when its NCIt
+#   --TESTCD row: the row whose sdtm_variable is the domain followed by TESTCD. This reaches the BC COSMoS puts the test under when its NCIt
 #   concept is another one: for WEIGHT C25208 the BC is Weight (no DECs) by the concept, and
 #   Body Weight C81328, where the Specialization WEIGHT is, from the test row.
 # No link of ours is added.

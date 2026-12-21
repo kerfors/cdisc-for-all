@@ -15,7 +15,7 @@ QUERIES = REPO_ROOT / 'examples'
 RESULTS = REPO_ROOT / 'examples' / 'cookbook' / 'results'
 GITHUB = 'https://github.com/kerfors/cdisc-for-all/blob/main/'
 # Result tables shown in groups: the column whose first value (before the separator) names the group
-GROUP_BY = {'review_bc_without_specialization': ('bc_categories', ';')}
+GROUP_BY = {}
 
 STYLE = """
 body { font-family: system-ui, sans-serif; margin: 2em auto; max-width: 75em; padding: 0 1em; color: #222; }
@@ -64,7 +64,8 @@ def page(queries):
              '<h1>Review queries</h1>',
              '<p>Questions asked of the published content, as SPARQL over the published graphs, with their results for '
              'the current pins (as checked by <code>examples/cookbook/run.py</code>). A row is a place to look, not a '
-             'finding of this repository. Every place where a stated link does not resolve is on the '
+             'finding of this repository. Each query runs over the union of the published base graphs, the link graphs and '
+             'the COSMoS model graph; no sign-in content is used. Every place where a stated link does not resolve is on the '
              '<a href="link_check.html">Link_Check page</a>; these queries ask what Link_Check cannot.</p>',
              '<table><tr><th>Query</th><th>Question</th><th class="n">Rows</th></tr>']
     for name, title, paragraphs, header, rows, query in queries:

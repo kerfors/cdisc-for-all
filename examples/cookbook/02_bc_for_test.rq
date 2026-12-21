@@ -3,7 +3,7 @@
 # From an SDTM CT term (by its C-code) to the COSMoS BC with the same NCIt concept: the BC's
 # id, short name, definition, categories and result scales, from its row in the BC hierarchy table.
 # No row means that no COSMoS BC has the term's NCIt concept (a BC can still exist under
-# another concept: see review_testcd_vs_bc.rq).
+# another concept: the test concept graph, examples/test_concept_graph.rq, also follows the test row).
 #
 # Parameter: the C-code of the term, in the VALUES line. Example: C105585 (GLUC, Glucose).
 # Links followed: sdtm-ct to NCIt (the term's concept); cosmos biomedical concept to NCIt
