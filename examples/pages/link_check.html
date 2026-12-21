@@ -11,433 +11,595 @@ p.rule { font-size: 0.9em; color: #444; } .muted { color: #666; }
 h3 { font-size: 1em; margin: 1.5em 0 0.2em; } p.where { font-size: 0.9em; margin: 0.2em 0; }
 </style></head><body>
 <h1>Link_Check</h1>
-<p>Every place where a stated link does not resolve, as published in <code>linked/link-check.ttl</code> (a SHACL validation report): 385 results. A result reports what was looked for and not found; it states no cause and repairs nothing. Rows are named by their IRI after <code>id/</code>. Links that start from or end at a sign-in source are not shown.</p>
-<table><tr><th>Link</th><th>Kind</th><th>Result</th><th class="n">Rows</th></tr>
-<tr><td><a href="#cosmos dataset specialization to codelist">cosmos dataset specialization to codelist</a></td><td>published key</td><td>no link</td><td class="n">2</td></tr>
-<tr><td><a href="#cosmos dataset specialization to assigned term">cosmos dataset specialization to assigned term</a></td><td>published key</td><td>no link</td><td class="n">55</td></tr>
-<tr><td><a href="#cosmos dataset specialization to biomedical concept">cosmos dataset specialization to biomedical concept</a></td><td>published key</td><td>target bc_short_name ends in [RETIRED]</td><td class="n">60</td></tr>
-<tr><td><a href="#cosmos dataset specialization to data element concept">cosmos dataset specialization to data element concept</a></td><td>published key</td><td>no link</td><td class="n">60</td></tr>
-<tr><td><a href="#cosmos biomedical concept to NCIt">cosmos biomedical concept to NCIt</a></td><td>published key</td><td>no link</td><td class="n">45</td></tr>
-<tr><td><a href="#cosmos dataset specialization to nsv">cosmos dataset specialization to nsv</a></td><td>by rule</td><td>more target rows than keys</td><td class="n">2</td></tr>
-<tr><td><a href="#cosmos dataset specialization to nsv">cosmos dataset specialization to nsv</a></td><td>by rule</td><td>no link</td><td class="n">88</td></tr>
-<tr><td><a href="#cosmos value list to term">cosmos value list to term</a></td><td>by rule</td><td>no link</td><td class="n">5</td></tr>
-<tr><td><a href="#cosmos relationship object">cosmos relationship object</a></td><td>by rule</td><td>no link</td><td class="n">43</td></tr>
-<tr><td><a href="#cosmos relationship object">cosmos relationship object</a></td><td>by rule</td><td>object in another domain than subject</td><td class="n">25</td></tr>
+<p>Every place where a stated link does not resolve, as published in <code>linked/link-check.ttl</code> (a SHACL validation report): 385 results. A result reports what was looked for and not found; it states no cause and repairs nothing. Per link the results are grouped by Value; a row is named by its key (its IRI after the table). Links that start from or end at a sign-in source are not shown.</p>
+<table><tr><th>Link</th><th>Kind</th><th>Result</th><th class="n">Rows</th><th class="n">Values</th></tr>
+<tr><td><a href="#cosmos dataset specialization to codelist">cosmos dataset specialization to codelist</a></td><td>published key</td><td>no link</td><td class="n">2</td><td class="n">2</td></tr>
+<tr><td><a href="#cosmos dataset specialization to assigned term">cosmos dataset specialization to assigned term</a></td><td>published key</td><td>no link</td><td class="n">55</td><td class="n">27</td></tr>
+<tr><td><a href="#cosmos dataset specialization to biomedical concept">cosmos dataset specialization to biomedical concept</a></td><td>published key</td><td>target bc_short_name ends in [RETIRED]</td><td class="n">60</td><td class="n">12</td></tr>
+<tr><td><a href="#cosmos dataset specialization to data element concept">cosmos dataset specialization to data element concept</a></td><td>published key</td><td>no link</td><td class="n">60</td><td class="n">5</td></tr>
+<tr><td><a href="#cosmos biomedical concept to NCIt">cosmos biomedical concept to NCIt</a></td><td>published key</td><td>no link</td><td class="n">45</td><td class="n">4</td></tr>
+<tr><td><a href="#cosmos dataset specialization to nsv">cosmos dataset specialization to nsv</a></td><td>by rule</td><td>more target rows than keys</td><td class="n">2</td><td class="n">2</td></tr>
+<tr><td><a href="#cosmos dataset specialization to nsv">cosmos dataset specialization to nsv</a></td><td>by rule</td><td>no link</td><td class="n">88</td><td class="n">25</td></tr>
+<tr><td><a href="#cosmos value list to term">cosmos value list to term</a></td><td>by rule</td><td>no link</td><td class="n">5</td><td class="n">4</td></tr>
+<tr><td><a href="#cosmos relationship object">cosmos relationship object</a></td><td>by rule</td><td>no link</td><td class="n">43</td><td class="n">7</td></tr>
+<tr><td><a href="#cosmos relationship object">cosmos relationship object</a></td><td>by rule</td><td>object in another domain than subject</td><td class="n">25</td><td class="n">4</td></tr>
 </table>
 <h2 id="cosmos dataset specialization to codelist">cosmos dataset specialization to codelist <span class="muted">(published key, 2)</span></h2>
 <p>A Dataset Specialization variable row to the SDTM CT codelist row of its codelist.</p>
 <p class="rule">From cdisc_sdtm_dataset_specializations_latest [codelist] to SDTM Terminology [Code].</p>
-<table><tr><th>Result</th><th>Row</th><th>Value</th><th>Reason</th></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DM/ETHNIC/ETHNIC</code></td><td>C66790</td><td>No row of SDTM Terminology has Code &quot;C66790&quot; and an empty Codelist Code.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DM/RACE/RACE</code></td><td>C74457</td><td>No row of SDTM Terminology has Code &quot;C74457&quot; and an empty Codelist Code.</td></tr>
+<p>Grouped by Value: 2 values. Under each: the rows of SDTM Terminology (2026-09-25) that have the Value as Code, then one line per result and package_date, with the rows that give the Value.</p>
+<h3 id="cosmos dataset specialization to codelist:C66790">C66790 <span class="muted">(1)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C66790".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>2026-12-16</td><td>DM (1): <span title="Ethnicity">ETHNIC/ETHNIC</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to codelist:C74457">C74457 <span class="muted">(1)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C74457".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>2026-12-16</td><td>DM (1): <span title="Race">RACE/RACE</span></td></tr>
 </table>
 <h2 id="cosmos dataset specialization to assigned term">cosmos dataset specialization to assigned term <span class="muted">(published key, 55)</span></h2>
 <p>A Dataset Specialization variable row to the SDTM CT term row of its assigned term, within its codelist.</p>
 <p class="rule">From cdisc_sdtm_dataset_specializations_latest [codelist, assigned_term] to SDTM Terminology [Codelist Code, Code].</p>
-<table><tr><th>Result</th><th>Row</th><th>Value</th><th>Reason</th></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/FT/ADCCMD/FTTEST</code></td><td>C100209</td><td>No row of SDTM Terminology has Codelist Code empty and Code &quot;C100209&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/FT/ADCCMD/FTTESTCD</code></td><td>C100209</td><td>No row of SDTM Terminology has Codelist Code empty and Code &quot;C100209&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/FT/ADCMZ02/FTORRESU</code></td><td>C42535</td><td>No row of SDTM Terminology has Codelist Code empty and Code &quot;C42535&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/FT/ADCMZ02/FTSTRESU</code></td><td>C42535</td><td>No row of SDTM Terminology has Codelist Code empty and Code &quot;C42535&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/DEPTHLIVER/GITEST</code></td><td>C25333</td><td>No row of SDTM Terminology has Codelist Code &quot;C128681&quot; and Code &quot;C25333&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/DEPTHLIVER/GITESTCD</code></td><td>C25333</td><td>No row of SDTM Terminology has Codelist Code &quot;C128682&quot; and Code &quot;C25333&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/LENGTHLIVER/GITEST</code></td><td>C25334</td><td>No row of SDTM Terminology has Codelist Code &quot;C128681&quot; and Code &quot;C25334&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/LENGTHLIVER/GITESTCD</code></td><td>C25334</td><td>No row of SDTM Terminology has Codelist Code &quot;C128682&quot; and Code &quot;C25334&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/WIDTHLIVER/GITEST</code></td><td>C25345</td><td>No row of SDTM Terminology has Codelist Code &quot;C128681&quot; and Code &quot;C25345&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/WIDTHLIVER/GITESTCD</code></td><td>C25345</td><td>No row of SDTM Terminology has Codelist Code &quot;C128682&quot; and Code &quot;C25345&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/DEPTHSPLEEN/HMTEST</code></td><td>C25333</td><td>No row of SDTM Terminology has Codelist Code &quot;C228167&quot; and Code &quot;C25333&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/DEPTHSPLEEN/HMTESTCD</code></td><td>C25333</td><td>No row of SDTM Terminology has Codelist Code &quot;C228168&quot; and Code &quot;C25333&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/LENGTHSPLEEN/HMTEST</code></td><td>C25334</td><td>No row of SDTM Terminology has Codelist Code &quot;C228167&quot; and Code &quot;C25334&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/LENGTHSPLEEN/HMTESTCD</code></td><td>C25334</td><td>No row of SDTM Terminology has Codelist Code &quot;C228168&quot; and Code &quot;C25334&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/VOLSPLEEN/HMTEST</code></td><td>C74720</td><td>No row of SDTM Terminology has Codelist Code &quot;C228167&quot; and Code &quot;C74720&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/VOLSPLEEN/HMTESTCD</code></td><td>C74720</td><td>No row of SDTM Terminology has Codelist Code &quot;C228168&quot; and Code &quot;C74720&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/WIDTHSPLEEN/HMTEST</code></td><td>C25345</td><td>No row of SDTM Terminology has Codelist Code &quot;C228167&quot; and Code &quot;C25345&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/WIDTHSPLEEN/HMTESTCD</code></td><td>C25345</td><td>No row of SDTM Terminology has Codelist Code &quot;C228168&quot; and Code &quot;C25345&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MICROCYRBC/LBTEST</code></td><td>C201227</td><td>No row of SDTM Terminology has Codelist Code &quot;C67154&quot; and Code &quot;C201227&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/LB/MICROCYRBC/LBTESTCD</code></td><td>C201227</td><td>No row of SDTM Terminology has Codelist Code &quot;C65047&quot; and Code &quot;C201227&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBTEST</code></td><td>C171439</td><td>No row of SDTM Terminology has Codelist Code &quot;C120528&quot; and Code &quot;C171439&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBTESTCD</code></td><td>C171439</td><td>No row of SDTM Terminology has Codelist Code &quot;C120527&quot; and Code &quot;C171439&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/MB/TPLAB/MBTEST</code></td><td>C132388</td><td>No row of SDTM Terminology has Codelist Code &quot;C120528&quot; and Code &quot;C132388&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/MB/TPLAB/MBTESTCD</code></td><td>C132388</td><td>No row of SDTM Terminology has Codelist Code &quot;C120527&quot; and Code &quot;C132388&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/MI/LMNDEXAMBREAST/MITEST</code></td><td>C124446</td><td>No row of SDTM Terminology has Codelist Code &quot;C132262&quot; and Code &quot;C124446&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/MI/LMNDEXAMBREAST/MITESTCD</code></td><td>C124446</td><td>No row of SDTM Terminology has Codelist Code &quot;C132263&quot; and Code &quot;C124446&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/MI/LMNDPNUMBREAST/MITEST</code></td><td>C124447</td><td>No row of SDTM Terminology has Codelist Code &quot;C132262&quot; and Code &quot;C124447&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/MI/LMNDPNUMBREAST/MITESTCD</code></td><td>C124447</td><td>No row of SDTM Terminology has Codelist Code &quot;C132263&quot; and Code &quot;C124447&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/MI/LYVAINVBREAST/MITEST</code></td><td>C47850</td><td>No row of SDTM Terminology has Codelist Code &quot;C132262&quot; and Code &quot;C47850&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/MI/LYVAINVBREAST/MITESTCD</code></td><td>C47850</td><td>No row of SDTM Terminology has Codelist Code &quot;C132263&quot; and Code &quot;C47850&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/MI/SLNDEXAMBREAST/MITEST</code></td><td>C229123</td><td>No row of SDTM Terminology has Codelist Code &quot;C132262&quot; and Code &quot;C229123&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/MI/SLNDEXAMBREAST/MITESTCD</code></td><td>C229123</td><td>No row of SDTM Terminology has Codelist Code &quot;C132263&quot; and Code &quot;C229123&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/MI/SLNDPNUMBREAST/MITEST</code></td><td>C229124</td><td>No row of SDTM Terminology has Codelist Code &quot;C132262&quot; and Code &quot;C229124&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/MI/SLNDPNUMBREAST/MITESTCD</code></td><td>C229124</td><td>No row of SDTM Terminology has Codelist Code &quot;C132263&quot; and Code &quot;C229124&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/MI/TMFOCALBREAST/MITEST</code></td><td>C157425</td><td>No row of SDTM Terminology has Codelist Code &quot;C132262&quot; and Code &quot;C157425&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/MI/TMFOCALBREAST/MITESTCD</code></td><td>C157425</td><td>No row of SDTM Terminology has Codelist Code &quot;C132263&quot; and Code &quot;C157425&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/DIALYSIS/PRDECOD</code></td><td>C15221</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and Code &quot;C15221&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/GASTROSTOMY/PRDECOD</code></td><td>C52006</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and Code &quot;C52006&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/KIDNEYTRANSPLANT/PRDECOD</code></td><td>C15265</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and Code &quot;C15265&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/LIVERTRANSPLANT/PRDECOD</code></td><td>C15271</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and Code &quot;C15271&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/NEPHRECTOMY/PRDECOD</code></td><td>C15284</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and Code &quot;C15284&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/PETSCAN/PRDECOD</code></td><td>C17007</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and Code &quot;C17007&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SPLENECTOMY/PRDECOD</code></td><td>C15328</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and Code &quot;C15328&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/TOTALMASTECTOMY/PRDECOD</code></td><td>C15281</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and Code &quot;C15281&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/ULTRASOUND/PRDECOD</code></td><td>C17230</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and Code &quot;C17230&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/ULTRASOUNDELAST/PRDECOD</code></td><td>C172563</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and Code &quot;C172563&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/VARICEALBAND/PRDECOD</code></td><td>C126289</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and Code &quot;C126289&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/UR/DEPTHKIDNEY/URTEST</code></td><td>C25333</td><td>No row of SDTM Terminology has Codelist Code &quot;C129941&quot; and Code &quot;C25333&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/UR/DEPTHKIDNEY/URTESTCD</code></td><td>C25333</td><td>No row of SDTM Terminology has Codelist Code &quot;C129942&quot; and Code &quot;C25333&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/UR/VOLKIDNEY/URTEST</code></td><td>C74720</td><td>No row of SDTM Terminology has Codelist Code &quot;C129941&quot; and Code &quot;C74720&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/UR/VOLKIDNEY/URTESTCD</code></td><td>C74720</td><td>No row of SDTM Terminology has Codelist Code &quot;C129942&quot; and Code &quot;C74720&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/UR/WIDTHKIDNEY/URTEST</code></td><td>C25345</td><td>No row of SDTM Terminology has Codelist Code &quot;C129941&quot; and Code &quot;C25345&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/UR/WIDTHKIDNEY/URTESTCD</code></td><td>C25345</td><td>No row of SDTM Terminology has Codelist Code &quot;C129942&quot; and Code &quot;C25345&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/VS/ABDCIR/VSTEST</code></td><td>C172954</td><td>No row of SDTM Terminology has Codelist Code &quot;C67153&quot; and Code &quot;C172954&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/VS/ABDCIR/VSTESTCD</code></td><td>C172954</td><td>No row of SDTM Terminology has Codelist Code &quot;C66741&quot; and Code &quot;C172954&quot;.</td></tr>
+<p>Grouped by Value: 27 values. Under each: the rows of SDTM Terminology (2026-09-25) that have the Value as Code, then one line per result and codelist, package_date, with the rows that give the Value.</p>
+<h3 id="cosmos dataset specialization to assigned term:C25333">C25333 <span class="muted">(6)</span></h3>
+<p class="where">Rows of SDTM Terminology (2026-09-25) with Code "C25333", by Codelist Code: C101846: 1; C101847: 1; C132262: 1; C132263: 1; C95120: 1; C95121: 1.</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C128681</td><td>2026-11-02</td><td>GI (1): <span title="Depth of Liver">DEPTHLIVER/GITEST</span></td></tr>
+<tr><td>no link</td><td>C128682</td><td>2026-11-02</td><td>GI (1): <span title="Depth of Liver">DEPTHLIVER/GITESTCD</span></td></tr>
+<tr><td>no link</td><td>C129941</td><td>2026-11-02</td><td>UR (1): <span title="Depth of Kidney">DEPTHKIDNEY/URTEST</span></td></tr>
+<tr><td>no link</td><td>C129942</td><td>2026-11-02</td><td>UR (1): <span title="Depth of Kidney">DEPTHKIDNEY/URTESTCD</span></td></tr>
+<tr><td>no link</td><td>C228167</td><td>2026-11-02</td><td>HM (1): <span title="Depth of Spleen">DEPTHSPLEEN/HMTEST</span></td></tr>
+<tr><td>no link</td><td>C228168</td><td>2026-11-02</td><td>HM (1): <span title="Depth of Spleen">DEPTHSPLEEN/HMTESTCD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C25345">C25345 <span class="muted">(6)</span></h3>
+<p class="where">Rows of SDTM Terminology (2026-09-25) with Code "C25345", by Codelist Code: C101846: 1; C101847: 1; C124299: 1; C124300: 1; C132262: 1; C132263: 1; C95120: 1; C95121: 1.</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C128681</td><td>2026-11-02</td><td>GI (1): <span title="Width of Liver">WIDTHLIVER/GITEST</span></td></tr>
+<tr><td>no link</td><td>C128682</td><td>2026-11-02</td><td>GI (1): <span title="Width of Liver">WIDTHLIVER/GITESTCD</span></td></tr>
+<tr><td>no link</td><td>C129941</td><td>2026-11-02</td><td>UR (1): <span title="Width of Kidney">WIDTHKIDNEY/URTEST</span></td></tr>
+<tr><td>no link</td><td>C129942</td><td>2026-11-02</td><td>UR (1): <span title="Width of Kidney">WIDTHKIDNEY/URTESTCD</span></td></tr>
+<tr><td>no link</td><td>C228167</td><td>2026-11-02</td><td>HM (1): <span title="Width of Spleen">WIDTHSPLEEN/HMTEST</span></td></tr>
+<tr><td>no link</td><td>C228168</td><td>2026-11-02</td><td>HM (1): <span title="Width of Spleen">WIDTHSPLEEN/HMTESTCD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C25334">C25334 <span class="muted">(4)</span></h3>
+<p class="where">16 rows of SDTM Terminology (2026-09-25) with Code "C25334", in 16 distinct Codelist Code.</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C128681</td><td>2026-11-02</td><td>GI (1): <span title="Length of Liver">LENGTHLIVER/GITEST</span></td></tr>
+<tr><td>no link</td><td>C128682</td><td>2026-11-02</td><td>GI (1): <span title="Length of Liver">LENGTHLIVER/GITESTCD</span></td></tr>
+<tr><td>no link</td><td>C228167</td><td>2026-11-02</td><td>HM (1): <span title="Length of Spleen">LENGTHSPLEEN/HMTEST</span></td></tr>
+<tr><td>no link</td><td>C228168</td><td>2026-11-02</td><td>HM (1): <span title="Length of Spleen">LENGTHSPLEEN/HMTESTCD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C74720">C74720 <span class="muted">(4)</span></h3>
+<p class="where">20 rows of SDTM Terminology (2026-09-25) with Code "C74720", in 20 distinct Codelist Code.</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C129941</td><td>2026-11-02</td><td>UR (1): <span title="Volume of Kidney">VOLKIDNEY/URTEST</span></td></tr>
+<tr><td>no link</td><td>C129942</td><td>2026-11-02</td><td>UR (1): <span title="Volume of Kidney">VOLKIDNEY/URTESTCD</span></td></tr>
+<tr><td>no link</td><td>C228167</td><td>2026-11-02</td><td>HM (1): <span title="Volume of Spleen">VOLSPLEEN/HMTEST</span></td></tr>
+<tr><td>no link</td><td>C228168</td><td>2026-11-02</td><td>HM (1): <span title="Volume of Spleen">VOLSPLEEN/HMTESTCD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C100209">C100209 <span class="muted">(2)</span></h3>
+<p class="where">Rows of SDTM Terminology (2026-09-25) with Code "C100209", by Codelist Code: C100131: 1; C100132: 1.</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td></td><td>2026-05-26</td><td>FT (2): <span title="CDISC ADAS-Cog - Commands Summary Score">ADCCMD/FTTEST</span>, <span title="CDISC ADAS-Cog - Commands Summary Score">ADCCMD/FTTESTCD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C124446">C124446 <span class="muted">(2)</span></h3>
+<p class="where">Rows of SDTM Terminology (2026-09-25) with Code "C124446", by Codelist Code: C96778: 1; C96779: 1.</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C132262</td><td>2026-11-02</td><td>MI (1): <span title="Number of Lymph Nodes Examined Breast">LMNDEXAMBREAST/MITEST</span></td></tr>
+<tr><td>no link</td><td>C132263</td><td>2026-11-02</td><td>MI (1): <span title="Number of Lymph Nodes Examined Breast">LMNDEXAMBREAST/MITESTCD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C124447">C124447 <span class="muted">(2)</span></h3>
+<p class="where">Rows of SDTM Terminology (2026-09-25) with Code "C124447", by Codelist Code: C96778: 1; C96779: 1.</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C132262</td><td>2026-11-02</td><td>MI (1): <span title="Number of Lymph Nodes Positive Breast">LMNDPNUMBREAST/MITEST</span></td></tr>
+<tr><td>no link</td><td>C132263</td><td>2026-11-02</td><td>MI (1): <span title="Number of Lymph Nodes Positive Breast">LMNDPNUMBREAST/MITESTCD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C132388">C132388 <span class="muted">(2)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C132388".</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C120527</td><td>2026-05-26</td><td>MB (1): <span title="Treponema pallidum Antibody Detection in Serum">TPLAB/MBTESTCD</span></td></tr>
+<tr><td>no link</td><td>C120528</td><td>2026-05-26</td><td>MB (1): <span title="Treponema pallidum Antibody Detection in Serum">TPLAB/MBTEST</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C157425">C157425 <span class="muted">(2)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C157425".</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C132262</td><td>2026-11-02</td><td>MI (1): <span title="Tumor Focality Breast">TMFOCALBREAST/MITEST</span></td></tr>
+<tr><td>no link</td><td>C132263</td><td>2026-11-02</td><td>MI (1): <span title="Tumor Focality Breast">TMFOCALBREAST/MITESTCD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C171439">C171439 <span class="muted">(2)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C171439".</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C120527</td><td>2026-05-26</td><td>MB (1): <span title="SARS-CoV-2 Antibody Detection">SAR2ABDET/MBTESTCD</span></td></tr>
+<tr><td>no link</td><td>C120528</td><td>2026-05-26</td><td>MB (1): <span title="SARS-CoV-2 Antibody Detection">SAR2ABDET/MBTEST</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C172954">C172954 <span class="muted">(2)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C172954".</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C66741</td><td>2026-11-02</td><td>VS (1): <span title="Abdominal Circumference">ABDCIR/VSTESTCD</span></td></tr>
+<tr><td>no link</td><td>C67153</td><td>2026-11-02</td><td>VS (1): <span title="Abdominal Circumference">ABDCIR/VSTEST</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C201227">C201227 <span class="muted">(2)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C201227".</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C65047</td><td>2026-12-16</td><td>LB (1): <span title="Microcyte to Erythrocyte Ratio in Blood">MICROCYRBC/LBTESTCD</span></td></tr>
+<tr><td>no link</td><td>C67154</td><td>2026-12-16</td><td>LB (1): <span title="Microcyte to Erythrocyte Ratio in Blood">MICROCYRBC/LBTEST</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C229123">C229123 <span class="muted">(2)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C229123".</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C132262</td><td>2026-11-02</td><td>MI (1): <span title="Number of Sentinel Lymph Nodes Examined Breast">SLNDEXAMBREAST/MITEST</span></td></tr>
+<tr><td>no link</td><td>C132263</td><td>2026-11-02</td><td>MI (1): <span title="Number of Sentinel Lymph Nodes Examined Breast">SLNDEXAMBREAST/MITESTCD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C229124">C229124 <span class="muted">(2)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C229124".</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C132262</td><td>2026-11-02</td><td>MI (1): <span title="Number of Sentinel Lymph Nodes Positive Breast">SLNDPNUMBREAST/MITEST</span></td></tr>
+<tr><td>no link</td><td>C132263</td><td>2026-11-02</td><td>MI (1): <span title="Number of Sentinel Lymph Nodes Positive Breast">SLNDPNUMBREAST/MITESTCD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C42535">C42535 <span class="muted">(2)</span></h3>
+<p class="where">Rows of SDTM Terminology (2026-09-25) with Code "C42535", by Codelist Code: C66770: 1; C71620: 1.</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td></td><td>2026-05-26</td><td>FT (2): <span title="CDISC ADAS-Cog - Executive Function Maze: Time">ADCMZ02/FTORRESU</span>, <span title="CDISC ADAS-Cog - Executive Function Maze: Time">ADCMZ02/FTSTRESU</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C47850">C47850 <span class="muted">(2)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C47850".</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C132262</td><td>2026-11-02</td><td>MI (1): <span title="Lymphovascular Invasion Breast">LYVAINVBREAST/MITEST</span></td></tr>
+<tr><td>no link</td><td>C132263</td><td>2026-11-02</td><td>MI (1): <span title="Lymphovascular Invasion Breast">LYVAINVBREAST/MITESTCD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C126289">C126289 <span class="muted">(1)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C126289".</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C101858</td><td>2026-12-16</td><td>PR (1): <span title="Variceal Banding">VARICEALBAND/PRDECOD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C15221">C15221 <span class="muted">(1)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C15221".</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C101858</td><td>2026-12-16</td><td>PR (1): <span title="Dialysis">DIALYSIS/PRDECOD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C15265">C15265 <span class="muted">(1)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C15265".</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C101858</td><td>2026-12-16</td><td>PR (1): <span title="Kidney Transplantation">KIDNEYTRANSPLANT/PRDECOD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C15271">C15271 <span class="muted">(1)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C15271".</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C101858</td><td>2026-12-16</td><td>PR (1): <span title="Liver Transplantation">LIVERTRANSPLANT/PRDECOD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C15281">C15281 <span class="muted">(1)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C15281".</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C101858</td><td>2026-12-16</td><td>PR (1): <span title="Total Mastectomy">TOTALMASTECTOMY/PRDECOD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C15284">C15284 <span class="muted">(1)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C15284".</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C101858</td><td>2026-12-16</td><td>PR (1): <span title="Nephrectomy">NEPHRECTOMY/PRDECOD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C15328">C15328 <span class="muted">(1)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C15328".</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C101858</td><td>2026-12-16</td><td>PR (1): <span title="Splenectomy">SPLENECTOMY/PRDECOD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C17007">C17007 <span class="muted">(1)</span></h3>
+<p class="where">Rows of SDTM Terminology (2026-09-25) with Code "C17007", by Codelist Code: C85492: 1.</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C101858</td><td>2026-12-16</td><td>PR (1): <span title="PET Scan">PETSCAN/PRDECOD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C17230">C17230 <span class="muted">(1)</span></h3>
+<p class="where">Rows of SDTM Terminology (2026-09-25) with Code "C17230", by Codelist Code: C85492: 1.</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C101858</td><td>2026-12-16</td><td>PR (1): <span title="Ultrasound Imaging">ULTRASOUND/PRDECOD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C172563">C172563 <span class="muted">(1)</span></h3>
+<p class="where">Rows of SDTM Terminology (2026-09-25) with Code "C172563", by Codelist Code: C85492: 1.</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C101858</td><td>2026-12-16</td><td>PR (1): <span title="Ultrasonographic Elastography">ULTRASOUNDELAST/PRDECOD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to assigned term:C52006">C52006 <span class="muted">(1)</span></h3>
+<p class="where">No row of SDTM Terminology (2026-09-25) has Code "C52006".</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C101858</td><td>2026-12-16</td><td>PR (1): <span title="Gastrostomy">GASTROSTOMY/PRDECOD</span></td></tr>
 </table>
 <h2 id="cosmos dataset specialization to biomedical concept">cosmos dataset specialization to biomedical concept <span class="muted">(published key, 60)</span></h2>
 <p>A Dataset Specialization variable row to the row of its BC in the BC hierarchy table (one row per BC).</p>
 <p class="rule">From cdisc_sdtm_dataset_specializations_latest [bc_id] to cdisc_biomedical_concepts_hierarchy_latest [bc_id].</p>
-<table><tr><th>Result</th><th>Row</th><th>Value</th><th>Reason</th></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSCAT</code></td><td>C41331</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Adverse Event [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSDECOD</code></td><td>C41331</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Adverse Event [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSSCAT</code></td><td>C41331</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Adverse Event [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSSTDTC</code></td><td>C41331</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Adverse Event [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSTERM</code></td><td>C41331</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Adverse Event [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSCAT</code></td><td>C28554</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Dead [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSDECOD</code></td><td>C28554</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Dead [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSSCAT</code></td><td>C28554</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Dead [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSSTDTC</code></td><td>C28554</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Dead [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSTERM</code></td><td>C28554</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Dead [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSCAT</code></td><td>C139236</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Failure To Meet Continuation Criteria [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSDECOD</code></td><td>C139236</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Failure To Meet Continuation Criteria [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSSCAT</code></td><td>C139236</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Failure To Meet Continuation Criteria [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSSTDTC</code></td><td>C139236</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Failure To Meet Continuation Criteria [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSTERM</code></td><td>C139236</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Failure To Meet Continuation Criteria [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSCAT</code></td><td>C105448</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Failure to Meet Randomization Criteria [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSDECOD</code></td><td>C105448</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Failure to Meet Randomization Criteria [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSSCAT</code></td><td>C105448</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Failure to Meet Randomization Criteria [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSSTDTC</code></td><td>C105448</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Failure to Meet Randomization Criteria [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSTERM</code></td><td>C105448</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Failure to Meet Randomization Criteria [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSCAT</code></td><td>C48226</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Lack of Efficacy [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSDECOD</code></td><td>C48226</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Lack of Efficacy [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSSCAT</code></td><td>C48226</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Lack of Efficacy [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSSTDTC</code></td><td>C48226</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Lack of Efficacy [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSTERM</code></td><td>C48226</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Lack of Efficacy [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSCAT</code></td><td>C48227</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Lost To Follow-Up [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSDECOD</code></td><td>C48227</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Lost To Follow-Up [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSSCAT</code></td><td>C48227</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Lost To Follow-Up [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSSTDTC</code></td><td>C48227</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Lost To Follow-Up [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSTERM</code></td><td>C48227</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Lost To Follow-Up [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSCAT</code></td><td>C48250</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Physician Decision [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSDECOD</code></td><td>C48250</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Physician Decision [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSSCAT</code></td><td>C48250</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Physician Decision [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSSTDTC</code></td><td>C48250</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Physician Decision [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSTERM</code></td><td>C48250</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Physician Decision [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSCAT</code></td><td>C35571</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Progressive Disease [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSDECOD</code></td><td>C35571</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Progressive Disease [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSSCAT</code></td><td>C35571</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Progressive Disease [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSSTDTC</code></td><td>C35571</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Progressive Disease [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSTERM</code></td><td>C35571</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Progressive Disease [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSCAT</code></td><td>C25250</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Complete [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSDECOD</code></td><td>C25250</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Complete [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSSCAT</code></td><td>C25250</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Complete [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSSTDTC</code></td><td>C25250</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Complete [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSTERM</code></td><td>C25250</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Complete [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSCAT</code></td><td>C50996</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Protocol Deviation [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSDECOD</code></td><td>C50996</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Protocol Deviation [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSSCAT</code></td><td>C50996</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Protocol Deviation [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSSTDTC</code></td><td>C50996</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Protocol Deviation [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSTERM</code></td><td>C50996</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Protocol Deviation [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSCAT</code></td><td>C191656</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Pregnant Subject [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSDECOD</code></td><td>C191656</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Pregnant Subject [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSSCAT</code></td><td>C191656</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Pregnant Subject [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSSTDTC</code></td><td>C191656</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Pregnant Subject [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSTERM</code></td><td>C191656</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Pregnant Subject [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSCAT</code></td><td>C49634</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Withdrawal by Subject [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSDECOD</code></td><td>C49634</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Withdrawal by Subject [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSSCAT</code></td><td>C49634</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Withdrawal by Subject [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSSTDTC</code></td><td>C49634</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Withdrawal by Subject [RETIRED]&quot;; the link stays.</td></tr>
-<tr><td>target bc_short_name ends in [RETIRED]</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSTERM</code></td><td>C49634</td><td>The linked row of cdisc_biomedical_concepts_hierarchy_latest has bc_short_name &quot;Withdrawal by Subject [RETIRED]&quot;; the link stays.</td></tr>
+<p>Grouped by Value: 12 values. Under each: the rows of cdisc_biomedical_concepts_hierarchy_latest (Package 20) that have the Value as bc_id, then one line per result and package_date, with the rows that give the Value.</p>
+<h3 id="cosmos dataset specialization to biomedical concept:C105448">C105448 <span class="muted">(5)</span></h3>
+<p class="where">1 row of cdisc_biomedical_concepts_hierarchy_latest (Package 20) with bc_id "C105448".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>target bc_short_name ends in [RETIRED]</td><td>2026-03-31</td><td>DS (5): <span title="Failure to Meet Randomization Criteria [RETIRED]">FAILRAND/DSCAT</span>, <span title="Failure to Meet Randomization Criteria [RETIRED]">FAILRAND/DSDECOD</span>, <span title="Failure to Meet Randomization Criteria [RETIRED]">FAILRAND/DSSCAT</span>, <span title="Failure to Meet Randomization Criteria [RETIRED]">FAILRAND/DSSTDTC</span>, <span title="Failure to Meet Randomization Criteria [RETIRED]">FAILRAND/DSTERM</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to biomedical concept:C139236">C139236 <span class="muted">(5)</span></h3>
+<p class="where">1 row of cdisc_biomedical_concepts_hierarchy_latest (Package 20) with bc_id "C139236".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>target bc_short_name ends in [RETIRED]</td><td>2026-03-31</td><td>DS (5): <span title="Failure to Meet Continuation Criteria [RETIRED]">FAILCONT/DSCAT</span>, <span title="Failure to Meet Continuation Criteria [RETIRED]">FAILCONT/DSDECOD</span>, <span title="Failure to Meet Continuation Criteria [RETIRED]">FAILCONT/DSSCAT</span>, <span title="Failure to Meet Continuation Criteria [RETIRED]">FAILCONT/DSSTDTC</span>, <span title="Failure to Meet Continuation Criteria [RETIRED]">FAILCONT/DSTERM</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to biomedical concept:C191656">C191656 <span class="muted">(5)</span></h3>
+<p class="where">1 row of cdisc_biomedical_concepts_hierarchy_latest (Package 20) with bc_id "C191656".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>target bc_short_name ends in [RETIRED]</td><td>2026-03-31</td><td>DS (5): <span title="Subject Pregnancy [RETIRED]">SUBJPREG/DSCAT</span>, <span title="Subject Pregnancy [RETIRED]">SUBJPREG/DSDECOD</span>, <span title="Subject Pregnancy [RETIRED]">SUBJPREG/DSSCAT</span>, <span title="Subject Pregnancy [RETIRED]">SUBJPREG/DSSTDTC</span>, <span title="Subject Pregnancy [RETIRED]">SUBJPREG/DSTERM</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to biomedical concept:C25250">C25250 <span class="muted">(5)</span></h3>
+<p class="where">1 row of cdisc_biomedical_concepts_hierarchy_latest (Package 20) with bc_id "C25250".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>target bc_short_name ends in [RETIRED]</td><td>2026-03-31</td><td>DS (5): <span title="Protocol Completed [RETIRED]">PROTCOMP/DSCAT</span>, <span title="Protocol Completed [RETIRED]">PROTCOMP/DSDECOD</span>, <span title="Protocol Completed [RETIRED]">PROTCOMP/DSSCAT</span>, <span title="Protocol Completed [RETIRED]">PROTCOMP/DSSTDTC</span>, <span title="Protocol Completed [RETIRED]">PROTCOMP/DSTERM</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to biomedical concept:C28554">C28554 <span class="muted">(5)</span></h3>
+<p class="where">1 row of cdisc_biomedical_concepts_hierarchy_latest (Package 20) with bc_id "C28554".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>target bc_short_name ends in [RETIRED]</td><td>2026-03-31</td><td>DS (5): <span title="Dead [RETIRED]">DEAD/DSCAT</span>, <span title="Dead [RETIRED]">DEAD/DSDECOD</span>, <span title="Dead [RETIRED]">DEAD/DSSCAT</span>, <span title="Dead [RETIRED]">DEAD/DSSTDTC</span>, <span title="Dead [RETIRED]">DEAD/DSTERM</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to biomedical concept:C35571">C35571 <span class="muted">(5)</span></h3>
+<p class="where">1 row of cdisc_biomedical_concepts_hierarchy_latest (Package 20) with bc_id "C35571".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>target bc_short_name ends in [RETIRED]</td><td>2026-03-31</td><td>DS (5): <span title="Progressive Disease [RETIRED]">PROGDISEASE/DSCAT</span>, <span title="Progressive Disease [RETIRED]">PROGDISEASE/DSDECOD</span>, <span title="Progressive Disease [RETIRED]">PROGDISEASE/DSSCAT</span>, <span title="Progressive Disease [RETIRED]">PROGDISEASE/DSSTDTC</span>, <span title="Progressive Disease [RETIRED]">PROGDISEASE/DSTERM</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to biomedical concept:C41331">C41331 <span class="muted">(5)</span></h3>
+<p class="where">1 row of cdisc_biomedical_concepts_hierarchy_latest (Package 20) with bc_id "C41331".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>target bc_short_name ends in [RETIRED]</td><td>2026-03-31</td><td>DS (5): <span title="Adverse Event [RETIRED]">ADVEVENT/DSCAT</span>, <span title="Adverse Event [RETIRED]">ADVEVENT/DSDECOD</span>, <span title="Adverse Event [RETIRED]">ADVEVENT/DSSCAT</span>, <span title="Adverse Event [RETIRED]">ADVEVENT/DSSTDTC</span>, <span title="Adverse Event [RETIRED]">ADVEVENT/DSTERM</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to biomedical concept:C48226">C48226 <span class="muted">(5)</span></h3>
+<p class="where">1 row of cdisc_biomedical_concepts_hierarchy_latest (Package 20) with bc_id "C48226".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>target bc_short_name ends in [RETIRED]</td><td>2026-03-31</td><td>DS (5): <span title="Lack of Efficacy [RETIRED]">LACKEFFICACY/DSCAT</span>, <span title="Lack of Efficacy [RETIRED]">LACKEFFICACY/DSDECOD</span>, <span title="Lack of Efficacy [RETIRED]">LACKEFFICACY/DSSCAT</span>, <span title="Lack of Efficacy [RETIRED]">LACKEFFICACY/DSSTDTC</span>, <span title="Lack of Efficacy [RETIRED]">LACKEFFICACY/DSTERM</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to biomedical concept:C48227">C48227 <span class="muted">(5)</span></h3>
+<p class="where">1 row of cdisc_biomedical_concepts_hierarchy_latest (Package 20) with bc_id "C48227".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>target bc_short_name ends in [RETIRED]</td><td>2026-03-31</td><td>DS (5): <span title="Lost to Follow Up [RETIRED]">LTFUP/DSCAT</span>, <span title="Lost to Follow Up [RETIRED]">LTFUP/DSDECOD</span>, <span title="Lost to Follow Up [RETIRED]">LTFUP/DSSCAT</span>, <span title="Lost to Follow Up [RETIRED]">LTFUP/DSSTDTC</span>, <span title="Lost to Follow Up [RETIRED]">LTFUP/DSTERM</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to biomedical concept:C48250">C48250 <span class="muted">(5)</span></h3>
+<p class="where">1 row of cdisc_biomedical_concepts_hierarchy_latest (Package 20) with bc_id "C48250".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>target bc_short_name ends in [RETIRED]</td><td>2026-03-31</td><td>DS (5): <span title="Physician Decision [RETIRED]">PHYDECISION/DSCAT</span>, <span title="Physician Decision [RETIRED]">PHYDECISION/DSDECOD</span>, <span title="Physician Decision [RETIRED]">PHYDECISION/DSSCAT</span>, <span title="Physician Decision [RETIRED]">PHYDECISION/DSSTDTC</span>, <span title="Physician Decision [RETIRED]">PHYDECISION/DSTERM</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to biomedical concept:C49634">C49634 <span class="muted">(5)</span></h3>
+<p class="where">1 row of cdisc_biomedical_concepts_hierarchy_latest (Package 20) with bc_id "C49634".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>target bc_short_name ends in [RETIRED]</td><td>2026-03-31</td><td>DS (5): <span title="Withdrawal By Subject [RETIRED]">SUBJWITHDRAW/DSCAT</span>, <span title="Withdrawal By Subject [RETIRED]">SUBJWITHDRAW/DSDECOD</span>, <span title="Withdrawal By Subject [RETIRED]">SUBJWITHDRAW/DSSCAT</span>, <span title="Withdrawal By Subject [RETIRED]">SUBJWITHDRAW/DSSTDTC</span>, <span title="Withdrawal By Subject [RETIRED]">SUBJWITHDRAW/DSTERM</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to biomedical concept:C50996">C50996 <span class="muted">(5)</span></h3>
+<p class="where">1 row of cdisc_biomedical_concepts_hierarchy_latest (Package 20) with bc_id "C50996".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>target bc_short_name ends in [RETIRED]</td><td>2026-03-31</td><td>DS (5): <span title="Protocol Deviation [RETIRED]">PROTDEV/DSCAT</span>, <span title="Protocol Deviation [RETIRED]">PROTDEV/DSDECOD</span>, <span title="Protocol Deviation [RETIRED]">PROTDEV/DSSCAT</span>, <span title="Protocol Deviation [RETIRED]">PROTDEV/DSSTDTC</span>, <span title="Protocol Deviation [RETIRED]">PROTDEV/DSTERM</span></td></tr>
 </table>
 <h2 id="cosmos dataset specialization to data element concept">cosmos dataset specialization to data element concept <span class="muted">(published key, 60)</span></h2>
 <p>A Dataset Specialization variable row to the BC row of its data element concept, within its BC.</p>
 <p class="rule">From cdisc_sdtm_dataset_specializations_latest [bc_id, dec_id] to cdisc_biomedical_concepts_latest [bc_id, dec_id].</p>
-<table><tr><th>Result</th><th>Row</th><th>Value</th><th>Reason</th></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSCAT</code></td><td>C25372</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C41331&quot; and dec_id &quot;C25372&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSDECOD</code></td><td>C82977</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C41331&quot; and dec_id &quot;C82977&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSSCAT</code></td><td>C25692</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C41331&quot; and dec_id &quot;C25692&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSSTDTC</code></td><td>C82517</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C41331&quot; and dec_id &quot;C82517&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSTERM</code></td><td>C82571</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C41331&quot; and dec_id &quot;C82571&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSCAT</code></td><td>C25372</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C28554&quot; and dec_id &quot;C25372&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSDECOD</code></td><td>C82977</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C28554&quot; and dec_id &quot;C82977&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSSCAT</code></td><td>C25692</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C28554&quot; and dec_id &quot;C25692&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSSTDTC</code></td><td>C82517</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C28554&quot; and dec_id &quot;C82517&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSTERM</code></td><td>C82571</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C28554&quot; and dec_id &quot;C82571&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSCAT</code></td><td>C25372</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C139236&quot; and dec_id &quot;C25372&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSDECOD</code></td><td>C82977</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C139236&quot; and dec_id &quot;C82977&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSSCAT</code></td><td>C25692</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C139236&quot; and dec_id &quot;C25692&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSSTDTC</code></td><td>C82517</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C139236&quot; and dec_id &quot;C82517&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSTERM</code></td><td>C82571</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C139236&quot; and dec_id &quot;C82571&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSCAT</code></td><td>C25372</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C105448&quot; and dec_id &quot;C25372&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSDECOD</code></td><td>C82977</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C105448&quot; and dec_id &quot;C82977&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSSCAT</code></td><td>C25692</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C105448&quot; and dec_id &quot;C25692&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSSTDTC</code></td><td>C82517</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C105448&quot; and dec_id &quot;C82517&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSTERM</code></td><td>C82571</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C105448&quot; and dec_id &quot;C82571&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSCAT</code></td><td>C25372</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C48226&quot; and dec_id &quot;C25372&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSDECOD</code></td><td>C82977</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C48226&quot; and dec_id &quot;C82977&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSSCAT</code></td><td>C25692</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C48226&quot; and dec_id &quot;C25692&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSSTDTC</code></td><td>C82517</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C48226&quot; and dec_id &quot;C82517&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSTERM</code></td><td>C82571</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C48226&quot; and dec_id &quot;C82571&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSCAT</code></td><td>C25372</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C48227&quot; and dec_id &quot;C25372&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSDECOD</code></td><td>C82977</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C48227&quot; and dec_id &quot;C82977&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSSCAT</code></td><td>C25692</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C48227&quot; and dec_id &quot;C25692&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSSTDTC</code></td><td>C82517</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C48227&quot; and dec_id &quot;C82517&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSTERM</code></td><td>C82571</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C48227&quot; and dec_id &quot;C82571&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSCAT</code></td><td>C25372</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C48250&quot; and dec_id &quot;C25372&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSDECOD</code></td><td>C82977</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C48250&quot; and dec_id &quot;C82977&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSSCAT</code></td><td>C25692</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C48250&quot; and dec_id &quot;C25692&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSSTDTC</code></td><td>C82517</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C48250&quot; and dec_id &quot;C82517&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSTERM</code></td><td>C82571</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C48250&quot; and dec_id &quot;C82571&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSCAT</code></td><td>C25372</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C35571&quot; and dec_id &quot;C25372&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSDECOD</code></td><td>C82977</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C35571&quot; and dec_id &quot;C82977&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSSCAT</code></td><td>C25692</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C35571&quot; and dec_id &quot;C25692&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSSTDTC</code></td><td>C82517</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C35571&quot; and dec_id &quot;C82517&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSTERM</code></td><td>C82571</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C35571&quot; and dec_id &quot;C82571&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSCAT</code></td><td>C25372</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C25250&quot; and dec_id &quot;C25372&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSDECOD</code></td><td>C82977</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C25250&quot; and dec_id &quot;C82977&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSSCAT</code></td><td>C25692</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C25250&quot; and dec_id &quot;C25692&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSSTDTC</code></td><td>C82517</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C25250&quot; and dec_id &quot;C82517&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSTERM</code></td><td>C82571</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C25250&quot; and dec_id &quot;C82571&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSCAT</code></td><td>C25372</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C50996&quot; and dec_id &quot;C25372&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSDECOD</code></td><td>C82977</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C50996&quot; and dec_id &quot;C82977&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSSCAT</code></td><td>C25692</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C50996&quot; and dec_id &quot;C25692&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSSTDTC</code></td><td>C82517</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C50996&quot; and dec_id &quot;C82517&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSTERM</code></td><td>C82571</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C50996&quot; and dec_id &quot;C82571&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSCAT</code></td><td>C25372</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C191656&quot; and dec_id &quot;C25372&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSDECOD</code></td><td>C82977</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C191656&quot; and dec_id &quot;C82977&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSSCAT</code></td><td>C25692</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C191656&quot; and dec_id &quot;C25692&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSSTDTC</code></td><td>C82517</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C191656&quot; and dec_id &quot;C82517&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSTERM</code></td><td>C82571</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C191656&quot; and dec_id &quot;C82571&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSCAT</code></td><td>C25372</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C49634&quot; and dec_id &quot;C25372&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSDECOD</code></td><td>C82977</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C49634&quot; and dec_id &quot;C82977&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSSCAT</code></td><td>C25692</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C49634&quot; and dec_id &quot;C25692&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSSTDTC</code></td><td>C82517</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C49634&quot; and dec_id &quot;C82517&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSTERM</code></td><td>C82571</td><td>No row of cdisc_biomedical_concepts_latest has bc_id &quot;C49634&quot; and dec_id &quot;C82571&quot;.</td></tr>
+<p>Grouped by Value: 5 values. Under each: the rows of cdisc_biomedical_concepts_latest (Package 20) that have the Value as dec_id, then one line per result and bc_id, package_date, with the rows that give the Value.</p>
+<h3 id="cosmos dataset specialization to data element concept:C25372">C25372 <span class="muted">(12)</span></h3>
+<p class="where">615 rows of cdisc_biomedical_concepts_latest (Package 20) with dec_id "C25372", in 615 distinct bc_id.</p>
+<table><tr><th>Result</th><th>bc_id</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C105448</td><td>2026-03-31</td><td>DS (1): <span title="Failure to Meet Randomization Criteria [RETIRED]">FAILRAND/DSCAT</span></td></tr>
+<tr><td>no link</td><td>C139236</td><td>2026-03-31</td><td>DS (1): <span title="Failure to Meet Continuation Criteria [RETIRED]">FAILCONT/DSCAT</span></td></tr>
+<tr><td>no link</td><td>C191656</td><td>2026-03-31</td><td>DS (1): <span title="Subject Pregnancy [RETIRED]">SUBJPREG/DSCAT</span></td></tr>
+<tr><td>no link</td><td>C25250</td><td>2026-03-31</td><td>DS (1): <span title="Protocol Completed [RETIRED]">PROTCOMP/DSCAT</span></td></tr>
+<tr><td>no link</td><td>C28554</td><td>2026-03-31</td><td>DS (1): <span title="Dead [RETIRED]">DEAD/DSCAT</span></td></tr>
+<tr><td>no link</td><td>C35571</td><td>2026-03-31</td><td>DS (1): <span title="Progressive Disease [RETIRED]">PROGDISEASE/DSCAT</span></td></tr>
+<tr><td>no link</td><td>C41331</td><td>2026-03-31</td><td>DS (1): <span title="Adverse Event [RETIRED]">ADVEVENT/DSCAT</span></td></tr>
+<tr><td>no link</td><td>C48226</td><td>2026-03-31</td><td>DS (1): <span title="Lack of Efficacy [RETIRED]">LACKEFFICACY/DSCAT</span></td></tr>
+<tr><td>no link</td><td>C48227</td><td>2026-03-31</td><td>DS (1): <span title="Lost to Follow Up [RETIRED]">LTFUP/DSCAT</span></td></tr>
+<tr><td>no link</td><td>C48250</td><td>2026-03-31</td><td>DS (1): <span title="Physician Decision [RETIRED]">PHYDECISION/DSCAT</span></td></tr>
+<tr><td>no link</td><td>C49634</td><td>2026-03-31</td><td>DS (1): <span title="Withdrawal By Subject [RETIRED]">SUBJWITHDRAW/DSCAT</span></td></tr>
+<tr><td>no link</td><td>C50996</td><td>2026-03-31</td><td>DS (1): <span title="Protocol Deviation [RETIRED]">PROTDEV/DSCAT</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to data element concept:C25692">C25692 <span class="muted">(12)</span></h3>
+<p class="where">317 rows of cdisc_biomedical_concepts_latest (Package 20) with dec_id "C25692", in 317 distinct bc_id.</p>
+<table><tr><th>Result</th><th>bc_id</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C105448</td><td>2026-03-31</td><td>DS (1): <span title="Failure to Meet Randomization Criteria [RETIRED]">FAILRAND/DSSCAT</span></td></tr>
+<tr><td>no link</td><td>C139236</td><td>2026-03-31</td><td>DS (1): <span title="Failure to Meet Continuation Criteria [RETIRED]">FAILCONT/DSSCAT</span></td></tr>
+<tr><td>no link</td><td>C191656</td><td>2026-03-31</td><td>DS (1): <span title="Subject Pregnancy [RETIRED]">SUBJPREG/DSSCAT</span></td></tr>
+<tr><td>no link</td><td>C25250</td><td>2026-03-31</td><td>DS (1): <span title="Protocol Completed [RETIRED]">PROTCOMP/DSSCAT</span></td></tr>
+<tr><td>no link</td><td>C28554</td><td>2026-03-31</td><td>DS (1): <span title="Dead [RETIRED]">DEAD/DSSCAT</span></td></tr>
+<tr><td>no link</td><td>C35571</td><td>2026-03-31</td><td>DS (1): <span title="Progressive Disease [RETIRED]">PROGDISEASE/DSSCAT</span></td></tr>
+<tr><td>no link</td><td>C41331</td><td>2026-03-31</td><td>DS (1): <span title="Adverse Event [RETIRED]">ADVEVENT/DSSCAT</span></td></tr>
+<tr><td>no link</td><td>C48226</td><td>2026-03-31</td><td>DS (1): <span title="Lack of Efficacy [RETIRED]">LACKEFFICACY/DSSCAT</span></td></tr>
+<tr><td>no link</td><td>C48227</td><td>2026-03-31</td><td>DS (1): <span title="Lost to Follow Up [RETIRED]">LTFUP/DSSCAT</span></td></tr>
+<tr><td>no link</td><td>C48250</td><td>2026-03-31</td><td>DS (1): <span title="Physician Decision [RETIRED]">PHYDECISION/DSSCAT</span></td></tr>
+<tr><td>no link</td><td>C49634</td><td>2026-03-31</td><td>DS (1): <span title="Withdrawal By Subject [RETIRED]">SUBJWITHDRAW/DSSCAT</span></td></tr>
+<tr><td>no link</td><td>C50996</td><td>2026-03-31</td><td>DS (1): <span title="Protocol Deviation [RETIRED]">PROTDEV/DSSCAT</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to data element concept:C82517">C82517 <span class="muted">(12)</span></h3>
+<p class="where">Rows of cdisc_biomedical_concepts_latest (Package 20) with dec_id "C82517", by bc_id: C114209: 1; C132447: 1; C142742: 1; C16735: 1; C170610: 1; C186208: 1; C224898: 1; C224899: 1; C90384: 1.</p>
+<table><tr><th>Result</th><th>bc_id</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C105448</td><td>2026-03-31</td><td>DS (1): <span title="Failure to Meet Randomization Criteria [RETIRED]">FAILRAND/DSSTDTC</span></td></tr>
+<tr><td>no link</td><td>C139236</td><td>2026-03-31</td><td>DS (1): <span title="Failure to Meet Continuation Criteria [RETIRED]">FAILCONT/DSSTDTC</span></td></tr>
+<tr><td>no link</td><td>C191656</td><td>2026-03-31</td><td>DS (1): <span title="Subject Pregnancy [RETIRED]">SUBJPREG/DSSTDTC</span></td></tr>
+<tr><td>no link</td><td>C25250</td><td>2026-03-31</td><td>DS (1): <span title="Protocol Completed [RETIRED]">PROTCOMP/DSSTDTC</span></td></tr>
+<tr><td>no link</td><td>C28554</td><td>2026-03-31</td><td>DS (1): <span title="Dead [RETIRED]">DEAD/DSSTDTC</span></td></tr>
+<tr><td>no link</td><td>C35571</td><td>2026-03-31</td><td>DS (1): <span title="Progressive Disease [RETIRED]">PROGDISEASE/DSSTDTC</span></td></tr>
+<tr><td>no link</td><td>C41331</td><td>2026-03-31</td><td>DS (1): <span title="Adverse Event [RETIRED]">ADVEVENT/DSSTDTC</span></td></tr>
+<tr><td>no link</td><td>C48226</td><td>2026-03-31</td><td>DS (1): <span title="Lack of Efficacy [RETIRED]">LACKEFFICACY/DSSTDTC</span></td></tr>
+<tr><td>no link</td><td>C48227</td><td>2026-03-31</td><td>DS (1): <span title="Lost to Follow Up [RETIRED]">LTFUP/DSSTDTC</span></td></tr>
+<tr><td>no link</td><td>C48250</td><td>2026-03-31</td><td>DS (1): <span title="Physician Decision [RETIRED]">PHYDECISION/DSSTDTC</span></td></tr>
+<tr><td>no link</td><td>C49634</td><td>2026-03-31</td><td>DS (1): <span title="Withdrawal By Subject [RETIRED]">SUBJWITHDRAW/DSSTDTC</span></td></tr>
+<tr><td>no link</td><td>C50996</td><td>2026-03-31</td><td>DS (1): <span title="Protocol Deviation [RETIRED]">PROTDEV/DSSTDTC</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to data element concept:C82571">C82571 <span class="muted">(12)</span></h3>
+<p class="where">13 rows of cdisc_biomedical_concepts_latest (Package 20) with dec_id "C82571", in 13 distinct bc_id.</p>
+<table><tr><th>Result</th><th>bc_id</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C105448</td><td>2026-03-31</td><td>DS (1): <span title="Failure to Meet Randomization Criteria [RETIRED]">FAILRAND/DSTERM</span></td></tr>
+<tr><td>no link</td><td>C139236</td><td>2026-03-31</td><td>DS (1): <span title="Failure to Meet Continuation Criteria [RETIRED]">FAILCONT/DSTERM</span></td></tr>
+<tr><td>no link</td><td>C191656</td><td>2026-03-31</td><td>DS (1): <span title="Subject Pregnancy [RETIRED]">SUBJPREG/DSTERM</span></td></tr>
+<tr><td>no link</td><td>C25250</td><td>2026-03-31</td><td>DS (1): <span title="Protocol Completed [RETIRED]">PROTCOMP/DSTERM</span></td></tr>
+<tr><td>no link</td><td>C28554</td><td>2026-03-31</td><td>DS (1): <span title="Dead [RETIRED]">DEAD/DSTERM</span></td></tr>
+<tr><td>no link</td><td>C35571</td><td>2026-03-31</td><td>DS (1): <span title="Progressive Disease [RETIRED]">PROGDISEASE/DSTERM</span></td></tr>
+<tr><td>no link</td><td>C41331</td><td>2026-03-31</td><td>DS (1): <span title="Adverse Event [RETIRED]">ADVEVENT/DSTERM</span></td></tr>
+<tr><td>no link</td><td>C48226</td><td>2026-03-31</td><td>DS (1): <span title="Lack of Efficacy [RETIRED]">LACKEFFICACY/DSTERM</span></td></tr>
+<tr><td>no link</td><td>C48227</td><td>2026-03-31</td><td>DS (1): <span title="Lost to Follow Up [RETIRED]">LTFUP/DSTERM</span></td></tr>
+<tr><td>no link</td><td>C48250</td><td>2026-03-31</td><td>DS (1): <span title="Physician Decision [RETIRED]">PHYDECISION/DSTERM</span></td></tr>
+<tr><td>no link</td><td>C49634</td><td>2026-03-31</td><td>DS (1): <span title="Withdrawal By Subject [RETIRED]">SUBJWITHDRAW/DSTERM</span></td></tr>
+<tr><td>no link</td><td>C50996</td><td>2026-03-31</td><td>DS (1): <span title="Protocol Deviation [RETIRED]">PROTDEV/DSTERM</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to data element concept:C82977">C82977 <span class="muted">(12)</span></h3>
+<p class="where">13 rows of cdisc_biomedical_concepts_latest (Package 20) with dec_id "C82977", in 13 distinct bc_id.</p>
+<table><tr><th>Result</th><th>bc_id</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C105448</td><td>2026-03-31</td><td>DS (1): <span title="Failure to Meet Randomization Criteria [RETIRED]">FAILRAND/DSDECOD</span></td></tr>
+<tr><td>no link</td><td>C139236</td><td>2026-03-31</td><td>DS (1): <span title="Failure to Meet Continuation Criteria [RETIRED]">FAILCONT/DSDECOD</span></td></tr>
+<tr><td>no link</td><td>C191656</td><td>2026-03-31</td><td>DS (1): <span title="Subject Pregnancy [RETIRED]">SUBJPREG/DSDECOD</span></td></tr>
+<tr><td>no link</td><td>C25250</td><td>2026-03-31</td><td>DS (1): <span title="Protocol Completed [RETIRED]">PROTCOMP/DSDECOD</span></td></tr>
+<tr><td>no link</td><td>C28554</td><td>2026-03-31</td><td>DS (1): <span title="Dead [RETIRED]">DEAD/DSDECOD</span></td></tr>
+<tr><td>no link</td><td>C35571</td><td>2026-03-31</td><td>DS (1): <span title="Progressive Disease [RETIRED]">PROGDISEASE/DSDECOD</span></td></tr>
+<tr><td>no link</td><td>C41331</td><td>2026-03-31</td><td>DS (1): <span title="Adverse Event [RETIRED]">ADVEVENT/DSDECOD</span></td></tr>
+<tr><td>no link</td><td>C48226</td><td>2026-03-31</td><td>DS (1): <span title="Lack of Efficacy [RETIRED]">LACKEFFICACY/DSDECOD</span></td></tr>
+<tr><td>no link</td><td>C48227</td><td>2026-03-31</td><td>DS (1): <span title="Lost to Follow Up [RETIRED]">LTFUP/DSDECOD</span></td></tr>
+<tr><td>no link</td><td>C48250</td><td>2026-03-31</td><td>DS (1): <span title="Physician Decision [RETIRED]">PHYDECISION/DSDECOD</span></td></tr>
+<tr><td>no link</td><td>C49634</td><td>2026-03-31</td><td>DS (1): <span title="Withdrawal By Subject [RETIRED]">SUBJWITHDRAW/DSDECOD</span></td></tr>
+<tr><td>no link</td><td>C50996</td><td>2026-03-31</td><td>DS (1): <span title="Protocol Deviation [RETIRED]">PROTDEV/DSDECOD</span></td></tr>
 </table>
 <h2 id="cosmos biomedical concept to NCIt">cosmos biomedical concept to NCIt <span class="muted">(published key, 45)</span></h2>
 <p>A BC row to the NCIt concept of its ncit_code.</p>
 <p class="rule">From cdisc_biomedical_concepts_latest [ncit_code] to Thesaurus [code].</p>
-<table><tr><th>Result</th><th>Row</th><th>Value</th><th>Reason</th></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229123/C171435</code></td><td>C229123</td><td>No row of Thesaurus has code &quot;C229123&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229123/C25185</code></td><td>C229123</td><td>No row of Thesaurus has code &quot;C229123&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229123/C25372</code></td><td>C229123</td><td>No row of Thesaurus has code &quot;C229123&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229123/C51824</code></td><td>C229123</td><td>No row of Thesaurus has code &quot;C229123&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229123/C70713</code></td><td>C229123</td><td>No row of Thesaurus has code &quot;C229123&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229123/C70714</code></td><td>C229123</td><td>No row of Thesaurus has code &quot;C229123&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229123/C70856</code></td><td>C229123</td><td>No row of Thesaurus has code &quot;C229123&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229123/C82515</code></td><td>C229123</td><td>No row of Thesaurus has code &quot;C229123&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229124/C171435</code></td><td>C229124</td><td>No row of Thesaurus has code &quot;C229124&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229124/C25185</code></td><td>C229124</td><td>No row of Thesaurus has code &quot;C229124&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229124/C25372</code></td><td>C229124</td><td>No row of Thesaurus has code &quot;C229124&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229124/C51824</code></td><td>C229124</td><td>No row of Thesaurus has code &quot;C229124&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229124/C70713</code></td><td>C229124</td><td>No row of Thesaurus has code &quot;C229124&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229124/C70714</code></td><td>C229124</td><td>No row of Thesaurus has code &quot;C229124&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229124/C70856</code></td><td>C229124</td><td>No row of Thesaurus has code &quot;C229124&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229124/C82515</code></td><td>C229124</td><td>No row of Thesaurus has code &quot;C229124&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C127786</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C25372</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C25692</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C82510</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C82520</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C82557</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C82558</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C82559</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C82560</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C82574</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C82575</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C83038</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C83041</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C83044</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C83092</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C83162</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C83416</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C83419</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229125/C83431</code></td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229427/C117511</code></td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229427/C117512</code></td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229427/C117529</code></td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229427/C117530</code></td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229427/C127786</code></td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229427/C13717</code></td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229427/C171000</code></td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229427/C25185</code></td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229427/C25372</code></td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_biomedical_concepts_latest/C229427/C25692</code></td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td></tr>
+<p>Grouped by Value: 4 values. Under each: the rows of Thesaurus (26.09d) that have the Value as code, then one line per result and package_date, with the rows that give the Value.</p>
+<h3 id="cosmos biomedical concept to NCIt:C229125">C229125 <span class="muted">(19)</span></h3>
+<p class="where">No row of Thesaurus (26.09d) has code "C229125".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>2026-12-16</td><td>C229125 (19): <span title="Marijuana Use History">C127786</span>, <span title="Marijuana Use History">C25372</span>, <span title="Marijuana Use History">C25692</span>, <span title="Marijuana Use History">C82510</span>, <span title="Marijuana Use History">C82520</span>, <span title="Marijuana Use History">C82557</span>, <span title="Marijuana Use History">C82558</span>, <span title="Marijuana Use History">C82559</span>, <span title="Marijuana Use History">C82560</span>, <span title="Marijuana Use History">C82574</span>, <span title="Marijuana Use History">C82575</span>, <span title="Marijuana Use History">C83038</span>, <span title="Marijuana Use History">C83041</span>, <span title="Marijuana Use History">C83044</span>, <span title="Marijuana Use History">C83092</span>, <span title="Marijuana Use History">C83162</span>, <span title="Marijuana Use History">C83416</span>, <span title="Marijuana Use History">C83419</span>, <span title="Marijuana Use History">C83431</span></td></tr>
+</table>
+<h3 id="cosmos biomedical concept to NCIt:C229427">C229427 <span class="muted">(10)</span></h3>
+<p class="where">No row of Thesaurus (26.09d) has code "C229427".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>2026-12-16</td><td>C229427 (10): <span title="Portacaval Shunt Procedure">C117511</span>, <span title="Portacaval Shunt Procedure">C117512</span>, <span title="Portacaval Shunt Procedure">C117529</span>, <span title="Portacaval Shunt Procedure">C117530</span>, <span title="Portacaval Shunt Procedure">C127786</span>, <span title="Portacaval Shunt Procedure">C13717</span>, <span title="Portacaval Shunt Procedure">C171000</span>, <span title="Portacaval Shunt Procedure">C25185</span>, <span title="Portacaval Shunt Procedure">C25372</span>, <span title="Portacaval Shunt Procedure">C25692</span></td></tr>
+</table>
+<h3 id="cosmos biomedical concept to NCIt:C229123">C229123 <span class="muted">(8)</span></h3>
+<p class="where">No row of Thesaurus (26.09d) has code "C229123".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>2026-11-02</td><td>C229123 (8): <span title="Number of Sentinel Lymph Nodes Examined">C171435</span>, <span title="Number of Sentinel Lymph Nodes Examined">C25185</span>, <span title="Number of Sentinel Lymph Nodes Examined">C25372</span>, <span title="Number of Sentinel Lymph Nodes Examined">C51824</span>, <span title="Number of Sentinel Lymph Nodes Examined">C70713</span>, <span title="Number of Sentinel Lymph Nodes Examined">C70714</span>, <span title="Number of Sentinel Lymph Nodes Examined">C70856</span>, <span title="Number of Sentinel Lymph Nodes Examined">C82515</span></td></tr>
+</table>
+<h3 id="cosmos biomedical concept to NCIt:C229124">C229124 <span class="muted">(8)</span></h3>
+<p class="where">No row of Thesaurus (26.09d) has code "C229124".</p>
+<table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>2026-11-02</td><td>C229124 (8): <span title="Number of Sentinel Lymph Nodes Positive">C171435</span>, <span title="Number of Sentinel Lymph Nodes Positive">C25185</span>, <span title="Number of Sentinel Lymph Nodes Positive">C25372</span>, <span title="Number of Sentinel Lymph Nodes Positive">C51824</span>, <span title="Number of Sentinel Lymph Nodes Positive">C70713</span>, <span title="Number of Sentinel Lymph Nodes Positive">C70714</span>, <span title="Number of Sentinel Lymph Nodes Positive">C70856</span>, <span title="Number of Sentinel Lymph Nodes Positive">C82515</span></td></tr>
 </table>
 <h2 id="cosmos dataset specialization to nsv">cosmos dataset specialization to nsv <span class="muted">(by rule, 90)</span></h2>
 <p>A Dataset Specialization variable row that has no link to an SDTMIG or an SDTM Model variable row, to the NSV Registry rows of its name without the domain prefix, or of its name as it is if it does not start with the domain.</p>
 <p class="rule">From cdisc_sdtm_dataset_specializations_latest [domain, sdtm_variable] to Approved NSVs-alpha [Variable Name]. Rule: Only where the row has no link to an SDTMIG or an SDTM Model variable. sdtm_variable with the domain prefix removed (if it starts with the domain), or sdtm_variable as it is (if it does not), equals the registry Variable Name as published (no trimming). Every matching registry row is linked (the registry key is Variable Name + Source(s)).</p>
-<table><tr><th>Result</th><th>Row</th><th>Value</th><th>Reason</th></tr>
-<tr><td>more target rows than keys</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/QS/EQ5D0206/QSANVLHI</code></td><td>QSANVLHI</td><td>2 rows of Approved NSVs-alpha match (Variable Name &quot;ANVLHI&quot;); every one is linked.</td></tr>
-<tr><td>more target rows than keys</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/QS/EQ5D0206/QSANVLLO</code></td><td>QSANVLLO</td><td>2 rows of Approved NSVs-alpha match (Variable Name &quot;ANVLLO&quot;); every one is linked.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/CE/CEHYPOGLYEVENT/WHENOCC</code></td><td>WHENOCC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;WHENOCC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORBREASTCANCER/CMTRTINT</code></td><td>CMTRTINT</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TRTINT&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMPRIORCANCER/CMTRTINT</code></td><td>CMTRTINT</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TRTINT&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/DEPTHLIVER/GICAT</code></td><td>GICAT</td><td>No row of Approved NSVs-alpha has Variable Name &quot;CAT&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/DEPTHLIVER/GILOC</code></td><td>GILOC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;LOC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/DEPTHLIVER/GIMETHOD</code></td><td>GIMETHOD</td><td>No row of Approved NSVs-alpha has Variable Name &quot;METHOD&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/DEPTHLIVER/GIORRES</code></td><td>GIORRES</td><td>No row of Approved NSVs-alpha has Variable Name &quot;ORRES&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/DEPTHLIVER/GIORRESU</code></td><td>GIORRESU</td><td>No row of Approved NSVs-alpha has Variable Name &quot;ORRESU&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/DEPTHLIVER/GISTRESC</code></td><td>GISTRESC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/DEPTHLIVER/GISTRESN</code></td><td>GISTRESN</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESN&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/DEPTHLIVER/GISTRESU</code></td><td>GISTRESU</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESU&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/DEPTHLIVER/GITEST</code></td><td>GITEST</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TEST&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/DEPTHLIVER/GITESTCD</code></td><td>GITESTCD</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TESTCD&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/LENGTHLIVER/GICAT</code></td><td>GICAT</td><td>No row of Approved NSVs-alpha has Variable Name &quot;CAT&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/LENGTHLIVER/GILOC</code></td><td>GILOC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;LOC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/LENGTHLIVER/GIMETHOD</code></td><td>GIMETHOD</td><td>No row of Approved NSVs-alpha has Variable Name &quot;METHOD&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/LENGTHLIVER/GIORRES</code></td><td>GIORRES</td><td>No row of Approved NSVs-alpha has Variable Name &quot;ORRES&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/LENGTHLIVER/GIORRESU</code></td><td>GIORRESU</td><td>No row of Approved NSVs-alpha has Variable Name &quot;ORRESU&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/LENGTHLIVER/GISTRESC</code></td><td>GISTRESC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/LENGTHLIVER/GISTRESN</code></td><td>GISTRESN</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESN&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/LENGTHLIVER/GISTRESU</code></td><td>GISTRESU</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESU&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/LENGTHLIVER/GITEST</code></td><td>GITEST</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TEST&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/LENGTHLIVER/GITESTCD</code></td><td>GITESTCD</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TESTCD&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/VOLLIVER/GICAT</code></td><td>GICAT</td><td>No row of Approved NSVs-alpha has Variable Name &quot;CAT&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/VOLLIVER/GILOC</code></td><td>GILOC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;LOC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/VOLLIVER/GIMETHOD</code></td><td>GIMETHOD</td><td>No row of Approved NSVs-alpha has Variable Name &quot;METHOD&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/VOLLIVER/GIORRES</code></td><td>GIORRES</td><td>No row of Approved NSVs-alpha has Variable Name &quot;ORRES&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/VOLLIVER/GIORRESU</code></td><td>GIORRESU</td><td>No row of Approved NSVs-alpha has Variable Name &quot;ORRESU&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/VOLLIVER/GISTRESC</code></td><td>GISTRESC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/VOLLIVER/GISTRESN</code></td><td>GISTRESN</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESN&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/VOLLIVER/GISTRESU</code></td><td>GISTRESU</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESU&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/VOLLIVER/GITEST</code></td><td>GITEST</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TEST&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/VOLLIVER/GITESTCD</code></td><td>GITESTCD</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TESTCD&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/WIDTHLIVER/GICAT</code></td><td>GICAT</td><td>No row of Approved NSVs-alpha has Variable Name &quot;CAT&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/WIDTHLIVER/GILOC</code></td><td>GILOC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;LOC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/WIDTHLIVER/GIMETHOD</code></td><td>GIMETHOD</td><td>No row of Approved NSVs-alpha has Variable Name &quot;METHOD&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/WIDTHLIVER/GIORRES</code></td><td>GIORRES</td><td>No row of Approved NSVs-alpha has Variable Name &quot;ORRES&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/WIDTHLIVER/GIORRESU</code></td><td>GIORRESU</td><td>No row of Approved NSVs-alpha has Variable Name &quot;ORRESU&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/WIDTHLIVER/GISTRESC</code></td><td>GISTRESC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/WIDTHLIVER/GISTRESN</code></td><td>GISTRESN</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESN&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/WIDTHLIVER/GISTRESU</code></td><td>GISTRESU</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESU&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/WIDTHLIVER/GITEST</code></td><td>GITEST</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TEST&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/GI/WIDTHLIVER/GITESTCD</code></td><td>GITESTCD</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TESTCD&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/DEPTHSPLEEN/HMCAT</code></td><td>HMCAT</td><td>No row of Approved NSVs-alpha has Variable Name &quot;CAT&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/DEPTHSPLEEN/HMLOC</code></td><td>HMLOC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;LOC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/DEPTHSPLEEN/HMMETHOD</code></td><td>HMMETHOD</td><td>No row of Approved NSVs-alpha has Variable Name &quot;METHOD&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/DEPTHSPLEEN/HMORRES</code></td><td>HMORRES</td><td>No row of Approved NSVs-alpha has Variable Name &quot;ORRES&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/DEPTHSPLEEN/HMORRESU</code></td><td>HMORRESU</td><td>No row of Approved NSVs-alpha has Variable Name &quot;ORRESU&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/DEPTHSPLEEN/HMSTRESC</code></td><td>HMSTRESC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/DEPTHSPLEEN/HMSTRESN</code></td><td>HMSTRESN</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESN&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/DEPTHSPLEEN/HMSTRESU</code></td><td>HMSTRESU</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESU&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/DEPTHSPLEEN/HMTEST</code></td><td>HMTEST</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TEST&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/DEPTHSPLEEN/HMTESTCD</code></td><td>HMTESTCD</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TESTCD&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/LENGTHSPLEEN/HMCAT</code></td><td>HMCAT</td><td>No row of Approved NSVs-alpha has Variable Name &quot;CAT&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/LENGTHSPLEEN/HMLOC</code></td><td>HMLOC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;LOC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/LENGTHSPLEEN/HMMETHOD</code></td><td>HMMETHOD</td><td>No row of Approved NSVs-alpha has Variable Name &quot;METHOD&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/LENGTHSPLEEN/HMORRES</code></td><td>HMORRES</td><td>No row of Approved NSVs-alpha has Variable Name &quot;ORRES&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/LENGTHSPLEEN/HMORRESU</code></td><td>HMORRESU</td><td>No row of Approved NSVs-alpha has Variable Name &quot;ORRESU&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/LENGTHSPLEEN/HMSTRESC</code></td><td>HMSTRESC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/LENGTHSPLEEN/HMSTRESN</code></td><td>HMSTRESN</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESN&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/LENGTHSPLEEN/HMSTRESU</code></td><td>HMSTRESU</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESU&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/LENGTHSPLEEN/HMTEST</code></td><td>HMTEST</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TEST&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/LENGTHSPLEEN/HMTESTCD</code></td><td>HMTESTCD</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TESTCD&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/VOLSPLEEN/HMCAT</code></td><td>HMCAT</td><td>No row of Approved NSVs-alpha has Variable Name &quot;CAT&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/VOLSPLEEN/HMLOC</code></td><td>HMLOC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;LOC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/VOLSPLEEN/HMMETHOD</code></td><td>HMMETHOD</td><td>No row of Approved NSVs-alpha has Variable Name &quot;METHOD&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/VOLSPLEEN/HMORRES</code></td><td>HMORRES</td><td>No row of Approved NSVs-alpha has Variable Name &quot;ORRES&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/VOLSPLEEN/HMORRESU</code></td><td>HMORRESU</td><td>No row of Approved NSVs-alpha has Variable Name &quot;ORRESU&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/VOLSPLEEN/HMSTRESC</code></td><td>HMSTRESC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/VOLSPLEEN/HMSTRESN</code></td><td>HMSTRESN</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESN&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/VOLSPLEEN/HMSTRESU</code></td><td>HMSTRESU</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESU&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/VOLSPLEEN/HMTEST</code></td><td>HMTEST</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TEST&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/VOLSPLEEN/HMTESTCD</code></td><td>HMTESTCD</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TESTCD&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/WIDTHSPLEEN/HMCAT</code></td><td>HMCAT</td><td>No row of Approved NSVs-alpha has Variable Name &quot;CAT&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/WIDTHSPLEEN/HMLOC</code></td><td>HMLOC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;LOC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/WIDTHSPLEEN/HMMETHOD</code></td><td>HMMETHOD</td><td>No row of Approved NSVs-alpha has Variable Name &quot;METHOD&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/WIDTHSPLEEN/HMORRES</code></td><td>HMORRES</td><td>No row of Approved NSVs-alpha has Variable Name &quot;ORRES&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/WIDTHSPLEEN/HMORRESU</code></td><td>HMORRESU</td><td>No row of Approved NSVs-alpha has Variable Name &quot;ORRESU&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/WIDTHSPLEEN/HMSTRESC</code></td><td>HMSTRESC</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESC&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/WIDTHSPLEEN/HMSTRESN</code></td><td>HMSTRESN</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESN&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/WIDTHSPLEEN/HMSTRESU</code></td><td>HMSTRESU</td><td>No row of Approved NSVs-alpha has Variable Name &quot;STRESU&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/WIDTHSPLEEN/HMTEST</code></td><td>HMTEST</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TEST&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/HM/WIDTHSPLEEN/HMTESTCD</code></td><td>HMTESTCD</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TESTCD&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/IE/EXCL01/TIVERS</code></td><td>TIVERS</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TIVERS&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/IE/INCL01/TIVERS</code></td><td>TIVERS</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TIVERS&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRCMLDOS</code></td><td>PRCMLDOS</td><td>No row of Approved NSVs-alpha has Variable Name &quot;CMLDOS&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRTRTINT</code></td><td>PRTRTINT</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TRTINT&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADTHERAPHYBREASTCANCER/PRTRTINT</code></td><td>PRTRTINT</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TRTINT&quot;.</td></tr>
+<p>Grouped by Value: 27 values. Under each: the reason the report gives, then one line per result and domain, package_date, with the rows that give the Value.</p>
+<h3 id="cosmos dataset specialization to nsv:GICAT">GICAT <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;CAT&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GICAT</span>, <span title="Length of Liver">LENGTHLIVER/GICAT</span>, <span title="Volume of Liver">VOLLIVER/GICAT</span>, <span title="Width of Liver">WIDTHLIVER/GICAT</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:GILOC">GILOC <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;LOC&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GILOC</span>, <span title="Length of Liver">LENGTHLIVER/GILOC</span>, <span title="Volume of Liver">VOLLIVER/GILOC</span>, <span title="Width of Liver">WIDTHLIVER/GILOC</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:GIMETHOD">GIMETHOD <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;METHOD&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GIMETHOD</span>, <span title="Length of Liver">LENGTHLIVER/GIMETHOD</span>, <span title="Volume of Liver">VOLLIVER/GIMETHOD</span>, <span title="Width of Liver">WIDTHLIVER/GIMETHOD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:GIORRES">GIORRES <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;ORRES&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GIORRES</span>, <span title="Length of Liver">LENGTHLIVER/GIORRES</span>, <span title="Volume of Liver">VOLLIVER/GIORRES</span>, <span title="Width of Liver">WIDTHLIVER/GIORRES</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:GIORRESU">GIORRESU <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;ORRESU&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GIORRESU</span>, <span title="Length of Liver">LENGTHLIVER/GIORRESU</span>, <span title="Volume of Liver">VOLLIVER/GIORRESU</span>, <span title="Width of Liver">WIDTHLIVER/GIORRESU</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:GISTRESC">GISTRESC <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;STRESC&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GISTRESC</span>, <span title="Length of Liver">LENGTHLIVER/GISTRESC</span>, <span title="Volume of Liver">VOLLIVER/GISTRESC</span>, <span title="Width of Liver">WIDTHLIVER/GISTRESC</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:GISTRESN">GISTRESN <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;STRESN&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GISTRESN</span>, <span title="Length of Liver">LENGTHLIVER/GISTRESN</span>, <span title="Volume of Liver">VOLLIVER/GISTRESN</span>, <span title="Width of Liver">WIDTHLIVER/GISTRESN</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:GISTRESU">GISTRESU <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;STRESU&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GISTRESU</span>, <span title="Length of Liver">LENGTHLIVER/GISTRESU</span>, <span title="Volume of Liver">VOLLIVER/GISTRESU</span>, <span title="Width of Liver">WIDTHLIVER/GISTRESU</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:GITEST">GITEST <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;TEST&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GITEST</span>, <span title="Length of Liver">LENGTHLIVER/GITEST</span>, <span title="Volume of Liver">VOLLIVER/GITEST</span>, <span title="Width of Liver">WIDTHLIVER/GITEST</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:GITESTCD">GITESTCD <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;TESTCD&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GITESTCD</span>, <span title="Length of Liver">LENGTHLIVER/GITESTCD</span>, <span title="Volume of Liver">VOLLIVER/GITESTCD</span>, <span title="Width of Liver">WIDTHLIVER/GITESTCD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:HMCAT">HMCAT <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;CAT&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMCAT</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMCAT</span>, <span title="Volume of Spleen">VOLSPLEEN/HMCAT</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMCAT</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:HMLOC">HMLOC <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;LOC&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMLOC</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMLOC</span>, <span title="Volume of Spleen">VOLSPLEEN/HMLOC</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMLOC</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:HMMETHOD">HMMETHOD <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;METHOD&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMMETHOD</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMMETHOD</span>, <span title="Volume of Spleen">VOLSPLEEN/HMMETHOD</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMMETHOD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:HMORRES">HMORRES <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;ORRES&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMORRES</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMORRES</span>, <span title="Volume of Spleen">VOLSPLEEN/HMORRES</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMORRES</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:HMORRESU">HMORRESU <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;ORRESU&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMORRESU</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMORRESU</span>, <span title="Volume of Spleen">VOLSPLEEN/HMORRESU</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMORRESU</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:HMSTRESC">HMSTRESC <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;STRESC&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMSTRESC</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMSTRESC</span>, <span title="Volume of Spleen">VOLSPLEEN/HMSTRESC</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMSTRESC</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:HMSTRESN">HMSTRESN <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;STRESN&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMSTRESN</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMSTRESN</span>, <span title="Volume of Spleen">VOLSPLEEN/HMSTRESN</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMSTRESN</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:HMSTRESU">HMSTRESU <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;STRESU&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMSTRESU</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMSTRESU</span>, <span title="Volume of Spleen">VOLSPLEEN/HMSTRESU</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMSTRESU</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:HMTEST">HMTEST <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;TEST&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMTEST</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMTEST</span>, <span title="Volume of Spleen">VOLSPLEEN/HMTEST</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMTEST</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:HMTESTCD">HMTESTCD <span class="muted">(4)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;TESTCD&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMTESTCD</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMTESTCD</span>, <span title="Volume of Spleen">VOLSPLEEN/HMTESTCD</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMTESTCD</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:CMTRTINT">CMTRTINT <span class="muted">(2)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;TRTINT&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>CM</td><td>2026-12-16</td><td>CM (2): <span title="Concomitant Therapy Breast Cancer Prior Treatment">CMPRIORBREASTCANCER/CMTRTINT</span>, <span title="Prior Anti-Cancer Therapy">CMPRIORCANCER/CMTRTINT</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:PRTRTINT">PRTRTINT <span class="muted">(2)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;TRTINT&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>PR</td><td>2026-12-16</td><td>PR (2): <span title="Radiation Therapy Cancer">RADIATIONCANCER/PRTRTINT</span>, <span title="Radiation Therapy Breast Cancer">RADTHERAPHYBREASTCANCER/PRTRTINT</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:TIVERS">TIVERS <span class="muted">(2)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;TIVERS&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>IE</td><td>2026-05-26</td><td>IE (2): <span title="Exclusion Criteria 01">EXCL01/TIVERS</span>, <span title="Inclusion Criteria 01">INCL01/TIVERS</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:PRCMLDOS">PRCMLDOS <span class="muted">(1)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;CMLDOS&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>PR</td><td>2026-12-16</td><td>PR (1): <span title="Radiation Therapy Cancer">RADIATIONCANCER/PRCMLDOS</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:QSANVLHI">QSANVLHI <span class="muted">(1)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): 2 rows of Approved NSVs-alpha match (Variable Name &quot;ANVLHI&quot;); every one is linked.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>more target rows than keys</td><td>QS</td><td>2026-05-26</td><td>QS (1): <span title="EQ5D02-EQ VAS Score">EQ5D0206/QSANVLHI</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:QSANVLLO">QSANVLLO <span class="muted">(1)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): 2 rows of Approved NSVs-alpha match (Variable Name &quot;ANVLLO&quot;); every one is linked.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>more target rows than keys</td><td>QS</td><td>2026-05-26</td><td>QS (1): <span title="EQ5D02-EQ VAS Score">EQ5D0206/QSANVLLO</span></td></tr>
+</table>
+<h3 id="cosmos dataset specialization to nsv:WHENOCC">WHENOCC <span class="muted">(1)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;WHENOCC&quot;.</p>
+<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>CE</td><td>2026-11-02</td><td>CE (1): <span title="Clinical Event Hypoglycemic Event">CEHYPOGLYEVENT/WHENOCC</span></td></tr>
 </table>
 <h2 id="cosmos value list to term">cosmos value list to term <span class="muted">(by rule, 5)</span></h2>
 <p>A Dataset Specialization variable row to the SDTM CT term row of each value in its value_list, within its codelist.</p>
 <p class="rule">From cdisc_sdtm_dataset_specializations_latest [codelist, value_list] to SDTM Terminology [Codelist Code, CDISC Submission Value]. Rule: Only where the row has a codelist. Each value of value_list (split at &quot;;&quot;) equals the CDISC Submission Value of a term row of that codelist.</p>
-<table><tr><th>Result</th><th>Row</th><th>Value</th><th>Reason</th></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DM/ETHNIC/ETHNIC</code></td><td>HISPANIC OR LATINO;NOT HISPANIC OR LATINO;NOT REPORTED;UNKNOWN</td><td>No row of SDTM Terminology has Codelist Code &quot;C66790&quot; and CDISC Submission Value &quot;HISPANIC OR LATINO&quot;, &quot;NOT HISPANIC OR LATINO&quot;, &quot;NOT REPORTED&quot; or &quot;UNKNOWN&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/DM/RACE/RACE</code></td><td>AMERICAN INDIAN OR ALASKA NATIVE;ASIAN;BLACK OR AFRICAN AMERICAN;NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER;NOT REPORTED;OTHER;UNKNOWN;WHITE</td><td>No row of SDTM Terminology has Codelist Code &quot;C74457&quot; and CDISC Submission Value &quot;AMERICAN INDIAN OR ALASKA NATIVE&quot;, &quot;ASIAN&quot;, &quot;BLACK OR AFRICAN AMERICAN&quot;, &quot;NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER&quot;, &quot;NOT REPORTED&quot;, &quot;OTHER&quot;, &quot;UNKNOWN&quot; or &quot;WHITE&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRDECOD</code></td><td>3D CONFORMAL RADIATION THERAPY;INTENSITY-MODULATED RADIATION THERAPY;RADIOSURGERY;STEREOTACTIC BODY RADIATION THERAPY;TOTAL BODY IRRADIATION;BRACHYTHERAPY, INTRACAVITARY;BRACHYTHERAPY, INTERSTITIAL;RADIOEMBOLIZATION</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and CDISC Submission Value &quot;RADIOSURGERY&quot;, &quot;STEREOTACTIC BODY RADIATION THERAPY&quot;, &quot;TOTAL BODY IRRADIATION&quot; or &quot;RADIOEMBOLIZATION&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADTHERAPHYBREASTCANCER/PRDECOD</code></td><td>3D CONFORMAL RADIATION THERAPY;INTENSITY-MODULATED RADIATION THERAPY;RADIOSURGERY;STEREOTACTIC BODY RADIATION THERAPY;TOTAL BODY IRRADIATION;BRACHYTHERAPY, INTRACAVITARY;BRACHYTHERAPY, INTERSTITIAL;RADIOEMBOLIZATION</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and CDISC Submission Value &quot;RADIOSURGERY&quot;, &quot;STEREOTACTIC BODY RADIATION THERAPY&quot;, &quot;TOTAL BODY IRRADIATION&quot; or &quot;RADIOEMBOLIZATION&quot;.</td></tr>
-<tr><td>no link</td><td><code>cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SURGBRCAPRESP/PRDECOD</code></td><td>SIMPLE MASTECTOMY;LYMPH NODE DISSECTION;TOTAL MASTECTOMY;MODIFIED RADICAL MASTECTOMY;RADICAL MASTECTOMY;LUMPECTOMY</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and CDISC Submission Value &quot;SIMPLE MASTECTOMY&quot;, &quot;LYMPH NODE DISSECTION&quot; or &quot;TOTAL MASTECTOMY&quot;.</td></tr>
+<p>Grouped by Value: 4 values. Under each: the reason the report gives, then one line per result and codelist, package_date, with the rows that give the Value.</p>
+<h3 id="cosmos value list to term:3D CONFORMAL RADIATION THERAPY;INTENSITY-MODULATED RADIATION THERAPY;RADIOSURGERY;STEREOTACTIC BODY RADIATION THERAPY;TOTAL BODY IRRADIATION;BRACHYTHERAPY, INTRACAVITARY;BRACHYTHERAPY, INTERSTITIAL;RADIOEMBOLIZATION">3D CONFORMAL RADIATION THERAPY;INTENSITY-MODULATED RADIATION THERAPY;RADIOSURGERY;STEREOTACTIC BODY RADIATION THERAPY;TOTAL BODY IRRADIATION;BRACHYTHERAPY, INTRACAVITARY;BRACHYTHERAPY, INTERSTITIAL;RADIOEMBOLIZATION <span class="muted">(2)</span></h3>
+<p class="where">In SDTM Terminology (2026-09-25): No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and CDISC Submission Value &quot;RADIOSURGERY&quot;, &quot;STEREOTACTIC BODY RADIATION THERAPY&quot;, &quot;TOTAL BODY IRRADIATION&quot; or &quot;RADIOEMBOLIZATION&quot;.</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C101858</td><td>2026-12-16</td><td>PR (2): <span title="Radiation Therapy Cancer">RADIATIONCANCER/PRDECOD</span>, <span title="Radiation Therapy Breast Cancer">RADTHERAPHYBREASTCANCER/PRDECOD</span></td></tr>
+</table>
+<h3 id="cosmos value list to term:AMERICAN INDIAN OR ALASKA NATIVE;ASIAN;BLACK OR AFRICAN AMERICAN;NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER;NOT REPORTED;OTHER;UNKNOWN;WHITE">AMERICAN INDIAN OR ALASKA NATIVE;ASIAN;BLACK OR AFRICAN AMERICAN;NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER;NOT REPORTED;OTHER;UNKNOWN;WHITE <span class="muted">(1)</span></h3>
+<p class="where">In SDTM Terminology (2026-09-25): No row of SDTM Terminology has Codelist Code &quot;C74457&quot; and CDISC Submission Value &quot;AMERICAN INDIAN OR ALASKA NATIVE&quot;, &quot;ASIAN&quot;, &quot;BLACK OR AFRICAN AMERICAN&quot;, &quot;NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER&quot;, &quot;NOT REPORTED&quot;, &quot;OTHER&quot;, &quot;UNKNOWN&quot; or &quot;WHITE&quot;.</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C74457</td><td>2026-12-16</td><td>DM (1): <span title="Race">RACE/RACE</span></td></tr>
+</table>
+<h3 id="cosmos value list to term:HISPANIC OR LATINO;NOT HISPANIC OR LATINO;NOT REPORTED;UNKNOWN">HISPANIC OR LATINO;NOT HISPANIC OR LATINO;NOT REPORTED;UNKNOWN <span class="muted">(1)</span></h3>
+<p class="where">In SDTM Terminology (2026-09-25): No row of SDTM Terminology has Codelist Code &quot;C66790&quot; and CDISC Submission Value &quot;HISPANIC OR LATINO&quot;, &quot;NOT HISPANIC OR LATINO&quot;, &quot;NOT REPORTED&quot; or &quot;UNKNOWN&quot;.</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C66790</td><td>2026-12-16</td><td>DM (1): <span title="Ethnicity">ETHNIC/ETHNIC</span></td></tr>
+</table>
+<h3 id="cosmos value list to term:SIMPLE MASTECTOMY;LYMPH NODE DISSECTION;TOTAL MASTECTOMY;MODIFIED RADICAL MASTECTOMY;RADICAL MASTECTOMY;LUMPECTOMY">SIMPLE MASTECTOMY;LYMPH NODE DISSECTION;TOTAL MASTECTOMY;MODIFIED RADICAL MASTECTOMY;RADICAL MASTECTOMY;LUMPECTOMY <span class="muted">(1)</span></h3>
+<p class="where">In SDTM Terminology (2026-09-25): No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and CDISC Submission Value &quot;SIMPLE MASTECTOMY&quot;, &quot;LYMPH NODE DISSECTION&quot; or &quot;TOTAL MASTECTOMY&quot;.</p>
+<table><tr><th>Result</th><th>codelist</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C101858</td><td>2026-12-16</td><td>PR (1): <span title="Breast Cancer Surgeries Prespecified">SURGBRCAPRESP/PRDECOD</span></td></tr>
 </table>
 <h2 id="cosmos relationship object">cosmos relationship object <span class="muted">(by rule, 68)</span></h2>
 <p>A Dataset Specialization variable row to the variable row named in its object, in the same Dataset Specialization.</p>
 <p class="rule">From cdisc_sdtm_dataset_specializations_latest [domain, vlm_group_id, object] to cdisc_sdtm_dataset_specializations_latest [domain, vlm_group_id, sdtm_variable]. Rule: object equals the sdtm_variable of a row with the same domain and vlm_group_id.</p>
-<p>Grouped by Value: 11 values. Under each: the rows of cdisc_sdtm_dataset_specializations_latest that have the Value as sdtm_variable (anywhere in the table), then the rows that give the Value, one line per result and subject, linking_phrase, predicate_term.</p>
+<p>Grouped by Value: 11 values. Under each: the rows of cdisc_sdtm_dataset_specializations_latest (Package 20) that have the Value as sdtm_variable, then one line per result and subject, linking_phrase, predicate_term, package_date, with the rows that give the Value.</p>
 <h3 id="cosmos relationship object:TSVALCD">TSVALCD <span class="muted">(19)</span></h3>
-<p class="where">Rows of cdisc_sdtm_dataset_specializations_latest with sdtm_variable "TSVALCD": domain TS in 70 distinct vlm_group_id.</p>
-<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>Rows: vlm_group_id (by domain)</th></tr>
-<tr><td>no link</td><td>TSVCDREF</td><td>is the name of the reference terminology for</td><td>IS_REFERENCE_TERMINOLOGY_FOR</td><td>TS (19): <span title="Planned Maximum Age of Subjects (TS)">AGEMAX</span>, <span title="Planned Minimum Age of Subjects (TS)">AGEMIN</span>, <span title="Challenge Agent Name (TS)">CAGTNAM</span>, <span title="Confirmed Response Minimum Duration (TS)">CRMDUR</span>, <span title="Clinical Study Report Archive Date (TS)">CSRARDTC</span>, <span title="Data Cutoff Date (TS)">DCUTDTC</span>, <span title="EMA Decision Number for PIP (TS)">EMPIPDCN</span>, <span title="EudraVigilance Sender Organization (TS)">EVSNDORG</span>, <span title="Expanded Access Record NCT Number (TS)">EXPARECN</span>, <span title="Expanded Access Status (TS)">EXPASTAT</span>, <span title="Trial Length (TS)">LENGTH</span>, <span title="Planned Trial Duration (TS)">PLNTRDUR</span>, <span title="Planned Treatment Duration (TS)">PTRTDUR</span>, <span title="PubMed ID for Citation Used in Study (TS)">PUBMEDID</span>, <span title="Registry Identifier (TS)">REGID</span>, <span title="Stable Disease Minimum Duration (TS)">SDMDUR</span>, <span title="Study End Date (TS)">SENDTC</span>, <span title="Study Start Date (TS)">SSTDTC</span>, <span title="Target Follow-Up Duration (TS)">TRGFUDUR</span></td></tr>
+<p class="where">Rows of cdisc_sdtm_dataset_specializations_latest (Package 20) with sdtm_variable "TSVALCD", by domain: TS: 70.</p>
+<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>TSVCDREF</td><td>is the name of the reference terminology for</td><td>IS_REFERENCE_TERMINOLOGY_FOR</td><td>2025-07-01</td><td>TS (19): <span title="Planned Maximum Age of Subjects (TS)">AGEMAX/TSVCDREF</span>, <span title="Planned Minimum Age of Subjects (TS)">AGEMIN/TSVCDREF</span>, <span title="Challenge Agent Name (TS)">CAGTNAM/TSVCDREF</span>, <span title="Confirmed Response Minimum Duration (TS)">CRMDUR/TSVCDREF</span>, <span title="Clinical Study Report Archive Date (TS)">CSRARDTC/TSVCDREF</span>, <span title="Data Cutoff Date (TS)">DCUTDTC/TSVCDREF</span>, <span title="EMA Decision Number for PIP (TS)">EMPIPDCN/TSVCDREF</span>, <span title="EudraVigilance Sender Organization (TS)">EVSNDORG/TSVCDREF</span>, <span title="Expanded Access Record NCT Number (TS)">EXPARECN/TSVCDREF</span>, <span title="Expanded Access Status (TS)">EXPASTAT/TSVCDREF</span>, <span title="Trial Length (TS)">LENGTH/TSVCDREF</span>, <span title="Planned Trial Duration (TS)">PLNTRDUR/TSVCDREF</span>, <span title="Planned Treatment Duration (TS)">PTRTDUR/TSVCDREF</span>, <span title="PubMed ID for Citation Used in Study (TS)">PUBMEDID/TSVCDREF</span>, <span title="Registry Identifier (TS)">REGID/TSVCDREF</span>, <span title="Stable Disease Minimum Duration (TS)">SDMDUR/TSVCDREF</span>, <span title="Study End Date (TS)">SENDTC/TSVCDREF</span>, <span title="Study Start Date (TS)">SSTDTC/TSVCDREF</span>, <span title="Target Follow-Up Duration (TS)">TRGFUDUR/TSVCDREF</span></td></tr>
 </table>
 <h3 id="cosmos relationship object:SUDECOD">SUDECOD <span class="muted">(13)</span></h3>
-<p class="where">No row of cdisc_sdtm_dataset_specializations_latest has sdtm_variable "SUDECOD".</p>
-<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>Rows: vlm_group_id (by domain)</th></tr>
-<tr><td>no link</td><td>SUTRT</td><td>is original text for</td><td>IS_ORIGINAL_TEXT_FOR</td><td>SU (13): <span title="Alcohol Use History">ALCOHOLHX</span>, <span title="Beer Use History">BEERHX</span>, <span title="Caffeine Use History">CAFFEINEHX</span>, <span title="Cigarette History">CIGARETTEHX</span>, <span title="Cigar History">CIGARHX</span>, <span title="Coffee Use History">COFFEEHX</span>, <span title="Cola Use History">COLAHX</span>, <span title="Distilled Spirits Use History">DISTILLEDSPIRITSHX</span>, <span title="Marijuana Use History">MARIJUANAHX</span>, <span title="Pipe History">PIPEHX</span>, <span title="Tea Use History">TEAHIX</span>, <span title="Tobacco History">TOBACCOHX</span>, <span title="Wine Use History">WINEHX</span></td></tr>
+<p class="where">No row of cdisc_sdtm_dataset_specializations_latest (Package 20) has sdtm_variable "SUDECOD".</p>
+<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>SUTRT</td><td>is original text for</td><td>IS_ORIGINAL_TEXT_FOR</td><td>2026-12-16</td><td>SU (13): <span title="Alcohol Use History">ALCOHOLHX/SUTRT</span>, <span title="Beer Use History">BEERHX/SUTRT</span>, <span title="Caffeine Use History">CAFFEINEHX/SUTRT</span>, <span title="Cigarette History">CIGARETTEHX/SUTRT</span>, <span title="Cigar History">CIGARHX/SUTRT</span>, <span title="Coffee Use History">COFFEEHX/SUTRT</span>, <span title="Cola Use History">COLAHX/SUTRT</span>, <span title="Distilled Spirits Use History">DISTILLEDSPIRITSHX/SUTRT</span>, <span title="Marijuana Use History">MARIJUANAHX/SUTRT</span>, <span title="Pipe History">PIPEHX/SUTRT</span>, <span title="Tea Use History">TEAHIX/SUTRT</span>, <span title="Tobacco History">TOBACCOHX/SUTRT</span>, <span title="Wine Use History">WINEHX/SUTRT</span></td></tr>
 </table>
 <h3 id="cosmos relationship object:RSLNKGRP">RSLNKGRP <span class="muted">(9)</span></h3>
-<p class="where">Rows of cdisc_sdtm_dataset_specializations_latest with sdtm_variable "RSLNKGRP": domain RS in 5 distinct vlm_group_id.</p>
-<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>Rows: vlm_group_id (by domain)</th></tr>
-<tr><td>object in another domain than subject</td><td>TRLNKGRP</td><td>groups tumor assessments used in overall response identified by</td><td>GROUPS_BY</td><td>TR (9): <span title="Longest Diameter">LDIAM</span>, <span title="Longest Diameter (RECIST 1.1 Classification)">LDIAM_RECIST1_1</span>, <span title="Lymph Node State">LNSTATE</span>, <span title="Lymph Node State (RECIST 1.1 Classification)">LNSTATE_RECIST1_1</span>, <span title="Longest Perpendicular">LPERP</span>, <span title="Longest Perpendicular (RECIST 1.1 Classification)">LPERP_RECIST1_1</span>, <span title="New Tumor State (RECIST 1.1 Classification)">NEW_TUMSTATE_RECIST1_1</span>, <span title="Non-nodal Tumor State (RECIST 1.1 Classification)">NONNODAL_TUMSTATE_RECIST1_1</span>, <span title="Tumor Status">TUMSTATE</span></td></tr>
+<p class="where">Rows of cdisc_sdtm_dataset_specializations_latest (Package 20) with sdtm_variable "RSLNKGRP", by domain: RS: 5.</p>
+<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>object in another domain than subject</td><td>TRLNKGRP</td><td>groups tumor assessments used in overall response identified by</td><td>GROUPS_BY</td><td>2026-05-26</td><td>TR (9): <span title="Longest Diameter">LDIAM/TRLNKGRP</span>, <span title="Longest Diameter (RECIST 1.1 Classification)">LDIAM_RECIST1_1/TRLNKGRP</span>, <span title="Lymph Node State">LNSTATE/TRLNKGRP</span>, <span title="Lymph Node State (RECIST 1.1 Classification)">LNSTATE_RECIST1_1/TRLNKGRP</span>, <span title="Longest Perpendicular">LPERP/TRLNKGRP</span>, <span title="Longest Perpendicular (RECIST 1.1 Classification)">LPERP_RECIST1_1/TRLNKGRP</span>, <span title="New Tumor State (RECIST 1.1 Classification)">NEW_TUMSTATE_RECIST1_1/TRLNKGRP</span>, <span title="Non-nodal Tumor State (RECIST 1.1 Classification)">NONNODAL_TUMSTATE_RECIST1_1/TRLNKGRP</span>, <span title="Tumor Status">TUMSTATE/TRLNKGRP</span></td></tr>
 </table>
 <h3 id="cosmos relationship object:TULNKID">TULNKID <span class="muted">(6)</span></h3>
-<p class="where">Rows of cdisc_sdtm_dataset_specializations_latest with sdtm_variable "TULNKID": domain TU in 6 distinct vlm_group_id.</p>
-<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>Rows: vlm_group_id (by domain)</th></tr>
-<tr><td>object in another domain than subject</td><td>TRLNKID</td><td>associates the tumor identified in</td><td>IDENTIFIES_TUMOR_IN</td><td>TR (6): <span title="Longest Diameter">LDIAM</span>, <span title="Longest Diameter (RECIST 1.1 Classification)">LDIAM_RECIST1_1</span>, <span title="Lymph Node State">LNSTATE</span>, <span title="Lymph Node State (RECIST 1.1 Classification)">LNSTATE_RECIST1_1</span>, <span title="Longest Perpendicular">LPERP</span>, <span title="Longest Perpendicular (RECIST 1.1 Classification)">LPERP_RECIST1_1</span></td></tr>
+<p class="where">Rows of cdisc_sdtm_dataset_specializations_latest (Package 20) with sdtm_variable "TULNKID", by domain: TU: 6.</p>
+<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>object in another domain than subject</td><td>TRLNKID</td><td>associates the tumor identified in</td><td>IDENTIFIES_TUMOR_IN</td><td>2026-05-26</td><td>TR (6): <span title="Longest Diameter">LDIAM/TRLNKID</span>, <span title="Longest Diameter (RECIST 1.1 Classification)">LDIAM_RECIST1_1/TRLNKID</span>, <span title="Lymph Node State">LNSTATE/TRLNKID</span>, <span title="Lymph Node State (RECIST 1.1 Classification)">LNSTATE_RECIST1_1/TRLNKID</span>, <span title="Longest Perpendicular">LPERP/TRLNKID</span>, <span title="Longest Perpendicular (RECIST 1.1 Classification)">LPERP_RECIST1_1/TRLNKID</span></td></tr>
 </table>
 <h3 id="cosmos relationship object:MHTERM">MHTERM <span class="muted">(5)</span></h3>
-<p class="where">Rows of cdisc_sdtm_dataset_specializations_latest with sdtm_variable "MHTERM": domain MH in 26 distinct vlm_group_id.</p>
-<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>Rows: vlm_group_id (by domain)</th></tr>
-<tr><td>no link</td><td>MHCAT</td><td>groups values in</td><td>GROUPS</td><td>MH (1): <span title="Medical History Prespecified: Diabetic Hyperglycemic Hyperosmolar Syndrome Diagnosis">MHDIABHGHSYDDIAG</span></td></tr>
-<tr><td>no link</td><td>MHDECOD</td><td>is a dictionary-derived term for the value in</td><td>IS_DERIVED_FROM</td><td>MH (1): <span title="Medical History Prespecified: Diabetic Hyperglycemic Hyperosmolar Syndrome Diagnosis">MHDIABHGHSYDDIAG</span></td></tr>
-<tr><td>no link</td><td>MHOCCUR</td><td>indicates occurrence of the value in</td><td>IS_INDICATOR_FOR</td><td>MH (1): <span title="Medical History Prespecified: Diabetic Hyperglycemic Hyperosmolar Syndrome Diagnosis">MHDIABHGHSYDDIAG</span></td></tr>
-<tr><td>no link</td><td>MHPRESP</td><td>indicates pre-specification of the value in</td><td>IS_INDICATOR_FOR</td><td>MH (1): <span title="Medical History Prespecified: Diabetic Hyperglycemic Hyperosmolar Syndrome Diagnosis">MHDIABHGHSYDDIAG</span></td></tr>
-<tr><td>no link</td><td>MHSTDTC</td><td>is the start date for</td><td>IS_TIMING_FOR</td><td>MH (1): <span title="Medical History Prespecified: Diabetic Hyperglycemic Hyperosmolar Syndrome Diagnosis">MHDIABHGHSYDDIAG</span></td></tr>
+<p class="where">Rows of cdisc_sdtm_dataset_specializations_latest (Package 20) with sdtm_variable "MHTERM", by domain: MH: 26.</p>
+<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>MHCAT</td><td>groups values in</td><td>GROUPS</td><td>2026-11-02</td><td>MH (1): <span title="Medical History Prespecified: Diabetic Hyperglycemic Hyperosmolar Syndrome Diagnosis">MHDIABHGHSYDDIAG/MHCAT</span></td></tr>
+<tr><td>no link</td><td>MHDECOD</td><td>is a dictionary-derived term for the value in</td><td>IS_DERIVED_FROM</td><td>2026-11-02</td><td>MH (1): <span title="Medical History Prespecified: Diabetic Hyperglycemic Hyperosmolar Syndrome Diagnosis">MHDIABHGHSYDDIAG/MHDECOD</span></td></tr>
+<tr><td>no link</td><td>MHOCCUR</td><td>indicates occurrence of the value in</td><td>IS_INDICATOR_FOR</td><td>2026-11-02</td><td>MH (1): <span title="Medical History Prespecified: Diabetic Hyperglycemic Hyperosmolar Syndrome Diagnosis">MHDIABHGHSYDDIAG/MHOCCUR</span></td></tr>
+<tr><td>no link</td><td>MHPRESP</td><td>indicates pre-specification of the value in</td><td>IS_INDICATOR_FOR</td><td>2026-11-02</td><td>MH (1): <span title="Medical History Prespecified: Diabetic Hyperglycemic Hyperosmolar Syndrome Diagnosis">MHDIABHGHSYDDIAG/MHPRESP</span></td></tr>
+<tr><td>no link</td><td>MHSTDTC</td><td>is the start date for</td><td>IS_TIMING_FOR</td><td>2026-11-02</td><td>MH (1): <span title="Medical History Prespecified: Diabetic Hyperglycemic Hyperosmolar Syndrome Diagnosis">MHDIABHGHSYDDIAG/MHSTDTC</span></td></tr>
 </table>
 <h3 id="cosmos relationship object:PRTRT">PRTRT <span class="muted">(5)</span></h3>
-<p class="where">Rows of cdisc_sdtm_dataset_specializations_latest with sdtm_variable "PRTRT": domain PR in 34 distinct vlm_group_id.</p>
-<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>Rows: vlm_group_id (by domain)</th></tr>
-<tr><td>object in another domain than subject</td><td>TUREFID</td><td>identifies the image from the procedure in</td><td>IDENTIFIES_PRODUCT_IN</td><td>TU (5): <span title="Tumor Merged">TUMERGE</span>, <span title="Tumor Merged (RECIST 1.1 Classification)">TUMERGE_RECIST1_1</span>, <span title="Tumor Identification">TUMIDENT</span>, <span title="Tumor Split">TUSPLIT</span>, <span title="Tumor Split (RECIST 1.1 Classification)">TUSPLIT_RECIST1_1</span></td></tr>
+<p class="where">Rows of cdisc_sdtm_dataset_specializations_latest (Package 20) with sdtm_variable "PRTRT", by domain: PR: 34.</p>
+<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>object in another domain than subject</td><td>TUREFID</td><td>identifies the image from the procedure in</td><td>IDENTIFIES_PRODUCT_IN</td><td>2026-05-26</td><td>TU (5): <span title="Tumor Merged">TUMERGE/TUREFID</span>, <span title="Tumor Merged (RECIST 1.1 Classification)">TUMERGE_RECIST1_1/TUREFID</span>, <span title="Tumor Identification">TUMIDENT/TUREFID</span>, <span title="Tumor Split">TUSPLIT/TUREFID</span>, <span title="Tumor Split (RECIST 1.1 Classification)">TUSPLIT_RECIST1_1/TUREFID</span></td></tr>
 </table>
 <h3 id="cosmos relationship object:TRLNKGRP">TRLNKGRP <span class="muted">(5)</span></h3>
-<p class="where">Rows of cdisc_sdtm_dataset_specializations_latest with sdtm_variable "TRLNKGRP": domain TR in 9 distinct vlm_group_id.</p>
-<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>Rows: vlm_group_id (by domain)</th></tr>
-<tr><td>object in another domain than subject</td><td>RSLNKGRP</td><td>identifies overall response supported by tumor assessments identified by</td><td>GROUPS_BY</td><td>RS (5): <span title="Best Overall Response (RECIST 1.1)">BESTRESP</span>, <span title="Overall Response (RECIST 1.1)">OVRLRESP</span>, <span title="Overall Response (Lugano Classfication)">OVRLRESP_LUGANO</span>, <span title="Overall Response (Rano)">OVRLRESP_RANO</span>, <span title="Radiologic Response (Rano)">RDIORESP_RANO</span></td></tr>
+<p class="where">Rows of cdisc_sdtm_dataset_specializations_latest (Package 20) with sdtm_variable "TRLNKGRP", by domain: TR: 9.</p>
+<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>object in another domain than subject</td><td>RSLNKGRP</td><td>identifies overall response supported by tumor assessments identified by</td><td>GROUPS_BY</td><td>2026-05-26</td><td>RS (5): <span title="Best Overall Response (RECIST 1.1)">BESTRESP/RSLNKGRP</span>, <span title="Overall Response (RECIST 1.1)">OVRLRESP/RSLNKGRP</span>, <span title="Overall Response (Lugano Classfication)">OVRLRESP_LUGANO/RSLNKGRP</span>, <span title="Overall Response (Rano)">OVRLRESP_RANO/RSLNKGRP</span>, <span title="Radiologic Response (Rano)">RDIORESP_RANO/RSLNKGRP</span></td></tr>
 </table>
 <h3 id="cosmos relationship object:AEDECODE">AEDECODE <span class="muted">(2)</span></h3>
-<p class="where">No row of cdisc_sdtm_dataset_specializations_latest has sdtm_variable "AEDECODE".</p>
-<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>Rows: vlm_group_id (by domain)</th></tr>
-<tr><td>no link</td><td>AETERM</td><td>is original text for</td><td>IS_ORIGINAL_TEXT_FOR</td><td>AE (2): <span title="Adverse Event Free Text Format">AE</span>, <span title="Adverse Event Prespecified">AEPRESP</span></td></tr>
+<p class="where">No row of cdisc_sdtm_dataset_specializations_latest (Package 20) has sdtm_variable "AEDECODE".</p>
+<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>AETERM</td><td>is original text for</td><td>IS_ORIGINAL_TEXT_FOR</td><td>2025-07-01</td><td>AE (2): <span title="Adverse Event Free Text Format">AE/AETERM</span>, <span title="Adverse Event Prespecified">AEPRESP/AETERM</span></td></tr>
 </table>
 <h3 id="cosmos relationship object:BETERM">BETERM <span class="muted">(2)</span></h3>
-<p class="where">Rows of cdisc_sdtm_dataset_specializations_latest with sdtm_variable "BETERM": domain BE in 6 distinct vlm_group_id.</p>
-<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>Rows: vlm_group_id (by domain)</th></tr>
-<tr><td>no link</td><td>BECAT</td><td>groups values in</td><td>GROUPS</td><td>BE (1): <span title="Biospecimen Collection">COLLECTING</span></td></tr>
-<tr><td>no link</td><td>BESPEC</td><td>is the material type of the subject of the activity in</td><td>IS_ATTRIBUTE_FOR</td><td>BE (1): <span title="Biospecimen Collection">COLLECTING</span></td></tr>
+<p class="where">Rows of cdisc_sdtm_dataset_specializations_latest (Package 20) with sdtm_variable "BETERM", by domain: BE: 6.</p>
+<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>BECAT</td><td>groups values in</td><td>GROUPS</td><td>2026-05-26</td><td>BE (1): <span title="Biospecimen Collection">COLLECTING/BECAT</span></td></tr>
+<tr><td>no link</td><td>BESPEC</td><td>is the material type of the subject of the activity in</td><td>IS_ATTRIBUTE_FOR</td><td>2026-05-26</td><td>BE (1): <span title="Biospecimen Collection">COLLECTING/BESPEC</span></td></tr>
 </table>
 <h3 id="cosmos relationship object:MHDECOD">MHDECOD <span class="muted">(1)</span></h3>
-<p class="where">Rows of cdisc_sdtm_dataset_specializations_latest with sdtm_variable "MHDECOD": domain MH in 26 distinct vlm_group_id.</p>
-<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>Rows: vlm_group_id (by domain)</th></tr>
-<tr><td>no link</td><td>MHTERM</td><td>is original text for</td><td>IS_ORIGINAL_TEXT_FOR</td><td>MH (1): <span title="Medical History Prespecified: Diabetic Hyperglycemic Hyperosmolar Syndrome Diagnosis">MHHGHSYDDIAG</span></td></tr>
+<p class="where">Rows of cdisc_sdtm_dataset_specializations_latest (Package 20) with sdtm_variable "MHDECOD", by domain: MH: 26.</p>
+<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>MHTERM</td><td>is original text for</td><td>IS_ORIGINAL_TEXT_FOR</td><td>2026-11-02</td><td>MH (1): <span title="Medical History Prespecified: Diabetic Hyperglycemic Hyperosmolar Syndrome Diagnosis">MHHGHSYDDIAG/MHTERM</span></td></tr>
 </table>
 <h3 id="cosmos relationship object:SCSTRES">SCSTRES <span class="muted">(1)</span></h3>
-<p class="where">No row of cdisc_sdtm_dataset_specializations_latest has sdtm_variable "SCSTRES".</p>
-<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>Rows: vlm_group_id (by domain)</th></tr>
-<tr><td>no link</td><td>SCSTRESU</td><td>is the unit for the value in</td><td>IS_UNIT_FOR</td><td>SC (1): <span title="SC_Estimated Gestational Age">EGESTAGE</span></td></tr>
+<p class="where">No row of cdisc_sdtm_dataset_specializations_latest (Package 20) has sdtm_variable "SCSTRES".</p>
+<table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>SCSTRESU</td><td>is the unit for the value in</td><td>IS_UNIT_FOR</td><td>2026-11-02</td><td>SC (1): <span title="SC_Estimated Gestational Age">EGESTAGE/SCSTRESU</span></td></tr>
 </table>
 </body></html>

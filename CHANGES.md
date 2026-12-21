@@ -451,3 +451,12 @@ The COSMoS Package 20 review found some points through Link_Check and the review
 **Code.** Three review queries in `examples/`: `review_assigned_value_without_term.rq` (a Dataset Specialization row that assigns a value and names a codelist but gives no assigned term, and whether the codelist has the value; such a row has no key, so Link_Check cannot report it), `review_bc_without_specialization.rq` (BCs that no Dataset Specialization uses, with no child BC and not marked "[RETIRED]"), `review_dec_concept_subsets.rq` (Data Element Concepts whose NCIt concept is in no CDISC subset, with the subsets NCIt gives). `examples/link_check_page.py` writes Link_Check as one HTML page from `linked/link-check.ttl` and `schema/links.yaml`: per link what it states, and every result with its reason as the report gives it; the results of "cosmos relationship object" grouped by Value, with where the Value is a variable of a Dataset Specialization in the same table. The llms.txt text in `cfa.catalog` names the queries and the page.
 
 **Content.** The results of the five review queries for the current pins (the two existing ones now state their Package 20 result), the Link_Check page, llms.txt; README, the cookbook README, the pages README and the start page name them.
+
+## Link_Check page: every link grouped by Value (2026-12-21)
+
+The Link_Check page was hard to read as one row per result. Every link is now shown grouped by Value, as "cosmos relationship object" already was.
+
+**Code.** `examples/link_check_page.py`: per Value, where the Value occurs in the target table (or, for a link whose rule makes the key from the row or splits the cell, the reason the report gives), the target table named with its pinned version, then one line per result with the key columns and package_date, listing the rows that give the Value. The summary table counts Values too. The page reads only the public base graphs.
+
+**Content.** The Link_Check page rebuilt.
+
