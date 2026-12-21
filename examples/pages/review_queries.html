@@ -17,12 +17,15 @@ summary { cursor: pointer; margin: 0.3em 0; } .muted { color: #666; }
 <tr><td><a href="#review_assigned_value_without_term">review_assigned_value_without_term</a></td><td>Dataset Specialization variable rows that assign a value and name a codelist, but give no assigned term (no NCIt code for the value).</td><td class="n">17</td></tr>
 <tr><td><a href="#review_dec_data_type_valid_values">review_dec_data_type_valid_values</a></td><td>Data Element Concept rows of the Biomedical Concept table whose data_type is not one of the valid values of the COSMoS curation guidelines.</td><td class="n">8</td></tr>
 <tr><td><a href="#review_dss_valid_values">review_dss_valid_values</a></td><td>Dataset Specialization rows with a cell whose value is not one of the valid values the COSMoS curation guidelines give for that column.</td><td class="n">0</td></tr>
+<tr><td><a href="#review_findings_topic_assigned_value">review_findings_topic_assigned_value</a></td><td>Dataset Specialization Topic rows for a --TESTCD variable with no assigned value.</td><td class="n">0</td></tr>
+<tr><td><a href="#review_lowest_level_bc_without_dec">review_lowest_level_bc_without_dec</a></td><td>Biomedical Concepts at the lowest level of the BC hierarchy that have no Data Element Concept.</td><td class="n">6</td></tr>
 <tr><td><a href="#review_required_cells">review_required_cells</a></td><td>rows of the COSMoS BC table and Dataset Specialization table with no value in a column that the COSMoS curation guidelines mark Required.</td><td class="n">0</td></tr>
 <tr><td><a href="#review_result_scales_valid_values">review_result_scales_valid_values</a></td><td>Biomedical Concept rows whose result_scales give a value that is not one of the valid Result Scale entries of the COSMoS curation guidelines.</td><td class="n">0</td></tr>
 </table>
 <h2 id="review_assigned_value_without_term">review_assigned_value_without_term <span class="muted">(17 rows)</span></h2>
 <p><b>Dataset Specialization variable rows that assign a value and name a codelist, but give no assigned term (no NCIt code for the value).</b></p>
 <p class="comment">Such a row has no published key for its value, so no link is tried and Link_Check cannot report it. Returned: the row&#x27;s cells codelist, codelist_submission_value and assigned_value as published, and in_codelist: &quot;yes&quot; if the SDTM CT codelist the row links to (link: cosmos dataset specialization to codelist) has a term row with that CDISC Submission Value, else &quot;no&quot;; and codelist_extensible: that codelist&#x27;s cell &quot;Codelist Extensible (Yes/No)&quot; as published in SDTM CT. A row without a codelist (assigned_value only, such as a --CAT text) is not returned.</p>
+<p class="comment">Rule: &quot;BC Curation Principles and Completion GLs.xlsx&quot; (pinned in Reference_Versions.json), sheet &quot;Curation Principles&quot;, Assigned Value: &quot;An assigned value is usually a value in an SDTM codelist, and the submission value should be used.&quot; (B74); &quot;An assigned value may be included when it is not associated with a codelist, e.g., --CAT, etc.&quot; (B75). Sheet &quot;Curation and Mapping Guidelines&quot;: &quot;Assigned term is the NCI term C-code&quot; (B65); &quot;Enter an Assigned Value that aligns with the associated Assigned Term.&quot; (B66).</p>
 <p class="muted"><a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/review_assigned_value_without_term.rq">review_assigned_value_without_term.rq</a> · <a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/cookbook/results/review_assigned_value_without_term.csv">review_assigned_value_without_term.csv</a></p>
 <details><summary>Query</summary><pre># Review query: Dataset Specialization variable rows that assign a value and name a codelist,
 # but give no assigned term (no NCIt code for the value).
@@ -33,6 +36,13 @@ summary { cursor: pointer; margin: 0.3em 0; } .muted { color: #666; }
 # specialization to codelist) has a term row with that CDISC Submission Value, else &quot;no&quot;; and
 # codelist_extensible: that codelist&#x27;s cell &quot;Codelist Extensible (Yes/No)&quot; as published in SDTM CT.
 # A row without a codelist (assigned_value only, such as a --CAT text) is not returned.
+#
+# Rule: &quot;BC Curation Principles and Completion GLs.xlsx&quot; (pinned in Reference_Versions.json),
+# sheet &quot;Curation Principles&quot;, Assigned Value: &quot;An assigned value is usually a value in an SDTM
+# codelist, and the submission value should be used.&quot; (B74); &quot;An assigned value may be included
+# when it is not associated with a codelist, e.g., --CAT, etc.&quot; (B75). Sheet &quot;Curation and
+# Mapping Guidelines&quot;: &quot;Assigned term is the NCI term C-code&quot; (B65); &quot;Enter an Assigned Value
+# that aligns with the associated Assigned Term.&quot; (B66).
 
 SELECT ?domain ?vlm_group_id ?sdtm_variable ?codelist ?codelist_submission_value ?assigned_value ?in_codelist ?codelist_extensible
 WHERE {
@@ -147,6 +157,69 @@ WHERE {
 ORDER BY ?column ?domain ?vlm_group_id ?sdtm_variable
 </pre></details>
 <table><tr><th>domain</th><th>vlm_group_id</th><th>sdtm_variable</th><th>column</th><th>value</th></tr>
+</table>
+<h2 id="review_findings_topic_assigned_value">review_findings_topic_assigned_value <span class="muted">(0 rows)</span></h2>
+<p><b>Dataset Specialization Topic rows for a --TESTCD variable with no assigned value.</b></p>
+<p class="comment">Rule: &quot;BC Curation Principles and Completion GLs.xlsx&quot; (pinned in Reference_Versions.json), sheet &quot;Curation Principles&quot;, SDTM Dataset Specialization Principles: &quot;The Topic variable for findings classification will always include an assigned value&quot; (B34); &quot;Dataset Specializations for the CDISC finding classification must include the topic (--TESTCD) describing what is being measured&quot; (B38). The SDTM class of a domain is not in the public COSMoS export (it is in the SDTMIG, sign-in content), so the findings Topic is read as B38 names it: a row whose role is Topic and whose sdtm_variable ends in TESTCD. Returned: domain, vlm_group_id and sdtm_variable.</p>
+<p class="muted"><a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/review_findings_topic_assigned_value.rq">review_findings_topic_assigned_value.rq</a> · <a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/cookbook/results/review_findings_topic_assigned_value.csv">review_findings_topic_assigned_value.csv</a></p>
+<details><summary>Query</summary><pre># Review query: Dataset Specialization Topic rows for a --TESTCD variable with no assigned value.
+#
+# Rule: &quot;BC Curation Principles and Completion GLs.xlsx&quot; (pinned in Reference_Versions.json),
+# sheet &quot;Curation Principles&quot;, SDTM Dataset Specialization Principles: &quot;The Topic variable for
+# findings classification will always include an assigned value&quot; (B34); &quot;Dataset
+# Specializations for the CDISC finding classification must include the topic (--TESTCD)
+# describing what is being measured&quot; (B38). The SDTM class of a domain is not in the public
+# COSMoS export (it is in the SDTMIG, sign-in content), so the findings Topic is read as B38
+# names it: a row whose role is Topic and whose sdtm_variable ends in TESTCD. Returned: domain,
+# vlm_group_id and sdtm_variable.
+
+SELECT ?domain ?vlm_group_id ?sdtm_variable
+WHERE {
+    ?row &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#role&gt; &quot;Topic&quot; ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable&gt; ?sdtm_variable ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#domain&gt; ?domain ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_group_id&gt; ?vlm_group_id .
+    FILTER(STRENDS(?sdtm_variable, &quot;TESTCD&quot;))
+    FILTER NOT EXISTS { ?row &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#assigned_value&gt; ?v }
+}
+ORDER BY ?domain ?vlm_group_id
+</pre></details>
+<table><tr><th>domain</th><th>vlm_group_id</th><th>sdtm_variable</th></tr>
+</table>
+<h2 id="review_lowest_level_bc_without_dec">review_lowest_level_bc_without_dec <span class="muted">(6 rows)</span></h2>
+<p><b>Biomedical Concepts at the lowest level of the BC hierarchy that have no Data Element Concept.</b></p>
+<p class="comment">Rule: &quot;BC Curation Principles and Completion GLs.xlsx&quot; (pinned in Reference_Versions.json), sheet &quot;Curation Principles&quot;, Conceptual BC Principles: &quot;BCs which are at the lowest level within a hierarchy should include DECs, e.g., systolic blood pressure will include decs, but the parent Blood Pressure BC will not.&quot; (B27; also B13). A BC is at the lowest level when no row of the BC table names its bc_id as parent_bc_id. A BC has a DEC when a row of the BC table with its bc_id has a dec_id. A BC whose short_name ends in &quot;[RETIRED]&quot;, the marker COSMoS publishes for a retired BC, is not returned (Link_Check reports the links to retired BCs). Returned: bc_id and short_name as published.</p>
+<p class="muted"><a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/review_lowest_level_bc_without_dec.rq">review_lowest_level_bc_without_dec.rq</a> · <a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/cookbook/results/review_lowest_level_bc_without_dec.csv">review_lowest_level_bc_without_dec.csv</a></p>
+<details><summary>Query</summary><pre># Review query: Biomedical Concepts at the lowest level of the BC hierarchy that have no Data
+# Element Concept.
+#
+# Rule: &quot;BC Curation Principles and Completion GLs.xlsx&quot; (pinned in Reference_Versions.json),
+# sheet &quot;Curation Principles&quot;, Conceptual BC Principles: &quot;BCs which are at the lowest level
+# within a hierarchy should include DECs, e.g., systolic blood pressure will include decs, but
+# the parent Blood Pressure BC will not.&quot; (B27; also B13). A BC is at the lowest level when no
+# row of the BC table names its bc_id as parent_bc_id. A BC has a DEC when a row of the BC
+# table with its bc_id has a dec_id. A BC whose short_name ends in &quot;[RETIRED]&quot;, the marker COSMoS
+# publishes for a retired BC, is not returned (Link_Check reports the links to retired BCs).
+# Returned: bc_id and short_name as published.
+
+SELECT DISTINCT ?bc_id ?short_name
+WHERE {
+    ?row &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#bc_id&gt; ?bc_id ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#short_name&gt; ?short_name .
+    FILTER(!STRENDS(?short_name, &quot;[RETIRED]&quot;))
+    FILTER NOT EXISTS { ?child &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#parent_bc_id&gt; ?bc_id }
+    FILTER NOT EXISTS { ?dec &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#bc_id&gt; ?bc_id ;
+                             &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#dec_id&gt; ?d }
+}
+ORDER BY ?bc_id
+</pre></details>
+<table><tr><th>bc_id</th><th>short_name</th></tr>
+<tr><td>C125755</td><td>AJCC Cancer Staging Manual 7th Edition</td></tr>
+<tr><td>C71465</td><td>Intervention Duration</td></tr>
+<tr><td>C74588</td><td>Protocol Milestone</td></tr>
+<tr><td>C74957</td><td>Mixed Category Laboratory Procedure</td></tr>
+<tr><td>C81250</td><td>Functional Assessment</td></tr>
+<tr><td>C81969</td><td>Immunoglobulin A Measurement</td></tr>
 </table>
 <h2 id="review_required_cells">review_required_cells <span class="muted">(0 rows)</span></h2>
 <p><b>rows of the COSMoS BC table and Dataset Specialization table with no value in a column that the COSMoS curation guidelines mark Required.</b></p>

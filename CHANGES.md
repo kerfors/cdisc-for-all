@@ -498,3 +498,11 @@ The first review queries that test a rule of the pinned COSMoS curation guidelin
 **Code.** `examples/review_required_cells.rq`: BC table and Dataset Specialization table rows with no value in a column the guidelines mark Required. A BC table row without a dec_id is a BC without Data Element Concepts (the Curation Principles: a parent BC does not include DECs), so its DEC columns are not tested; Dataset Specialization data_type, required only on vlm_target rows, is left to a conditional query. The llms.txt text in `cfa.catalog` names the query.
 
 **Content.** Its result for the current pins, the review queries page, llms.txt; README and the cookbook README name it.
+
+## Review queries: two Curation Principles, and the rule of the assigned-value query (2026-12-21)
+
+Of the conditional rules in the guidelines, only those about the meaning of the content are kept as review queries; the Define-XML attributes (data_type, origin, mandatory flags, length) and naming conventions are operational and not tested.
+
+**Code.** `examples/review_findings_topic_assigned_value.rq` (a Topic row for a --TESTCD variable without an assigned value; the SDTM class is not in the public export, so the findings Topic is read as the rule names it, --TESTCD) and `examples/review_lowest_level_bc_without_dec.rq` (a BC that no BC names as parent and that has no Data Element Concept; a BC marked "[RETIRED]" is not returned). The comment of `review_assigned_value_without_term.rq` quotes the guideline cells on assigned values it rests on. The llms.txt text in `cfa.catalog` names the queries.
+
+**Content.** Their results for the current pins, the review queries page, llms.txt; README and the cookbook README name them.
