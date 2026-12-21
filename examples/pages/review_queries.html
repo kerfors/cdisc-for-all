@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>cdisc-for-all: review queries</title>
+<style>
+body { font-family: system-ui, sans-serif; margin: 2em auto; max-width: 75em; padding: 0 1em; color: #222; }
+h1 { font-size: 1.5em; } h2 { font-size: 1.15em; margin-top: 2em; border-bottom: 1px solid #ccc; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88em; margin: 0.5em 0 1em; }
+th, td { border: 1px solid #ddd; padding: 0.25em 0.5em; text-align: left; vertical-align: top; }
+th { background: #f3f3f3; } td.n { text-align: right; }
+p.comment { font-size: 0.92em; color: #333; white-space: pre-line; margin: 0.4em 0; }
+pre { background: #f7f7f7; padding: 0.6em; font-size: 0.82em; overflow-x: auto; }
+summary { cursor: pointer; margin: 0.3em 0; } .muted { color: #666; }
+</style></head><body>
+<h1>Review queries</h1>
+<p>Questions asked of the published content, as SPARQL over the published graphs, with their results for the current pins (as checked by <code>examples/cookbook/run.py</code>). A row is a place to look, not a finding of this repository. Every place where a stated link does not resolve is on the <a href="link_check.html">Link_Check page</a>; these queries ask what Link_Check cannot.</p>
+<table><tr><th>Query</th><th>Question</th><th class="n">Rows</th></tr>
+<tr><td><a href="#review_assigned_value_without_term">review_assigned_value_without_term</a></td><td>Dataset Specialization variable rows that assign a value and name a codelist, but give no assigned term (no NCIt code for the value).</td><td class="n">17</td></tr>
+<tr><td><a href="#review_bc_without_specialization">review_bc_without_specialization</a></td><td>BCs that no Dataset Specialization uses and that have no child BC, and whose short name does not carry the annotation &quot;[RETIRED]&quot;.</td><td class="n">191</td></tr>
+<tr><td><a href="#review_dec_concept_subsets">review_dec_concept_subsets</a></td><td>the Data Element Concepts of COSMoS whose NCIt concept is in no CDISC subset, with the subsets NCIt gives for it.</td><td class="n">83</td></tr>
+<tr><td><a href="#review_testcd_vs_bc">review_testcd_vs_bc</a></td><td>Dataset Specializations whose test code has another NCIt concept than their BC, and how NCIt relates the two concepts.</td><td class="n">7</td></tr>
+<tr><td><a href="#review_unit_same_bc_specimen">review_unit_same_bc_specimen</a></td><td>pairs of Dataset Specializations with the same BC and the same specimen whose standard units (--STRESU) have different NCIt concepts.</td><td class="n">1</td></tr>
+</table>
+<h2 id="review_assigned_value_without_term">review_assigned_value_without_term <span class="muted">(17 rows)</span></h2>
+<p><b>Dataset Specialization variable rows that assign a value and name a codelist, but give no assigned term (no NCIt code for the value).</b></p>
+<p class="comment">A review query asks a question of the published content. Its answer is not published content: a row is a place to look, not a finding of this repository. Run it over the union of the published base graphs (base/&lt;source&gt;/&lt;source&gt;.ttl), the link graphs (linked/links.ttl, linked/by-rule.ttl) and the COSMoS model graph (linked/cosmos-model.ttl). No sign-in content is used.</p>
+<p class="comment">Such a row has no published key for its value, so no link is tried and Link_Check cannot report it. Returned: the row&#x27;s cells codelist, codelist_submission_value and assigned_value as published, and in_codelist: &quot;yes&quot; if the SDTM CT codelist the row links to (link: cosmos dataset specialization to codelist) has a term row with that CDISC Submission Value, else &quot;no&quot;. A row without a codelist (assigned_value only, such as a --CAT text) is not returned.</p>
+<p class="comment">COSMoS Package 20 with SDTM CT 2026-09-25: 17 rows, none whose value is in the codelist: the FA tests of five HE Specializations (ALCPFHE, DSDVPFHE, ILLPFHE, MEALPFHE, PAPFHE), ISTSTDTL DETECTION (MBABSARS2DET, MBABTPLABDET), MKMETHOD GREULICH AND PYLE (GPBAEST), and QSCAT TTS ACCEPTABILITY SURVEY - LZZT (four PATCHSURVEY* Specializations).</p>
+<p class="muted"><a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/review_assigned_value_without_term.rq">review_assigned_value_without_term.rq</a> · <a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/cookbook/results/review_assigned_value_without_term.csv">review_assigned_value_without_term.csv</a></p>
+<details><summary>Query</summary><pre># Review query: Dataset Specialization variable rows that assign a value and name a codelist,
+# but give no assigned term (no NCIt code for the value).
+#
+# A review query asks a question of the published content. Its answer is not published
+# content: a row is a place to look, not a finding of this repository. Run it over the union
+# of the published base graphs (base/&lt;source&gt;/&lt;source&gt;.ttl), the link graphs (linked/links.ttl,
+# linked/by-rule.ttl) and the COSMoS model graph (linked/cosmos-model.ttl). No sign-in content
+# is used.
+#
+# Such a row has no published key for its value, so no link is tried and Link_Check cannot
+# report it. Returned: the row&#x27;s cells codelist, codelist_submission_value and assigned_value as
+# published, and in_codelist: &quot;yes&quot; if the SDTM CT codelist the row links to (link: cosmos dataset
+# specialization to codelist) has a term row with that CDISC Submission Value, else &quot;no&quot;.
+# A row without a codelist (assigned_value only, such as a --CAT text) is not returned.
+#
+# COSMoS Package 20 with SDTM CT 2026-09-25: 17 rows, none whose value is in the codelist: the FA
+# tests of five HE Specializations (ALCPFHE, DSDVPFHE, ILLPFHE, MEALPFHE, PAPFHE), ISTSTDTL DETECTION
+# (MBABSARS2DET, MBABTPLABDET), MKMETHOD GREULICH AND PYLE (GPBAEST), and QSCAT
+# TTS ACCEPTABILITY SURVEY - LZZT (four PATCHSURVEY* Specializations).
+
+SELECT ?domain ?vlm_group_id ?sdtm_variable ?codelist ?codelist_submission_value ?assigned_value ?in_codelist
+WHERE {
+    ?row &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#assigned_value&gt; ?assigned_value ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#codelist&gt; ?codelist ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#domain&gt; ?domain ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_group_id&gt; ?vlm_group_id ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable&gt; ?sdtm_variable .
+    FILTER NOT EXISTS { ?row &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#assigned_term&gt; ?t }
+    OPTIONAL { ?row &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#codelist_submission_value&gt; ?codelist_submission_value }
+    OPTIONAL { ?row &lt;https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_sdtm_dataset_specializations_latest#codelist&gt; ?cl_row .
+               ?cl_row &lt;https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#Code&gt; ?cl_code }
+    BIND(IF(EXISTS {
+        ?term &lt;https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#Codelist%20Code&gt; ?cl_code ;
+              &lt;https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#CDISC%20Submission%20Value&gt; ?assigned_value .
+    }, &quot;yes&quot;, &quot;no&quot;) AS ?in_codelist)
+}
+ORDER BY ?in_codelist ?domain ?vlm_group_id ?sdtm_variable
+</pre></details>
+<table><tr><th>domain</th><th>vlm_group_id</th><th>sdtm_variable</th><th>codelist</th><th>codelist_submission_value</th><th>assigned_value</th><th>in_codelist</th></tr>
+<tr><td>FA</td><td>ALCPFHE</td><td>FATEST</td><td>C101833</td><td>FATEST</td><td>Alcohol Consumption as a Precip Factor</td><td>no</td></tr>
+<tr><td>FA</td><td>ALCPFHE</td><td>FATESTCD</td><td>C101832</td><td>FATESTCD</td><td>ALCPF</td><td>no</td></tr>
+<tr><td>FA</td><td>DSDVPFHE</td><td>FATEST</td><td>C101833</td><td>FATEST</td><td>Dosing Deviation as a Precip Factor</td><td>no</td></tr>
+<tr><td>FA</td><td>DSDVPFHE</td><td>FATESTCD</td><td>C101832</td><td>FATESTCD</td><td>DSDVPF</td><td>no</td></tr>
+<tr><td>FA</td><td>ILLPFHE</td><td>FATEST</td><td>C101833</td><td>FATEST</td><td>Concurrent Illness as a Precip Factor</td><td>no</td></tr>
+<tr><td>FA</td><td>ILLPFHE</td><td>FATESTCD</td><td>C101832</td><td>FATESTCD</td><td>ILLPF</td><td>no</td></tr>
+<tr><td>FA</td><td>MEALPFHE</td><td>FATEST</td><td>C101833</td><td>FATEST</td><td>Meal Variance as a Precip Factor</td><td>no</td></tr>
+<tr><td>FA</td><td>MEALPFHE</td><td>FATESTCD</td><td>C101832</td><td>FATESTCD</td><td>MEALPF</td><td>no</td></tr>
+<tr><td>FA</td><td>PAPFHE</td><td>FATEST</td><td>C101833</td><td>FATEST</td><td>Physical Activity as a Precip Factor</td><td>no</td></tr>
+<tr><td>FA</td><td>PAPFHE</td><td>FATESTCD</td><td>C101832</td><td>FATESTCD</td><td>PAPF</td><td>no</td></tr>
+<tr><td>IS</td><td>MBABSARS2DET</td><td>ISTSTDTL</td><td>C189267</td><td>ISFTSDTL</td><td>DETECTION</td><td>no</td></tr>
+<tr><td>IS</td><td>MBABTPLABDET</td><td>ISTSTDTL</td><td>C189267</td><td>ISFTSDTL</td><td>DETECTION</td><td>no</td></tr>
+<tr><td>MK</td><td>GPBAEST</td><td>MKMETHOD</td><td>C85492</td><td>METHOD</td><td>GREULICH AND PYLE</td><td>no</td></tr>
+<tr><td>QS</td><td>PATCHSURVEYACCEPTABILITY</td><td>QSCAT</td><td>C100129</td><td>QSCAT</td><td>TTS ACCEPTABILITY SURVEY - LZZT</td><td>no</td></tr>
+<tr><td>QS</td><td>PATCHSURVEYAPPEARANCE</td><td>QSCAT</td><td>C100129</td><td>QSCAT</td><td>TTS ACCEPTABILITY SURVEY - LZZT</td><td>no</td></tr>
+<tr><td>QS</td><td>PATCHSURVEYDURABILITY</td><td>QSCAT</td><td>C100129</td><td>QSCAT</td><td>TTS ACCEPTABILITY SURVEY - LZZT</td><td>no</td></tr>
+<tr><td>QS</td><td>PATCHSURVEYSIZE</td><td>QSCAT</td><td>C100129</td><td>QSCAT</td><td>TTS ACCEPTABILITY SURVEY - LZZT</td><td>no</td></tr>
+</table>
+<h2 id="review_bc_without_specialization">review_bc_without_specialization <span class="muted">(191 rows)</span></h2>
+<p><b>BCs that no Dataset Specialization uses and that have no child BC, and whose short name does not carry the annotation &quot;[RETIRED]&quot;.</b></p>
+<p class="comment">A review query asks a question of the published content. Its answer is not published content: a row is a place to look, not a finding of this repository. A BC without a Specialization is allowed by COSMoS; the question is whether it is still meant to be used. Run it over the union of the published base graphs (base/&lt;source&gt;/&lt;source&gt;.ttl), the link graphs (linked/links.ttl, linked/by-rule.ttl) and the COSMoS model graph (linked/cosmos-model.ttl). No sign-in content is used.</p>
+<p class="comment">A BC is a row of the BC hierarchy table. It is used by a Specialization when a Dataset Specialization row links to it (link: cosmos dataset specialization to biomedical concept); it has a child when another hierarchy row links to it as parent (link: cosmos hierarchy to parent). The test for &quot;[RETIRED]&quot; is on bc_short_name as published.</p>
+<p class="comment">COSMoS Package 20: 191 BCs, 121 of them with first category QRS; among the others C181502 Greulich and Pyle Bone Age Estimation, whose Specialization GPBAEST moved to C228309 in Package 20.</p>
+<p class="muted"><a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/review_bc_without_specialization.rq">review_bc_without_specialization.rq</a> · <a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/cookbook/results/review_bc_without_specialization.csv">review_bc_without_specialization.csv</a></p>
+<details><summary>Query</summary><pre># Review query: BCs that no Dataset Specialization uses and that have no child BC,
+# and whose short name does not carry the annotation &quot;[RETIRED]&quot;.
+#
+# A review query asks a question of the published content. Its answer is not published
+# content: a row is a place to look, not a finding of this repository. A BC without a
+# Specialization is allowed by COSMoS; the question is whether it is still meant to be used.
+# Run it over the union of the published base graphs (base/&lt;source&gt;/&lt;source&gt;.ttl), the link
+# graphs (linked/links.ttl, linked/by-rule.ttl) and the COSMoS model graph
+# (linked/cosmos-model.ttl). No sign-in content is used.
+#
+# A BC is a row of the BC hierarchy table. It is used by a Specialization when a Dataset
+# Specialization row links to it (link: cosmos dataset specialization to biomedical concept); it
+# has a child when another hierarchy row links to it as parent (link: cosmos hierarchy to parent).
+# The test for &quot;[RETIRED]&quot; is on bc_short_name as published.
+#
+# COSMoS Package 20: 191 BCs, 121 of them with first category QRS; among the others C181502 Greulich and Pyle Bone Age
+# Estimation, whose Specialization GPBAEST moved to C228309 in Package 20.
+
+SELECT ?bc_id ?bc_short_name ?parent_bc_id ?bc_categories
+WHERE {
+    ?bc &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#bc_id&gt; ?bc_id ;
+        &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#bc_short_name&gt; ?bc_short_name .
+    FILTER(!CONTAINS(?bc_short_name, &quot;[RETIRED]&quot;))
+    FILTER NOT EXISTS { ?row &lt;https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_sdtm_dataset_specializations_latest#bc_id&gt; ?bc }
+    FILTER NOT EXISTS { ?child &lt;https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_hierarchy_latest#parent_bc_id&gt; ?bc }
+    OPTIONAL { ?bc &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#parent_bc_id&gt; ?parent_bc_id }
+    OPTIONAL { ?bc &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#bc_categories&gt; ?bc_categories }
+}
+ORDER BY ?bc_id
+</pre></details>
+<p>Grouped by the first value of bc_categories: 28 groups.</p>
+<details><summary>QRS (121)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C100178</td><td>CDISC ADAS-Cog - Word Recall Trial 1 Subscore</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100179</td><td>CDISC ADAS-Cog - Word Recall Trial 2 Subscore</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100180</td><td>CDISC ADAS-Cog - Word Recall Trial 3 Subscore</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100181</td><td>CDISC ADAS-Cog - Word Recall: Word 1</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100182</td><td>CDISC ADAS-Cog - Word Recall: Word 2</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100183</td><td>CDISC ADAS-Cog - Word Recall: Word 3</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100184</td><td>CDISC ADAS-Cog - Word Recall: Word 4</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100185</td><td>CDISC ADAS-Cog - Word Recall: Word 5</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100186</td><td>CDISC ADAS-Cog - Word Recall: Word 6</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100187</td><td>CDISC ADAS-Cog - Word Recall: Word 7</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100188</td><td>CDISC ADAS-Cog - Word Recall: Word 8</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100189</td><td>CDISC ADAS-Cog - Word Recall: Word 9</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100190</td><td>CDISC ADAS-Cog - Word Recall: Word 10</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100192</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: 1</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100193</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: 2</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100194</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: 3</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100195</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: 4</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100196</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: 5</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100197</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: 6</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100198</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: 7</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100199</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: 8</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100200</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: 9</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100201</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: 10</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100202</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: 11</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100203</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: 12</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100204</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: Thumb</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100205</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: Pointer</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100206</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: Middle</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100207</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: Ring</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100208</td><td>CDISC ADAS-Cog - Naming Objects and Fingers: Pinky</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100210</td><td>CDISC ADAS-Cog - Commands: Fist</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100211</td><td>CDISC ADAS-Cog - Commands: Ceiling</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100212</td><td>CDISC ADAS-Cog - Commands: Pencil</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100213</td><td>CDISC ADAS-Cog - Commands: Watch</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100214</td><td>CDISC ADAS-Cog - Commands: Shoulder</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100216</td><td>CDISC ADAS-Cog - Delayed Word Recall: Word 1</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100217</td><td>CDISC ADAS-Cog - Delayed Word Recall: Word 2</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100218</td><td>CDISC ADAS-Cog - Delayed Word Recall: Word 3</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100219</td><td>CDISC ADAS-Cog - Delayed Word Recall: Word 4</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100220</td><td>CDISC ADAS-Cog - Delayed Word Recall: Word 5</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100221</td><td>CDISC ADAS-Cog - Delayed Word Recall: Word 6</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100222</td><td>CDISC ADAS-Cog - Delayed Word Recall: Word 7</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100223</td><td>CDISC ADAS-Cog - Delayed Word Recall: Word 8</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100224</td><td>CDISC ADAS-Cog - Delayed Word Recall: Word 9</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100225</td><td>CDISC ADAS-Cog - Delayed Word Recall: Word 10</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100227</td><td>CDISC ADAS-Cog - Constructional Praxis: Circle</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100228</td><td>CDISC ADAS-Cog - Constructional Praxis: 2 Rectangles</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100229</td><td>CDISC ADAS-Cog - Constructional Praxis: Diamond</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100230</td><td>CDISC ADAS-Cog - Constructional Praxis: Cube</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100231</td><td>CDISC ADAS-Cog - Attempt to Draw</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100233</td><td>CDISC ADAS-Cog - Ideational Praxis: Fold</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100234</td><td>CDISC ADAS-Cog - Ideational Praxis: Insert</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100235</td><td>CDISC ADAS-Cog - Ideational Praxis: Seal</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100236</td><td>CDISC ADAS-Cog - Ideational Praxis: Address</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100237</td><td>CDISC ADAS-Cog - Ideational Praxis: Stamp</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100239</td><td>CDISC ADAS-Cog - Orientation: Full Name</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100240</td><td>CDISC ADAS-Cog - Orientation: Month</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100241</td><td>CDISC ADAS-Cog - Orientation: Date</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100242</td><td>CDISC ADAS-Cog - Orientation: Year</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100243</td><td>CDISC ADAS-Cog - Orientation: Day of Week</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100244</td><td>CDISC ADAS-Cog - Orientation: Season</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100245</td><td>CDISC ADAS-Cog - Orientation: Place</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100246</td><td>CDISC ADAS-Cog - Orientation: Time</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100248</td><td>CDISC ADAS-Cog - Word Recognition Trial 1 Summary Score</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100249</td><td>CDISC ADAS-Cog - Word Recognition Trial 2 Summary Score</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100250</td><td>CDISC ADAS-Cog - Word Recognition Trial 3 Summary Score</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100251</td><td>CDISC ADAS-Cog - Word Recognition: Word 1</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100252</td><td>CDISC ADAS-Cog - Word Recognition: Word 2</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100253</td><td>CDISC ADAS-Cog - Word Recognition: Word 3</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100254</td><td>CDISC ADAS-Cog - Word Recognition: Word 4</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100255</td><td>CDISC ADAS-Cog - Word Recognition: Word 5</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100256</td><td>CDISC ADAS-Cog - Word Recognition: Word 6</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100257</td><td>CDISC ADAS-Cog - Word Recognition: Word 7</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100258</td><td>CDISC ADAS-Cog - Word Recognition: Word 8</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100259</td><td>CDISC ADAS-Cog - Word Recognition: Word 9</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100260</td><td>CDISC ADAS-Cog - Word Recognition: Word 10</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100261</td><td>CDISC ADAS-Cog - Word Recognition: Word 11</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100262</td><td>CDISC ADAS-Cog - Word Recognition: Word 12</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100263</td><td>CDISC ADAS-Cog - Word Recognition: Word 13</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100264</td><td>CDISC ADAS-Cog - Word Recognition: Word 14</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100265</td><td>CDISC ADAS-Cog - Word Recognition: Word 15</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100266</td><td>CDISC ADAS-Cog - Word Recognition: Word 16</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100267</td><td>CDISC ADAS-Cog - Word Recognition: Word 17</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100268</td><td>CDISC ADAS-Cog - Word Recognition: Word 18</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100269</td><td>CDISC ADAS-Cog - Word Recognition: Word 19</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100270</td><td>CDISC ADAS-Cog - Word Recognition: Word 20</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100271</td><td>CDISC ADAS-Cog - Word Recognition: Word 21</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100272</td><td>CDISC ADAS-Cog - Word Recognition: Word 22</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100273</td><td>CDISC ADAS-Cog - Word Recognition: Word 23</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100274</td><td>CDISC ADAS-Cog - Word Recognition: Word 24</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100281</td><td>CDISC ADAS-Cog - Number Cancellation: Correct</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100282</td><td>CDISC ADAS-Cog - Number Cancellation: Errors</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100283</td><td>CDISC ADAS-Cog - Number Cancellation: Remind</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100284</td><td>CDISC ADAS-Cog - Executive Function Maze Summary Score</td><td>C100106</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC;ADAS-Cog CDISC Version Functional Test Question</td></tr>
+<tr><td>C100761</td><td>Brief Psychiatric Rating Scale A Clinical Classification</td><td>C118969</td><td>QRS;Clinical or Research Assessment Classification;Brief Psychiatric Rating Scale A Clinical Classification;BPRS-A;BPRSA1</td></tr>
+<tr><td>C100762</td><td>Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test</td><td>C222259</td><td>QRS;Functional Assessment;Alzheimer&#x27;s Disease Assessment Scale-Cognitive CDISC Version Functional Test;ADAS-Cog;ADC</td></tr>
+<tr><td>C100768</td><td>Karnofsky Performance Status Scale Clinical Classification</td><td>C118969</td><td>QRS;Clinical or Research Assessment Classification;Karnofsky Performance Status Scale Clinical Classification;KPS SCALE;KPSS01</td></tr>
+<tr><td>C102111</td><td>Abnormal Involuntary Movement Scale Clinical Classification</td><td>C118969</td><td>QRS;Clinical or Research Assessment Classification;Abnormal Involuntary Movement Scale Clinical Classification;AIMS;AIMS01</td></tr>
+<tr><td>C102116</td><td>Eastern Cooperative Oncology Group Performance Status Clinical Classification</td><td>C118969</td><td>QRS;Clinical or Research Assessment Classification;Eastern Cooperative Oncology Group Performance Status Clinical Classification;ECOG;ECOG1</td></tr>
+<tr><td>C102117</td><td>European Quality of Life Five Dimension Five Level Scale Questionnaire</td><td>C91105</td><td>QRS;Clinical or Research Assessment Questionnaire;European Quality of Life Five Dimension Five Level Scale Questionnaire;EQ-5D-5L;EQ5D02</td></tr>
+<tr><td>C102118</td><td>Hamilton Anxiety Rating Scale Clinical Classification</td><td>C118969</td><td>QRS;Clinical or Research Assessment Classification;Hamilton Anxiety Rating Scale Clinical Classification;HAM-A;HAMA;HAMA1</td></tr>
+<tr><td>C112522</td><td>Kurtzke Functional Systems Scores Clinical Classification</td><td>C118969</td><td>QRS;Clinical or Research Assessment Classification;Kurtzke Functional Systems Scores Clinical Classification;KFSS;KFSS1</td></tr>
+<tr><td>C115789</td><td>6 Minute Walk Functional Test 2008 Version</td><td>C222260</td><td>QRS;Functional Assessment;6 Minute Walk Functional Test;SIX MINUTE WALK;SIXMW1;6MWT</td></tr>
+<tr><td>C121005</td><td>Acute Physiology and Chronic Health Evaluation II Clinical Classification</td><td>C118969</td><td>QRS;Clinical or Research Assessment Classification;Acute Physiology and Chronic Health Evaluation II Clinical Classification;APACHE II;APCH1</td></tr>
+<tr><td>C121007</td><td>Child-Pugh Clinical Classification</td><td>C118969</td><td>QRS;Clinical or Research Assessment Classification;Child-Pugh Clinical Classification;CHILD-PUGH CLASSIFICATION;Child-Pugh;CPS01;Child-Pugh Clinical Classification Question</td></tr>
+<tr><td>C124703</td><td>Tanner Scale Boy Version</td><td>C82394</td><td>QRS;Clinical or Research Assessment Classification;Tanner Scale-Boy Clinical Classification Question;Tanner Scale Boy Version;TANN02;TANNER SCALE BOY;Tanner Scale-Boy</td></tr>
+<tr><td>C124704</td><td>Tanner Scale Girl Version</td><td>C82394</td><td>QRS;Clinical or Research Assessment Classification;Tanner Scale-Girl Clinical Classification Question;Tanner Scale Girl Version;TANN01;TANNER SCALE GIRL;Tanner Scale Girl Version;Tanner Scale-Girl</td></tr>
+<tr><td>C125755</td><td>AJCC Cancer Staging Manual 7th Edition</td><td>C177561</td><td>QRS;Clinical or Research Assessment Classification;AJCC Cancer Staging Manual 7th Edition Clinical Classification;AJCC V7;AJCC1;AJCC7</td></tr>
+<tr><td>C132532</td><td>Combat Exposure Scale Questionnaire</td><td>C91105</td><td>QRS;Clinical or Research Assessment Questionnaire;Combat Exposure Scale Questionnaire;CES;CES01</td></tr>
+<tr><td>C135738</td><td>Clinical Global Impression Generic Modification Version Questionnaire</td><td>C91105</td><td>QRS;Clinical or Research Assessment Questionnaire;Clinical Global Impression Generic Modification Version Questionnaire;CGI02;CGI</td></tr>
+<tr><td>C135739</td><td>Patient Global Impression Generic Modification Version Questionnaire</td><td>C91105</td><td>QRS;Clinical or Research Assessment Questionnaire;Patient Global Impression Generic Modification Version Questionnaire;PGI;PGI01</td></tr>
+<tr><td>C135814</td><td>CGI Generic Modification Version - Severity</td><td>C135705</td><td>QRS;Clinical or Research Assessment Questionnaire;Clinical Global Impression Generic Modification Version Questionnaire;CGI02;CGI;CGI Generic Modification Version Questionnaire Question</td></tr>
+<tr><td>C135815</td><td>CGI Generic Modification Version - Change</td><td>C135705</td><td>QRS;Clinical or Research Assessment Questionnaire;Clinical Global Impression Generic Modification Version Questionnaire;CGI02;CGI;CGI Generic Modification Version Questionnaire Question</td></tr>
+<tr><td>C135816</td><td>CGI Generic Modification Version - Improvement</td><td>C135705</td><td>QRS;Clinical or Research Assessment Questionnaire;Clinical Global Impression Generic Modification Version Questionnaire;CGI02;CGI;CGI Generic Modification Version Questionnaire Question</td></tr>
+<tr><td>C135817</td><td>PGI Generic Modification Version - Severity</td><td>C135706</td><td>QRS;Clinical or Research Assessment Questionnaire;Patient Global Impression Generic Modification Version Questionnaire;PGI;PGI01;PGI Generic Modification Version Questionnaire Question</td></tr>
+<tr><td>C135818</td><td>PGI Generic Modification Version - Change</td><td>C135706</td><td>QRS;Clinical or Research Assessment Questionnaire;Patient Global Impression Generic Modification Version Questionnaire;PGI;PGI01;PGI Generic Modification Version Questionnaire Question</td></tr>
+<tr><td>C135819</td><td>PGI Generic Modification Version - Improvement</td><td>C135706</td><td>QRS;Clinical or Research Assessment Questionnaire;Patient Global Impression Generic Modification Version Questionnaire;PGI;PGI01;PGI Generic Modification Version Questionnaire Question</td></tr>
+<tr><td>C147589</td><td>ATLAS Score Clinical Classification</td><td>C118969</td><td>QRS;Clinical or Research Assessment Classification;ATLAS Score Clinical Classification;ATLAS;ATLAS1</td></tr>
+<tr><td>C191036</td><td>Harvey-Bradshaw Index Clinical Classification</td><td>C118969</td><td>QRS;Clinical or Research Assessment Classification;Harvey-Bradshaw Index Clinical Classification;HBI;HBI01</td></tr>
+<tr><td>C191039</td><td>Rutgeerts Score Clinical Classification</td><td>C118969</td><td>QRS;Clinical or Research Assessment Classification;Rutgeerts Score Clinical Classification;RUTGEERTS SCORE;RUTG01</td></tr>
+<tr><td>C191040</td><td>Psoriasis Area and Severity Index Fredriksson Version Clinical Classification</td><td>C118969</td><td>QRS;QRS;Clinical or Research Assessment Classification;Psoriasis Area and Severity Index Fredriksson Version Clinical Classification;PASI FREDRIKSSON;PASI03</td></tr>
+</table>
+</details>
+<details><summary>Laboratory Tests (18)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C127127</td><td>4-(Methylnitrosamino)-1-(3-Pyridyl)-1-Butanol</td><td>C45398</td><td>Laboratory Tests;Nitroso Carcinogens;Carcinogenic Nitrosamines</td></tr>
+<tr><td>C128554</td><td>PD-L1 Positive</td><td>C177692</td><td>Laboratory Tests;Immunology Tests;Genetic Testing;Gene Expression Analysis;Gene Products;Genetic Variation;Genetic Variation Analysis</td></tr>
+<tr><td>C147564</td><td>Hormone Resistance</td><td>C36285</td><td>Laboratory Tests;Hormone Measurements;Endocrine Tests;Protein or Enzyme Type Measurements</td></tr>
+<tr><td>C15492</td><td>Estrogen Receptor Positive</td><td>C16150</td><td>Laboratory Tests;Chemistry Tests;Protein or Enzyme Type Measurements;Endocrine Tests;Hormone Measurements</td></tr>
+<tr><td>C15496</td><td>Progesterone Receptor Positive</td><td>C16149</td><td>Laboratory Tests;Chemistry Tests;Endocrine Tests;Hormone Measurements;Protein or Enzyme Type Measurement</td></tr>
+<tr><td>C184481</td><td>Dietary Phosphorus Measurement</td><td>C184335</td><td>Laboratory Tests;Chemistry Tests;Dietary Mineral Measurements</td></tr>
+<tr><td>C199683</td><td>Polychromatic Erythrocyte Count</td><td>C51946</td><td>Laboratory Tests;Hematology Tests;Blood Cell Counts;Erythrocyte Counts</td></tr>
+<tr><td>C200008</td><td>Polychromatic Erythrocytes to Erythrocytes Ratio Measurement</td><td>C51946</td><td>Laboratory Tests;Hematology Tests;Erythrocyte Counts;Blood Cell Count Ratio Measurements</td></tr>
+<tr><td>C200249</td><td>Soluble Interleukin-6 Receptor Subunit Alpha Measurement</td><td>C64430</td><td>Laboratory Tests;Protein or Enzyme Measurements;Chemistry Tests</td></tr>
+<tr><td>C44414</td><td>Nitrosonornicotine</td><td>C45398</td><td>Laboratory Tests;Nitroso Carcinogens;Carcinogenic Nitrosamines</td></tr>
+<tr><td>C74711</td><td>Hepatitis B Surface Antibody Measurement</td><td>C125944</td><td>Laboratory Tests;Immunology Tests;Microbiology Tests</td></tr>
+<tr><td>C74783</td><td>Follicle Stimulating Hormone Measurement</td><td>C75385</td><td>Laboratory Tests;Chemistry Tests;Hormone Measurements</td></tr>
+<tr><td>C74957</td><td>Mixed Category Laboratory Procedure</td><td></td><td>Laboratory Tests;Mixed Category Laboratory Procedure</td></tr>
+<tr><td>C80183</td><td>Glucagon-like Peptide-1 Measurement</td><td>C64430</td><td>Laboratory Tests;Chemistry Tests;Protein or Enzyme Type Measurement</td></tr>
+<tr><td>C81969</td><td>Immunoglobulin A Measurement</td><td></td><td>Laboratory Tests;Immunogenicity Specimen Assessments</td></tr>
+<tr><td>C85540</td><td>Microbial Susceptibility Test</td><td>C49188</td><td>Laboratory Tests;Microbiology Tests;Microbial Susceptibility Tests</td></tr>
+<tr><td>C96660</td><td>Hepatitis B Virus Core Antibody Measurement</td><td>C125944</td><td>Laboratory Tests;Immunology Tests;Microbiology Tests</td></tr>
+<tr><td>C98762</td><td>Natural Killer Cell Count</td><td>C51949</td><td>Laboratory Tests;Hematology Tests;Blood Cell Counts;White Blood Cell Counts</td></tr>
+</table>
+</details>
+<details><summary>Genetic Testing (7)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C146692</td><td>BRCA Mutation Analysis</td><td>C18302</td><td>Genetic Testing;Gene Expression Analysis;Genetic Variation Analysis;Molecular Analysis;Genetic Molecular Analysis</td></tr>
+<tr><td>C18477</td><td>Microarray Analysis</td><td>C19770</td><td>Genetic Testing;Gene Expression Analysis;Molecular Analysis;Genetic Molecular Analysis;Laboratory Procedures</td></tr>
+<tr><td>C19635</td><td>BRCA1 Gene Mutation</td><td>C159204</td><td>Genetic Testing;Gene Expression Analysis;Molecular Analysis;Molecular Genetic Variation;Gene Abnormality</td></tr>
+<tr><td>C19636</td><td>BRCA2 Gene Mutation</td><td>C159204</td><td>Genetic Testing;Gene Expression Analysis;Molecular Analysis;Molecular Genetic Variation;Gene Abnormality</td></tr>
+<tr><td>C53556</td><td>HER2-Positive Breast Carcinoma</td><td></td><td>Genetic Testing;Gene Expression Analysis;Gene Products;Genetic Variation;Genetic Variation Analysis;Cancer Biomarkers</td></tr>
+<tr><td>C68748</td><td>HER2/Neu Positive</td><td>C16152</td><td>Genetic Testing;Gene Expression Analysis;Gene Products;Genetic Variation;Genetic Variation Analysis;Cancer Biomarkers</td></tr>
+<tr><td>C94411</td><td>Genomic Profile</td><td>C19770</td><td>Genetic Testing;Gene Expression Analysis;Genetic Variation;Genetic Variation Analysis</td></tr>
+</table>
+</details>
+<details><summary>Disease Response (6)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C123559</td><td>Percentage of in situ Carcinoma</td><td>C35867</td><td>Disease Response;Tumor Results;Tumor Measurements</td></tr>
+<tr><td>C125201</td><td>Overall Survival</td><td></td><td>Disease Response;Disease Response Criteria;Survival</td></tr>
+<tr><td>C176551</td><td>Locally Recurrent Disease</td><td>C38155</td><td>Disease Response;Recurrence</td></tr>
+<tr><td>C17751</td><td>Disease-Free Survival</td><td></td><td>Disease Response;Disease Response Criteria;Survival</td></tr>
+<tr><td>C192424</td><td>Recurrence in Distant Nodes</td><td>C55073</td><td>Disease Response;Recurrent Disease</td></tr>
+<tr><td>C28234</td><td>Progression-free Survival</td><td></td><td>Disease Response;Disease Response Criteria;Survival</td></tr>
+</table>
+</details>
+<details><summary>Event Occurrence Indicators (6)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C219639</td><td>Substance Use Yes No Indicator</td><td>C82438</td><td>Event Occurrence Indicators;Substance Use</td></tr>
+<tr><td>C219640</td><td>Medical Procedure Yes No Indicator</td><td>C82438</td><td>Event Occurrence Indicators;Medical Procedure</td></tr>
+<tr><td>C83056</td><td>Concomitant Medication Yes No Indicator</td><td>C82438</td><td>Event Occurrence Indicators;Concomitant Medication</td></tr>
+<tr><td>C83347</td><td>Adverse Event Yes No Indicator</td><td>C82438</td><td>Event Occurrence Indicators</td></tr>
+<tr><td>C85522</td><td>Medical History Yes No Indicator</td><td>C82438</td><td>Event Occurrence Indicators</td></tr>
+<tr><td>C87885</td><td>Exposure Yes No Indicator</td><td>C25180</td><td>Event Occurrence Indicators;Exposure</td></tr>
+</table>
+</details>
+<details><summary>Diagnostic Procedures (5)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C146691</td><td>Circulating Tumor Cells Positive</td><td></td><td>Diagnostic Procedures;Genetic Testing;Laboratory Tests;Blood Cell Counts;Tumor Results</td></tr>
+<tr><td>C15190</td><td>Needle Biopsy</td><td>C15189</td><td>Diagnostic Procedures;Biopsies</td></tr>
+<tr><td>C15275</td><td>Lymphadenectomy</td><td></td><td>Diagnostic Procedures;Biopsies</td></tr>
+<tr><td>C183130</td><td>Circulating Tumor-Derived DNA Positive</td><td></td><td>Diagnostic Procedures;Genetic Testing;Laboratory Tests;Blood Cell Counts;Tumor Results</td></tr>
+<tr><td>C186741</td><td>Automated Breast Ultrasound</td><td>C19337</td><td>Diagnostic Procedures;Diagnostic Imaging;Medical Imaging</td></tr>
+</table>
+</details>
+<details><summary>Tumor Results (4)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C106303</td><td>Tumor Size Measurement</td><td></td><td>Tumor Results;Tumor Measurements</td></tr>
+<tr><td>C111153</td><td>Cellularity Measurement</td><td>C48938</td><td>Tumor Results;Tumor Measurements</td></tr>
+<tr><td>C160722</td><td>Residual Cancer Burden</td><td></td><td>Tumor Results;Disease Response;Breast Cancer</td></tr>
+<tr><td>C160724</td><td>Residual Cancer Burden Class</td><td>C160723</td><td>Tumor Results;Disease Response</td></tr>
+</table>
+</details>
+<details><summary>Abnormal Finding (2)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C94525</td><td>Matted Tumor Mass Present</td><td>C82547</td><td>Abnormal Finding;Tumor Identification</td></tr>
+<tr><td>C96642</td><td>Tumor Fragmentation</td><td>C82547</td><td>Abnormal Finding;Tumor Identification</td></tr>
+</table>
+</details>
+<details><summary>Diagnostic Tests (2)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C199199</td><td>MammaPrint Index</td><td>C190808</td><td>Diagnostic Tests;Diagnostic Procedures;Gene Expression Analysis</td></tr>
+<tr><td>C52159</td><td>Oncotype DX Breast Cancer Assay</td><td>C18194</td><td>Diagnostic Tests;Diagnostic Assays;Diagnostic Procedures;Gene Expression Analysis;Assays</td></tr>
+</table>
+</details>
+<details><summary>Staging (2)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C139533</td><td>Breast Cancer by AJCC v8 Anatomic Stage</td><td>C139532</td><td>Staging;Breast Cancer</td></tr>
+<tr><td>C139554</td><td>Breast Cancer by AJCC v8 Prognostic Stage</td><td>C139532</td><td>Staging;Breast Cancer</td></tr>
+</table>
+</details>
+<details><summary>Cancer Biomarkers (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C157250</td><td>Ki-67 Labeling Index</td><td>C28042</td><td>Cancer Biomarkers;Molecular Measurements</td></tr>
+</table>
+</details>
+<details><summary>Clinical Trial Attribute (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C71465</td><td>Intervention Duration</td><td></td><td>Clinical Trial Attribute;Trial Summary</td></tr>
+</table>
+</details>
+<details><summary>Clinical or Research Assessment Classification (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C191038</td><td>Modified Van Assche Index Clinical Classification</td><td></td><td>Clinical or Research Assessment Classification;Modified Van Assche Index Clinical Classification Question;Modified Van Assche Index Clinical Classification;MVAI;MVAI1</td></tr>
+</table>
+</details>
+<details><summary>Diagnostic Imaging (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C79416</td><td>Diagnostic Mammography</td><td>C16818</td><td>Diagnostic Imaging;Medical Imaging;Breast Cancer Diagnostic Procedures</td></tr>
+</table>
+</details>
+<details><summary>Diagnostic Procedure (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C135727</td><td>Liquid Biopsy</td><td>C15189</td><td>Diagnostic Procedure;Blood Cell Counts</td></tr>
+</table>
+</details>
+<details><summary>Eligibility Criteria (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C83063</td><td>Inclusion Exclusion Criteria Yes No Indicator</td><td>C82438</td><td>Eligibility Criteria;Inclusion Exclusion Criteria Yes No Indicator</td></tr>
+</table>
+</details>
+<details><summary>Events (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C179176</td><td>Unsolicited Adverse Event</td><td>C41331</td><td>Events;Reported Events;Adverse Events</td></tr>
+</table>
+</details>
+<details><summary>Molecular Analysis (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C15709</td><td>Genetic Testing</td><td>C19770</td><td>Molecular Analysis;Genetic Variation Analysis;Gene Expression Analysis;Oncology Standards</td></tr>
+</table>
+</details>
+<details><summary>Morphologic Findings (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C202140</td><td>Micrometastasis Present Indicator</td><td>C181043</td><td>Morphologic Findings;Metastasis</td></tr>
+</table>
+</details>
+<details><summary>Musculoskeletal Finding (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C181502</td><td>Greulich and Pyle Bone Age Estimation</td><td>C81307</td><td>Musculoskeletal Finding;Estimation Method</td></tr>
+</table>
+</details>
+<details><summary>Oncology Standards (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C132456</td><td>Metastatic Disease Indicator</td><td>C181043</td><td>Oncology Standards;Metastasis</td></tr>
+</table>
+</details>
+<details><summary>Receptor Status (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C71428</td><td>Triple-Negative Breast Cancer Finding</td><td>C94299</td><td>Receptor Status</td></tr>
+</table>
+</details>
+<details><summary>Research or Clinical Assessment Tools (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C81250</td><td>Functional Assessment</td><td></td><td>Research or Clinical Assessment Tools</td></tr>
+</table>
+</details>
+<details><summary>Subject Disposition (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C74588</td><td>Protocol Milestone</td><td></td><td>Subject Disposition;Protocol Milestones</td></tr>
+</table>
+</details>
+<details><summary>Surgeries (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C229427</td><td>Portacaval Shunt Procedure</td><td>C49803</td><td>Surgeries;Procedures;Surgical Procedures</td></tr>
+</table>
+</details>
+<details><summary>Surgical Procedures (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C15755</td><td>Lumpectomy</td><td>C15280</td><td>Surgical Procedures;Breast Cancer Procedures</td></tr>
+</table>
+</details>
+<details><summary>Test Occurrence (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C82525</td><td>Test Occurrence</td><td>C82438</td><td>Test Occurrence;Test Performed</td></tr>
+</table>
+</details>
+<details><summary>Therapeutic Procedures (1)</summary>
+<table><tr><th>bc_id</th><th>bc_short_name</th><th>parent_bc_id</th><th>bc_categories</th></tr>
+<tr><td>C15195</td><td>Brachytherapy</td><td>C15313</td><td>Therapeutic Procedures;Radiation Therapy</td></tr>
+</table>
+</details>
+<h2 id="review_dec_concept_subsets">review_dec_concept_subsets <span class="muted">(83 rows)</span></h2>
+<p><b>the Data Element Concepts of COSMoS whose NCIt concept is in no CDISC subset, with the subsets NCIt gives for it.</b></p>
+<p class="comment">A review query asks a question of the published content. Its answer is not published content: a row is a place to look, not a finding of this repository. A DEC concept outside the CDISC subsets can be right; the question is whether its NCIt meaning fits the DEC. Run it over the union of the published base graphs (base/&lt;source&gt;/&lt;source&gt;.ttl), the link graphs (linked/links.ttl, linked/by-rule.ttl) and the COSMoS model graph (linked/cosmos-model.ttl). No sign-in content is used.</p>
+<p class="comment">The DEC concept is the NCIt row that a BC table row links to by its ncit_dec_code (link: cosmos data element concept to NCIt). &quot;In a CDISC subset&quot; means: the NCIt cell &quot;concept in subset&quot; (the subset names, separated by &quot;|&quot;, as published) contains &quot;CDISC&quot;. Returned per DEC concept: the dec_label values COSMoS gives it, the NCIt synonyms cell and the subsets cell as published (empty: in no subset), and the number of BCs that use it.</p>
+<p class="comment">COSMoS Package 20 with NCIt 26.09d: 83 DEC concepts, most of them unit kinds and BRIDG attributes; among them C42647 (dec_label Binder Excipient, in PQ/CMC Excipient Function Terminology only), the DEC of ISBDAGNT, used by 8 BCs.</p>
+<p class="muted"><a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/review_dec_concept_subsets.rq">review_dec_concept_subsets.rq</a> · <a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/cookbook/results/review_dec_concept_subsets.csv">review_dec_concept_subsets.csv</a></p>
+<details><summary>Query</summary><pre># Review query: the Data Element Concepts of COSMoS whose NCIt concept is in no CDISC subset,
+# with the subsets NCIt gives for it.
+#
+# A review query asks a question of the published content. Its answer is not published
+# content: a row is a place to look, not a finding of this repository. A DEC concept outside the
+# CDISC subsets can be right; the question is whether its NCIt meaning fits the DEC. Run it over
+# the union of the published base graphs (base/&lt;source&gt;/&lt;source&gt;.ttl), the link graphs
+# (linked/links.ttl, linked/by-rule.ttl) and the COSMoS model graph (linked/cosmos-model.ttl).
+# No sign-in content is used.
+#
+# The DEC concept is the NCIt row that a BC table row links to by its ncit_dec_code (link: cosmos
+# data element concept to NCIt). &quot;In a CDISC subset&quot; means: the NCIt cell &quot;concept in subset&quot; (the
+# subset names, separated by &quot;|&quot;, as published) contains &quot;CDISC&quot;. Returned per DEC concept: the
+# dec_label values COSMoS gives it, the NCIt synonyms cell and the subsets cell as published
+# (empty: in no subset), and the number of BCs that use it.
+#
+# COSMoS Package 20 with NCIt 26.09d: 83 DEC concepts, most of them unit kinds and BRIDG
+# attributes; among them C42647 (dec_label Binder Excipient, in PQ/CMC Excipient Function
+# Terminology only), the DEC of ISBDAGNT, used by 8 BCs.
+
+SELECT ?ncit_dec_code (GROUP_CONCAT(DISTINCT ?dec_label; separator=&quot;|&quot;) AS ?dec_labels)
+       ?ncit_synonyms ?concept_in_subset (COUNT(DISTINCT ?bc_id) AS ?bcs)
+WHERE {
+    ?bc_row &lt;https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_latest#ncit_dec_code&gt; ?dec ;
+            &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#ncit_dec_code&gt; ?ncit_dec_code ;
+            &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#bc_id&gt; ?bc_id .
+    OPTIONAL { ?bc_row &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#dec_label&gt; ?dec_label }
+    OPTIONAL { ?dec &lt;https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#synonyms&gt; ?ncit_synonyms }
+    OPTIONAL { ?dec &lt;https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset&gt; ?concept_in_subset }
+    FILTER(!BOUND(?concept_in_subset) || !CONTAINS(?concept_in_subset, &quot;CDISC&quot;))
+}
+GROUP BY ?ncit_dec_code ?ncit_synonyms ?concept_in_subset
+ORDER BY DESC(?bcs) ?ncit_dec_code
+</pre></details>
+<table><tr><th>ncit_dec_code</th><th>dec_labels</th><th>ncit_synonyms</th><th>concept_in_subset</th><th>bcs</th></tr>
+<tr><td>C91106</td><td>Clinical or Research Assessment Answer</td><td>Clinical or Research Assessment Answer|Clinical or Research Assessment Question Response|Clinical or Research Assessment Response</td><td></td><td>295</td></tr>
+<tr><td>C46126</td><td>Ordinal Position</td><td>Ordinal Position|Ordinal|Ordinal Number|Ordinal Position Number</td><td></td><td>284</td></tr>
+<tr><td>C82556</td><td>Not-Done Reason</td><td>Not-Done Reason|Reason Not Done|negationReason|negationReason</td><td>BRIDG Attribute Terminology|BRIDG Terminology</td><td>148</td></tr>
+<tr><td>C48207</td><td>Unit of Concentration</td><td>Unit of Concentration|Concentration Unit</td><td></td><td>67</td></tr>
+<tr><td>C48570</td><td>Percent Unit</td><td>Percent Unit|%|%|%|%|%|%|%|%|%|%|%|%|/100|/100|PERCENT|Percent|Percentage|Unit of Percent|per 100|percent|percent|percent|percent|percent</td><td>ALL Authorized Value Terminology|ALL Lab Table|ALL Minimal Residual Disease Table|AML Authorized Value Terminology|AML Function Test Table|AML Lab Table|AML Minimal Residual Disease Table|GCT Authorized Value Terminology|GCT Histology Table|GDC Terminology|GDC Value Terminology|HL Authorized Value Terminology|HL Function Test Table|HL Lab Table|HL7 FHIR v5.0.0 R5 Unit of Measure Terminology|HL7 Unit of Measure Terminology|ICH Unit of Measure Terminology|OS Authorized Value Terminology|OS Function Test Table|OS Lab Table|PQ/CMC Units of Measure Terminology|UCUM Terminology</td><td>53</td></tr>
+<tr><td>C171435</td><td>Specimen Anatomic Site</td><td>Specimen Anatomic Site|Biospecimen Anatomic Location|Biospecimen Anatomic Site|Sample Anatomic Location|Sample Anatomic Site|Sample Source|Source of Submitted Specimen|Specimen Anatomic Location|Specimen Source|Specimen Source Site|biospecimen anatomic site|biospecimen_anatomic_site|sample site|sample_site</td><td>CPTAC Baseline Medical Forms Terminology|CPTAC Melanoma Baseline Form|CPTAC Terminology|GDC Property Terminology|GDC Terminology|ICDC Property Terminology|ICDC Terminology</td><td>51</td></tr>
+<tr><td>C42578</td><td>Unit of Length</td><td>Unit of Length|Unit of Distance|measurement unit|measurement_unit</td><td>GDC Property Terminology|GDC Terminology</td><td>44</td></tr>
+<tr><td>C44279</td><td>Unit of Volume</td><td>Unit of Volume|Volume Unit</td><td></td><td>38</td></tr>
+<tr><td>C62164</td><td>Body Position</td><td>Body Position</td><td></td><td>38</td></tr>
+<tr><td>C42574</td><td>Unit of Time</td><td>Unit of Time|Time Unit</td><td></td><td>36</td></tr>
+<tr><td>C50282</td><td>Lead Device</td><td>Lead Device|Lead|Patient Lead</td><td>CDRH Medical Device Component Terminology</td><td>29</td></tr>
+<tr><td>C25709</td><td>Unit of Measure</td><td>Unit of Measure|U|U|U|U|UOM|Unit|Unit of Measurement|Unit(s)|Units|unit(s)</td><td>ICH Unit of Measure Terminology|Newborn Screening Terminology|NICHD Terminology</td><td>22</td></tr>
+<tr><td>C48568</td><td>Unit of Volumetric Flow Rate</td><td>Unit of Volumetric Flow Rate|Unit of Volume Rate</td><td></td><td>18</td></tr>
+<tr><td>C67391</td><td>Unit of Number Concentration</td><td>Unit of Number Concentration|Number Concentration</td><td>Kind of Quantity</td><td>15</td></tr>
+<tr><td>C82977</td><td>Dictionary-derived Term</td><td>Dictionary-derived Term</td><td></td><td>13</td></tr>
+<tr><td>C48208</td><td>Unit of Weight</td><td>Unit of Weight|Weight Unit</td><td></td><td>9</td></tr>
+<tr><td>C48567</td><td>Unit of Flow Rate</td><td>Unit of Flow Rate</td><td></td><td>9</td></tr>
+<tr><td>C164815</td><td>Reference Genome Assembly Version</td><td>Reference Genome Assembly Version|Genome Assembly Version|Genome.assemblyVersion|Reference Genome Assembly|reference genome|reference_genome</td><td>BRIDG Class and Attribute Terminology|BRIDG Terminology|CTDC Property Terminology</td><td>8</td></tr>
+<tr><td>C204092</td><td>Genomic Symbol Entity Type</td><td>Genomic Symbol Entity Type|Genomic Entity Type|Genomic Symbol Type|Genomic Symbol Type Response</td><td></td><td>8</td></tr>
+<tr><td>C218437</td><td>Immunogenicity Specimen Test Operational Objective</td><td>Immunogenicity Specimen Test Operational Objective|ISTSTOPO|Test Operational Objective</td><td></td><td>8</td></tr>
+<tr><td>C42647</td><td>Binder Excipient</td><td>Binder Excipient|Binder|Binder|binding agent</td><td>PQ/CMC Excipient Function Terminology</td><td>8</td></tr>
+<tr><td>C43568</td><td>Gene Symbol</td><td>Gene Symbol|Gene Name|Gene.symbol|Official Gene Name|gene</td><td>BRIDG Class and Attribute Terminology|BRIDG Terminology|CTDC Property Terminology</td><td>8</td></tr>
+<tr><td>C49669</td><td>Unit of Pressure</td><td>Unit of Pressure</td><td></td><td>8</td></tr>
+<tr><td>C93423</td><td>Reference Result</td><td>Reference Result|ReferenceResult|ReferenceResult</td><td>BRIDG Class Terminology|BRIDG Terminology</td><td>8</td></tr>
+<tr><td>C164528</td><td>Genetic Location</td><td>Genetic Location|geneticLocation</td><td>BRIDG Attribute Terminology|BRIDG Terminology</td><td>7</td></tr>
+<tr><td>C164533</td><td>Genetic Subregion</td><td>Genetic Subregion|geneticSubregion</td><td>BRIDG Attribute Terminology|BRIDG Terminology</td><td>7</td></tr>
+<tr><td>C164716</td><td>Chromosome Name</td><td>Chromosome Name|Chromosome.name</td><td>BRIDG Class and Attribute Terminology|BRIDG Terminology</td><td>7</td></tr>
+<tr><td>C42579</td><td>Unit of Mass</td><td>Unit of Mass</td><td></td><td>7</td></tr>
+<tr><td>C64571</td><td>Unit of Mass Concentration</td><td>Unit of Mass Concentration|Mass Concentration</td><td>Kind of Quantity</td><td>7</td></tr>
+<tr><td>C93300</td><td>Assistive Device</td><td>Assistive Device|Assistive Devices|assistive device|assistive technology</td><td>CPTAC Codelists Terminology|CPTAC Terminology|CPTAC Treatments Codelist</td><td>7</td></tr>
+<tr><td>C164811</td><td>Genetic Reference Sequence Identifier</td><td>Genetic Reference Sequence Identifier|GeneticReference.sequenceIdentifier</td><td>BRIDG Class and Attribute Terminology|BRIDG Terminology</td><td>6</td></tr>
+<tr><td>C164813</td><td>Genetic Variation Identifier</td><td>Genetic Variation Identifier|GeneticVariation.identifier|external variant id|external_variant_id|variant id|variant_id</td><td>BRIDG Class and Attribute Terminology|BRIDG Terminology|CTDC Property Terminology</td><td>6</td></tr>
+<tr><td>C170500</td><td>Result Anatomical Location</td><td>Result Anatomical Location</td><td></td><td>6</td></tr>
+<tr><td>C67365</td><td>Unit of Catalytic Activity Concentration</td><td>Unit of Catalytic Activity Concentration|Unit of Catalytic Concentration</td><td></td><td>6</td></tr>
+<tr><td>C204091</td><td>Genomic Inheritability Type</td><td>Genomic Inheritability Type|Genomic Inheritability Type Response</td><td></td><td>5</td></tr>
+<tr><td>C48574</td><td>Unit of Fraction</td><td>Unit of Fraction</td><td></td><td>5</td></tr>
+<tr><td>C64569</td><td>Normality Unit</td><td>Normality Unit|Normality</td><td></td><td>5</td></tr>
+<tr><td>C67332</td><td>Manometric Unit of Pressure</td><td>Manometric Unit of Pressure</td><td></td><td>5</td></tr>
+<tr><td>C162326</td><td>Substance Use Previous Occurrence</td><td>Substance Use Previous Occurrence|SUPRIOR</td><td></td><td>3</td></tr>
+<tr><td>C171000</td><td>Prespecified Event or Intervention Indicator</td><td>Prespecified Event or Intervention Indicator</td><td></td><td>3</td></tr>
+<tr><td>C204090</td><td>Copy Identifier</td><td>Copy Identifier</td><td></td><td>3</td></tr>
+<tr><td>C44276</td><td>Unit of Temperature</td><td>Unit of Temperature|Temperature Unit</td><td></td><td>3</td></tr>
+<tr><td>C181043</td><td>Clinical Findings Indicator</td><td>Clinical Findings Indicator|Clinical Finding Indicator</td><td></td><td>2</td></tr>
+<tr><td>C227288</td><td>Susceptibility Agent Name</td><td>Susceptibility Agent Name</td><td></td><td>2</td></tr>
+<tr><td>C227322</td><td>Non-Host Organism Identifier</td><td>Non-Host Organism Identifier</td><td></td><td>2</td></tr>
+<tr><td>C25638</td><td>Reason</td><td>Reason|Rationale</td><td></td><td>2</td></tr>
+<tr><td>C42575</td><td>Unit of Mass Density</td><td>Unit of Mass Density|Unit of Density</td><td></td><td>2</td></tr>
+<tr><td>C66973</td><td>Unit of Dose Calculation</td><td>Unit of Dose Calculation</td><td></td><td>2</td></tr>
+<tr><td>C67375</td><td>Unit of Arbitrary Substance Concentration</td><td>Unit of Arbitrary Substance Concentration|Arbitrary Unit of Substance Concentration|Unit of Biologic Activity Concentration</td><td>Kind of Quantity</td><td>2</td></tr>
+<tr><td>C70700</td><td>Biospecimen Collection Method</td><td>Biospecimen Collection Method|Method of Biospecimen Collection|method of sample procurement|method_of_sample_procurement</td><td>GDC Property Terminology|GDC Terminology</td><td>2</td></tr>
+<tr><td>C114120</td><td>ECG Recording Quality</td><td>ECG Recording Quality</td><td></td><td>1</td></tr>
+<tr><td>C121935</td><td>High Reference Range in Text Format</td><td>High Reference Range in Text Format</td><td></td><td>1</td></tr>
+<tr><td>C121936</td><td>Low Reference Range in Text Format</td><td>Low Reference Range in Text Format</td><td></td><td>1</td></tr>
+<tr><td>C125009</td><td>Clinical Interpretation</td><td>Clinical Interpretation</td><td></td><td>1</td></tr>
+<tr><td>C162119</td><td>Procedure Agent Reported Name</td><td>Procedure Agent Reported Name|AGTRT</td><td></td><td>1</td></tr>
+<tr><td>C162123</td><td>Procedure Agent Dose per Administration</td><td>Procedure Agent Dose per Administration|AGDOSE</td><td></td><td>1</td></tr>
+<tr><td>C162124</td><td>Procedure Agent Dose Description</td><td>Procedure Agent Dose Description|AGDOSTXT</td><td></td><td>1</td></tr>
+<tr><td>C162140</td><td>Meal Data Name</td><td>Meal Data Name|MLTRT</td><td></td><td>1</td></tr>
+<tr><td>C162265</td><td>Disease Milestone Instance Name</td><td>Disease Milestone Instance Name|MIDS</td><td></td><td>1</td></tr>
+<tr><td>C162266</td><td>Temporal Relation to Milestone Instance</td><td>Temporal Relation to Milestone Instance|RELMIDS</td><td></td><td>1</td></tr>
+<tr><td>C162330</td><td>Ongoing Substance Use</td><td>Ongoing Substance Use|SUONGO|Substance Use Ongoing</td><td></td><td>1</td></tr>
+<tr><td>C166259</td><td>Dose Unit of Measure</td><td>Dose Unit of Measure|dose units of measure|dose_units_of_measure</td><td>ICDC Property Terminology|ICDC Terminology</td><td>1</td></tr>
+<tr><td>C168688</td><td>Unit of Height</td><td>Unit of Height</td><td></td><td>1</td></tr>
+<tr><td>C170981</td><td>Numeric Age for Data Tabulation</td><td>Numeric Age for Data Tabulation</td><td></td><td>1</td></tr>
+<tr><td>C18068</td><td>Radiation Dose Unit</td><td>Radiation Dose Unit|RT_UNIT|RT_UNIT|RT_UNIT|RT_UNIT|RT_UNIT|Radiation|Radiation Dose Units</td><td>AML Radiation Therapy Table|AML Variable Terminology|EWS Radiation Therapy Table|EWS Variable Terminology|GCT Radiation Therapy Table|GCT Variable Terminology|HL Radiation Therapy Table|HL Variable Terminology|Operational Ontology for Radiation Oncology Prostate Cancer Terminology|OS Radiation Therapy Table|OS Variable Terminology</td><td>1</td></tr>
+<tr><td>C210652</td><td>Treatment Intent</td><td>Treatment Intent|TRTINTNT</td><td></td><td>1</td></tr>
+<tr><td>C219639</td><td>Substance Use Yes No Indicator</td><td>Substance Use Yes No Indicator</td><td></td><td>1</td></tr>
+<tr><td>C219640</td><td>Medical Procedure Yes No Indicator</td><td>Medical Procedure Yes No Indicator</td><td></td><td>1</td></tr>
+<tr><td>C227303</td><td>Susceptibility Agent Concentration</td><td>Susceptibility Agent Concentration</td><td></td><td>1</td></tr>
+<tr><td>C227304</td><td>Susceptibility Agent Concentration Units</td><td>Susceptibility Agent Concentration Units</td><td></td><td>1</td></tr>
+<tr><td>C227319</td><td>Disease Milestone Instance Date and Time</td><td>Disease Milestone Instance Date and Time</td><td></td><td>1</td></tr>
+<tr><td>C227344</td><td>Reason Treatment or Product Discontinued</td><td>Reason Treatment or Product Discontinued</td><td></td><td>1</td></tr>
+<tr><td>C227824</td><td>Standardized Name of Procedure Agent</td><td>Standardized Name of Procedure Agent</td><td></td><td>1</td></tr>
+<tr><td>C48037</td><td>Unit of Area</td><td>Unit of Area|Area Unit</td><td></td><td>1</td></tr>
+<tr><td>C48564</td><td>Unit of Linear Velocity</td><td>Unit of Linear Velocity</td><td></td><td>1</td></tr>
+<tr><td>C48566</td><td>Unit of Mass Fraction</td><td>Unit of Mass Fraction</td><td></td><td>1</td></tr>
+<tr><td>C67275</td><td>Unit of Energy</td><td>Unit of Energy|Energy Unit</td><td></td><td>1</td></tr>
+<tr><td>C67333</td><td>Non-Manometric Unit of Pressure</td><td>Non-Manometric Unit of Pressure</td><td></td><td>1</td></tr>
+<tr><td>C67415</td><td>Unit for Functional Test Results</td><td>Unit for Functional Test Results|test units|test_units</td><td>GDC Property Terminology|GDC Terminology</td><td>1</td></tr>
+<tr><td>C69174</td><td>Unit of Volume Fraction</td><td>Unit of Volume Fraction</td><td></td><td>1</td></tr>
+<tr><td>C69431</td><td>Unit of Power</td><td>Unit of Power</td><td></td><td>1</td></tr>
+<tr><td>C70934</td><td>Low Test Reference Range</td><td>Low Test Reference Range</td><td>Newborn Screening Terminology|NICHD Terminology</td><td>1</td></tr>
+<tr><td>C93532</td><td>Clinically Significant Indicator</td><td>Clinically Significant Indicator|clinicallySignificantIndicator|clinicallySignificantIndicator</td><td>BRIDG Attribute Terminology|BRIDG Terminology</td><td>1</td></tr>
+</table>
+<h2 id="review_testcd_vs_bc">review_testcd_vs_bc <span class="muted">(7 rows)</span></h2>
+<p><b>Dataset Specializations whose test code has another NCIt concept than their BC, and how NCIt relates the two concepts.</b></p>
+<p class="comment">A review query asks a question of the published content. Its answer is not published content: the relation column is the reader&#x27;s question to NCIt, not a classification of this repository. Run it over the union of the published base graphs (base/&lt;source&gt;/&lt;source&gt;.ttl), the link graphs (linked/links.ttl, linked/by-rule.ttl) and the COSMoS model graph (linked/cosmos-model.ttl). No sign-in content is used.</p>
+<p class="comment">The test row of a Dataset Specialization is its --TESTCD row: the row whose sdtm_variable is the domain followed by TESTCD (every row of a Specialization has the BC link; only this one is used). From it: the test concept: its assigned term (link: cosmos dataset specialization to assigned term) and that term&#x27;s NCIt concept (link: sdtm-ct to NCIt); the BC concept: the BC hierarchy row of its BC link (link: cosmos dataset specialization to biomedical concept), the BC rows of that BC (COSMoS BC model: dataElementConcepts) and their NCIt concept (link: cosmos biomedical concept to NCIt). Only rows where the two concepts differ are returned. The relation follows NCIt parents (link: ncit concept to parent), in this order: &quot;test is descendant of BC&quot;   the BC concept is an ancestor of the test concept; &quot;test is ancestor of BC&quot;     the test concept is an ancestor of the BC concept; &quot;siblings (shared parent)&quot;   the two concepts have a parent in common; &quot;no direct NCIt path&quot;        none of these (a more distant common ancestor is not looked for).</p>
+<p class="comment">COSMoS Package 20 with SDTM CT 2026-09-25 and NCIt 26.09d: seven Dataset Specializations (EGINTP, GLUCPE, HCGCNCTSERPL, HEIGHT, UROBILURINPRES, URORGLN, WEIGHT).</p>
+<p class="muted"><a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/review_testcd_vs_bc.rq">review_testcd_vs_bc.rq</a> · <a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/cookbook/results/review_testcd_vs_bc.csv">review_testcd_vs_bc.csv</a></p>
+<details><summary>Query</summary><pre># Review query: Dataset Specializations whose test code has another NCIt concept than their BC,
+# and how NCIt relates the two concepts.
+#
+# A review query asks a question of the published content. Its answer is not published
+# content: the relation column is the reader&#x27;s question to NCIt, not a classification of
+# this repository. Run it over the union of the published base graphs (base/&lt;source&gt;/&lt;source&gt;.ttl),
+# the link graphs (linked/links.ttl, linked/by-rule.ttl) and the COSMoS model graph
+# (linked/cosmos-model.ttl). No sign-in content is used.
+#
+# The test row of a Dataset Specialization is its --TESTCD row: the row whose sdtm_variable is
+# the domain followed by TESTCD (every row of a Specialization has the BC link; only this one is used).
+# From it:
+#   the test concept: its assigned term (link: cosmos dataset specialization to assigned term)
+#   and that term&#x27;s NCIt concept (link: sdtm-ct to NCIt);
+#   the BC concept: the BC hierarchy row of its BC link (link: cosmos dataset specialization to
+#   biomedical concept), the BC rows of that BC (COSMoS BC model: dataElementConcepts) and their
+#   NCIt concept (link: cosmos biomedical concept to NCIt).
+# Only rows where the two concepts differ are returned. The relation follows NCIt parents
+# (link: ncit concept to parent), in this order:
+#   &quot;test is descendant of BC&quot;   the BC concept is an ancestor of the test concept;
+#   &quot;test is ancestor of BC&quot;     the test concept is an ancestor of the BC concept;
+#   &quot;siblings (shared parent)&quot;   the two concepts have a parent in common;
+#   &quot;no direct NCIt path&quot;        none of these (a more distant common ancestor is not looked for).
+#
+# COSMoS Package 20 with SDTM CT 2026-09-25 and NCIt 26.09d: seven Dataset Specializations
+# (EGINTP, GLUCPE, HCGCNCTSERPL, HEIGHT, UROBILURINPRES, URORGLN, WEIGHT).
+
+SELECT ?domain ?vlm_group_id ?sdtm_variable ?assigned_term ?test_concept
+       ?bc_short_name ?bc_concept ?relation
+WHERE {
+    ?row &lt;https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_sdtm_dataset_specializations_latest#bc_id&gt; ?bc_h ;
+         &lt;https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_sdtm_dataset_specializations_latest#assigned_term&gt; ?term ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#domain&gt; ?domain ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_group_id&gt; ?vlm_group_id ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable&gt; ?sdtm_variable .
+    FILTER(?sdtm_variable = CONCAT(?domain, &quot;TESTCD&quot;))
+    ?term &lt;https://kerfors.github.io/cdisc-for-all/link/sdtm-ct/SDTM%20Terminology#Code&gt; ?tc ;
+          &lt;https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#CDISC%20Submission%20Value&gt; ?assigned_term .
+    ?bc_h &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#bc_short_name&gt; ?bc_short_name .
+    {
+        SELECT DISTINCT ?bc_h ?bc WHERE {
+            ?bc_h &lt;https://www.cdisc.org/cosmos/biomedical_concept_v1.0dataElementConcepts&gt; ?bc_row .
+            ?bc_row &lt;https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_latest#ncit_code&gt; ?bc .
+        }
+    }
+    FILTER(?tc != ?bc)
+    ?tc &lt;https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#code&gt; ?test_concept .
+    ?bc &lt;https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#code&gt; ?bc_concept .
+    BIND(
+        IF(EXISTS { ?tc &lt;https://kerfors.github.io/cdisc-for-all/link/ncit-flat/Thesaurus#parents&gt;+ ?bc }, &quot;test is descendant of BC&quot;,
+        IF(EXISTS { ?bc &lt;https://kerfors.github.io/cdisc-for-all/link/ncit-flat/Thesaurus#parents&gt;+ ?tc }, &quot;test is ancestor of BC&quot;,
+        IF(EXISTS { ?bc &lt;https://kerfors.github.io/cdisc-for-all/link/ncit-flat/Thesaurus#parents&gt; ?p .
+                    ?tc &lt;https://kerfors.github.io/cdisc-for-all/link/ncit-flat/Thesaurus#parents&gt; ?p }, &quot;siblings (shared parent)&quot;,
+           &quot;no direct NCIt path&quot;))) AS ?relation)
+}
+ORDER BY ?relation ?domain ?vlm_group_id ?sdtm_variable
+</pre></details>
+<table><tr><th>domain</th><th>vlm_group_id</th><th>sdtm_variable</th><th>assigned_term</th><th>test_concept</th><th>bc_short_name</th><th>bc_concept</th><th>relation</th></tr>
+<tr><td>LB</td><td>HCGCNCTSERPL</td><td>LBTESTCD</td><td>HCG</td><td>C64851</td><td>Serum HCG Measurement</td><td>C73495</td><td>no direct NCIt path</td></tr>
+<tr><td>LB</td><td>UROBILURINPRES</td><td>LBTESTCD</td><td>UROBIL</td><td>C64816</td><td>Nitrite Measurement</td><td>C64810</td><td>no direct NCIt path</td></tr>
+<tr><td>EG</td><td>EGINTP</td><td>EGTESTCD</td><td>INTP</td><td>C41255</td><td>Electrocardiogram Analysis</td><td>C181655</td><td>siblings (shared parent)</td></tr>
+<tr><td>UR</td><td>URORGLN</td><td>URTESTCD</td><td>LENGTH</td><td>C25334</td><td>Organ Craniocaudal Length Measurement</td><td>C135509</td><td>test is ancestor of BC</td></tr>
+<tr><td>VS</td><td>HEIGHT</td><td>VSTESTCD</td><td>HEIGHT</td><td>C25347</td><td>Body Height</td><td>C164634</td><td>test is ancestor of BC</td></tr>
+<tr><td>VS</td><td>WEIGHT</td><td>VSTESTCD</td><td>WEIGHT</td><td>C25208</td><td>Body Weight</td><td>C81328</td><td>test is ancestor of BC</td></tr>
+<tr><td>LB</td><td>GLUCPE</td><td>LBTESTCD</td><td>GLUCPE</td><td>C163446</td><td>Glucose Measurement</td><td>C105585</td><td>test is descendant of BC</td></tr>
+</table>
+<h2 id="review_unit_same_bc_specimen">review_unit_same_bc_specimen <span class="muted">(1 rows)</span></h2>
+<p><b>pairs of Dataset Specializations with the same BC and the same specimen whose standard units (--STRESU) have different NCIt concepts.</b></p>
+<p class="comment">A review query asks a question of the published content. Its answer is not published content: a pair is a place to look, not a finding of this repository. Run it over the union of the published base graphs (base/&lt;source&gt;/&lt;source&gt;.ttl), the link graphs (linked/links.ttl, linked/by-rule.ttl) and the COSMoS model graph (linked/cosmos-model.ttl). No sign-in content is used.</p>
+<p class="comment">Two Dataset Specializations (COSMoS SDTM model: SDTMGroup) are compared when their --SPEC rows link to the same BC (link: cosmos dataset specialization to biomedical concept; every row of a Specialization has this link) and have the same assigned term (link: cosmos dataset specialization to assigned term); their --STRESU rows have assigned terms (same link) whose NCIt concepts differ (link: sdtm-ct to NCIt). The units are compared by NCIt concept, not by term row: the same unit is a term row in each codelist it belongs to (% is C25613 in both Unit and Units for Vital Signs Results). --SPEC and --STRESU are the rows whose sdtm_variable is the domain followed by SPEC or STRESU. Specializations without a --SPEC or a --STRESU assigned term are not compared.</p>
+<p class="comment">Without the same-specimen condition, units differ for good reasons (RBCBLD 10^12/L, RBCURIN 10^6/L).</p>
+<p class="comment">COSMoS Package 20 with SDTM CT 2026-09-25 and NCIt 26.09d: one pair, GLUCSERPL (mmol/L) and GLUCSERPLMT (pmol/L), both SERUM OR PLASMA, BC Glucose Measurement.</p>
+<p class="muted"><a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/review_unit_same_bc_specimen.rq">review_unit_same_bc_specimen.rq</a> · <a href="https://github.com/kerfors/cdisc-for-all/blob/main/examples/cookbook/results/review_unit_same_bc_specimen.csv">review_unit_same_bc_specimen.csv</a></p>
+<details><summary>Query</summary><pre># Review query: pairs of Dataset Specializations with the same BC and the same specimen whose
+# standard units (--STRESU) have different NCIt concepts.
+#
+# A review query asks a question of the published content. Its answer is not published
+# content: a pair is a place to look, not a finding of this repository. Run it over the union
+# of the published base graphs (base/&lt;source&gt;/&lt;source&gt;.ttl), the link graphs (linked/links.ttl,
+# linked/by-rule.ttl) and the COSMoS model graph (linked/cosmos-model.ttl). No sign-in content
+# is used.
+#
+# Two Dataset Specializations (COSMoS SDTM model: SDTMGroup) are compared when
+#   their --SPEC rows link to the same BC (link: cosmos dataset specialization to biomedical concept;
+#   every row of a Specialization has this link) and have the same assigned term (link: cosmos
+#   dataset specialization to assigned term);
+#   their --STRESU rows have assigned terms (same link) whose NCIt concepts differ (link: sdtm-ct to NCIt).
+# The units are compared by NCIt concept, not by term row: the same unit is a term row in each
+# codelist it belongs to (% is C25613 in both Unit and Units for Vital Signs Results).
+# --SPEC and --STRESU are the rows whose sdtm_variable is the domain followed by SPEC or STRESU.
+# Specializations without a --SPEC or a --STRESU assigned term are not compared.
+#
+# Without the same-specimen condition, units differ for good reasons (RBCBLD 10^12/L, RBCURIN 10^6/L).
+#
+# COSMoS Package 20 with SDTM CT 2026-09-25 and NCIt 26.09d: one pair, GLUCSERPL (mmol/L) and
+# GLUCSERPLMT (pmol/L), both SERUM OR PLASMA, BC Glucose Measurement.
+
+SELECT DISTINCT ?bc_short_name ?specimen ?vlm_group_id_1 ?unit_1 ?vlm_group_id_2 ?unit_2
+WHERE {
+    ?g1 &lt;https://www.cdisc.org/cosmos/sdtm_v1.0/variables&gt; ?spec1 , ?u1 .
+    ?g2 &lt;https://www.cdisc.org/cosmos/sdtm_v1.0/variables&gt; ?spec2 , ?u2 .
+    ?spec1 &lt;https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_sdtm_dataset_specializations_latest#bc_id&gt; ?bc_h .
+    ?spec2 &lt;https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_sdtm_dataset_specializations_latest#bc_id&gt; ?bc_h .
+    ?bc_h &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#bc_short_name&gt; ?bc_short_name .
+    ?spec1 &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#domain&gt; ?d1 ;
+           &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable&gt; ?sv1 ;
+           &lt;https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_sdtm_dataset_specializations_latest#assigned_term&gt; ?spec_term .
+    ?spec2 &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#domain&gt; ?d2 ;
+           &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable&gt; ?sv2 ;
+           &lt;https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_sdtm_dataset_specializations_latest#assigned_term&gt; ?spec_term .
+    FILTER(?sv1 = CONCAT(?d1, &quot;SPEC&quot;) &amp;&amp; ?sv2 = CONCAT(?d2, &quot;SPEC&quot;))
+    ?spec_term &lt;https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#CDISC%20Submission%20Value&gt; ?specimen .
+    ?u1 &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable&gt; ?uv1 ;
+        &lt;https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_sdtm_dataset_specializations_latest#assigned_term&gt; ?ut1 .
+    ?u2 &lt;https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable&gt; ?uv2 ;
+        &lt;https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_sdtm_dataset_specializations_latest#assigned_term&gt; ?ut2 .
+    FILTER(?uv1 = CONCAT(?d1, &quot;STRESU&quot;) &amp;&amp; ?uv2 = CONCAT(?d2, &quot;STRESU&quot;))
+    ?ut1 &lt;https://kerfors.github.io/cdisc-for-all/link/sdtm-ct/SDTM%20Terminology#Code&gt; ?c1 ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#CDISC%20Submission%20Value&gt; ?unit_1 .
+    ?ut2 &lt;https://kerfors.github.io/cdisc-for-all/link/sdtm-ct/SDTM%20Terminology#Code&gt; ?c2 ;
+         &lt;https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#CDISC%20Submission%20Value&gt; ?unit_2 .
+    FILTER(?c1 != ?c2)
+    ?g1 &lt;https://www.cdisc.org/cosmos/sdtm_v1.0/datasetSpecializationId&gt; ?vlm_group_id_1 .
+    ?g2 &lt;https://www.cdisc.org/cosmos/sdtm_v1.0/datasetSpecializationId&gt; ?vlm_group_id_2 .
+    FILTER(STR(?vlm_group_id_1) &lt; STR(?vlm_group_id_2))
+}
+ORDER BY ?bc_short_name ?specimen ?vlm_group_id_1 ?vlm_group_id_2
+</pre></details>
+<table><tr><th>bc_short_name</th><th>specimen</th><th>vlm_group_id_1</th><th>unit_1</th><th>vlm_group_id_2</th><th>unit_2</th></tr>
+<tr><td>Glucose Measurement</td><td>SERUM OR PLASMA</td><td>GLUCSERPL</td><td>mmol/L</td><td>GLUCSERPLMT</td><td>pmol/L</td></tr>
+</table>
+</body></html>

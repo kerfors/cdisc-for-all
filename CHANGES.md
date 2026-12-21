@@ -460,3 +460,11 @@ The Link_Check page was hard to read as one row per result. Every link is now sh
 
 **Content.** The Link_Check page rebuilt.
 
+## Review queries page (2026-12-21)
+
+The review query results were five CSV files, with what each query asks only in its .rq file. They are now on one page.
+
+**Code.** `examples/review_queries_page.py` writes the review queries as one HTML page from `examples/review_*.rq` and their results as checked by the cookbook runner: per query its comment as written, its text and its result table (the BCs without a Specialization folded by their first category). The llms.txt text in `cfa.catalog` names the page.
+
+**Content.** The review queries page, llms.txt; README, the pages README and the start page link to it.
+
