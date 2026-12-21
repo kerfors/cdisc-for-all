@@ -468,3 +468,11 @@ The review query results were five CSV files, with what each query asks only in 
 
 **Content.** The review queries page, llms.txt; README, the pages README and the start page link to it.
 
+## Review queries: only what a published rule states (2026-12-21)
+
+A review query should test what a published rule states, not an expectation of ours. Four of the five review queries tested an expectation that no published rule states (the CDISC BC curation principles do not say that a BC has a Specialization, that a test code and its BC share an NCIt concept, that the same BC and specimen have one standard unit, or that a DEC concept is in a CDISC subset). They are removed. The one that stays reports, beside a value outside the named codelist, whether SDTM CT marks that codelist extensible: CT's own rule for such a value. The comments of the review queries now state the question and its definitions only; the text common to all and the result for a release are not repeated in each query.
+
+**Code.** `review_bc_without_specialization.rq`, `review_testcd_vs_bc.rq`, `review_unit_same_bc_specimen.rq` and `review_dec_concept_subsets.rq` removed; `review_assigned_value_without_term.rq` returns codelist_extensible. The review queries page says once what every query shares. The llms.txt text in `cfa.catalog` names the one query. Comments that pointed to a removed query (recipe 02, the test concept graph) state the rule themselves.
+
+**Content.** The results of the cookbook, the review queries page, llms.txt; README, the cookbook README and IDEAS.md.
+

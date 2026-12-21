@@ -10,7 +10,7 @@ Facts below are from the pins in [`Reference_Versions.json`](Reference_Versions.
 
 **The motivating case**
 
-[`examples/review_unit_same_bc_specimen.rq`](examples/review_unit_same_bc_specimen.rq) lists pairs of Dataset Specializations (DSS) with the same BC and the same specimen whose --STRESU terms have different NCIt concepts. It finds one pair: GLUCSERPL (mmol/L, C64387) and GLUCSERPLMT (pmol/L, C67434), both SERUM OR PLASMA, BC Glucose Measurement. The query can only say "different concept". With QUDT the two would be the same quantity kind (amount of substance concentration), the same dimension vector, a factor 10^9 apart. A pair with different dimension vectors would be a real difference.
+A review query (`review_unit_same_bc_specimen.rq`, removed on 2026-12-21 because it rested on an expectation no published rule states) listed pairs of Dataset Specializations (DSS) with the same BC and the same specimen whose --STRESU terms have different NCIt concepts. It found one pair: GLUCSERPL (mmol/L, C64387) and GLUCSERPLMT (pmol/L, C67434), both SERUM OR PLASMA, BC Glucose Measurement. The query could only say "different concept". With QUDT the two would be the same quantity kind (amount of substance concentration), the same dimension vector, a factor 10^9 apart. A pair with different dimension vectors would be a real difference.
 
 **What is published today**
 
