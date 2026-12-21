@@ -16,7 +16,7 @@ sys.path.insert(0, str(REPO_ROOT))
 import pandas as pd  # noqa: E402
 from rdflib import RDF, Graph, URIRef  # noqa: E402
 
-from cfa.link import SH, flag_result, load_links  # noqa: E402
+from cfa.link import SH, flag_result, load_links, other_domain_result  # noqa: E402
 
 LINKS = REPO_ROOT / 'schema' / 'links.yaml'
 CHECK = REPO_ROOT / 'linked' / 'link-check.ttl'
@@ -38,6 +38,7 @@ def check_table(specs):
     by_shape = {URIRef(s['shape']): (s, 'no link') for s in specs}
     by_shape.update({URIRef(s['shape'] + '-ambiguous'): (s, 'more target rows than keys') for s in specs if s['targets'] == 'all'})
     by_shape.update({URIRef(s['shape'] + '-flagged'): (s, flag_result(s)) for s in specs if s['flag']})
+    by_shape.update({URIRef(s['shape'] + '-other-domain'): (s, other_domain_result(s)) for s in specs if s['other_domain']})
     g = Graph().parse(CHECK)
     rows = []
     for r in g.subjects(RDF.type, SH.ValidationResult):
@@ -67,6 +68,7 @@ def page_data():
             'from': s['domain'], 'to': s['range'], 'columns': s['columns'], 'target': s['target'],
             'separator': s['separator'], 'rule': s['rule'], 'flag_rule': s['flag_rule'],
             'ends_with': s['ends_with'], 'target_separator': s['target_separator'], 'unmatched_rule': s['unmatched_rule'],
+            'other_domain_rule': s['other_domain_rule'],
             'signin': bool({s['domain_source'], s['range_source']} & SIGNIN),
             'check': rows[['Result', 'Row', 'Column', 'Value']].values.tolist(),
         })

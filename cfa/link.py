@@ -25,7 +25,9 @@ target keys to try in order; the first key that matches is used), ends_with (the
 only to a row whose link column value ends with this text), target_separator (the last target
 column holds several keys, split at this text, surrounding spaces removed), and unmatched
 "not reported" with unmatched_rule (a row without a link is not a result, for a link that
-matches names rather than resolving a reference; the reason stated).
+matches names rather than resolving a reference; the reason stated), and other_domain with
+other_domain_rule (a column: a row without a link whose link column value begins with other two
+characters than that column's value is a result of its own shape, "-other-domain").
 """
 
 import json
@@ -83,6 +85,9 @@ def load_links(path):
         if unmatched not in ('reported', 'not reported') or (unmatched == 'not reported') != ('unmatched_rule' in ann):
             raise ValueError(f'{name}: unmatched is reported or not reported; not reported is stated in unmatched_rule')
         flag = json.loads(ann['flag']) if 'flag' in ann else None
+        other_domain = ann.get('other_domain')
+        if (other_domain is None) != ('other_domain_rule' not in ann):
+            raise ValueError(f'{name}: other_domain is stated in other_domain_rule, both or neither')
         if (flag is None) != ('flag_rule' not in ann) or (flag is not None and set(flag) != {'column', 'ends_with'}):
             raise ValueError(f'{name}: flag is {{"column", "ends_with"}}, stated in flag_rule, both or neither')
         if targets not in ('one', 'all'):
@@ -95,9 +100,11 @@ def load_links(path):
         elif len(cols) != len(target):
             raise ValueError(f'{name}: columns and target differ in length')
         if (requires or unless or match_empty or targets != 'one' or ends_with or target_sep
-                or unmatched != 'reported') and kind != 'by rule':
-            raise ValueError(f'{name}: requires, unless, match_empty, targets, ends_with, target_separator '
-                             'and unmatched are for a link by rule')
+                or unmatched != 'reported' or other_domain) and kind != 'by rule':
+            raise ValueError(f'{name}: requires, unless, match_empty, targets, ends_with, target_separator, '
+                             'unmatched and other_domain are for a link by rule')
+        if other_domain and (sep is not None or unmatched != 'reported'):
+            raise ValueError(f'{name}: other_domain is for a link of one key per row whose unmatched rows are reported')
         if any(c not in cols[:-1] for c in match_empty):
             raise ValueError(f'{name}: match_empty names a key column other than the last')
         earlier = {x['name']: x for x in specs}
@@ -108,7 +115,7 @@ def load_links(path):
             raise ValueError(f'{name}: multivalued if and only if a separator is given')
         dom, rng = slot.domain, slot.range
         dsrc, rsrc = _class_source(sv, dom), _class_source(sv, rng)
-        for c in cols + requires:
+        for c in cols + requires + ([other_domain] if other_domain else []):
             if c not in sv.get_class(dom).attributes:
                 raise ValueError(f'{name}: {c!r} is not a column of {dom}')
         for c in target + target_empty + ([flag['column']] if flag else []):
@@ -135,6 +142,8 @@ def load_links(path):
             'ends_with': ends_with, 'target_separator': target_sep,
             'unmatched': unmatched, 'unmatched_rule': ann.get('unmatched_rule'),
             'flag_iri': property_iri(rsrc, rng, flag['column']) if flag else None,
+            'other_domain': other_domain, 'other_domain_rule': ann.get('other_domain_rule'),
+            'other_domain_iri': property_iri(dsrc, dom, other_domain) if other_domain else None,
             'shape': f'{NS}shape/{pct(name)}',
         })
     iris = [s['iri'] for s in specs]
@@ -206,11 +215,16 @@ def make_links(g, spec, made=None, matched=None):
     return out
 
 
-def _sparql(spec, this='$this', cls=None, ambiguous=False):
+def _sparql(spec, this='$this', cls=None, ambiguous=False, other_domain=False):
     col = spec['column_iris'][-1]
     link = spec['iri']
     head = f'SELECT {this} ?value WHERE {{ ' + (f'{this} a <{cls}> . ' if cls else '')
     head += f'{this} <{col}> ?value . '
+    if other_domain:
+        head += f'{this} <{spec["other_domain_iri"]}> ?od . FILTER(SUBSTR(?value, 1, 2) != SUBSTR(?od, 1, 2)) '
+    elif spec['other_domain'] and not ambiguous:
+        head += (f'OPTIONAL {{ {this} <{spec["other_domain_iri"]}> ?od }} '
+                 'FILTER(!BOUND(?od) || SUBSTR(?value, 1, 2) = SUBSTR(?od, 1, 2)) ')
     if spec['ends_with'] is not None:
         head += f'FILTER(STRENDS(?value, {json.dumps(spec["ends_with"])})) '
     head += ''.join(f'{this} <{r}> ?r{i} . ' for i, r in enumerate(spec['requires_iris']))
@@ -246,6 +260,18 @@ def link_shapes(specs):
             what = 'more target rows than keys' if amb else f'no {spec["kind"]} link'
             g.add((con, SH.message, Literal(f'{spec["name"]}: {what} for the value')))
             g.add((con, SH.select, Literal(_sparql(spec, ambiguous=amb))))
+        if spec['other_domain']:
+            base = spec['shape'] + '-other-domain'
+            shape, con, target = URIRef(base), URIRef(base + '-sparql'), URIRef(base + '-target')
+            g.add((shape, RDF.type, SH.NodeShape))
+            g.add((shape, SH.target, target))
+            g.add((shape, SH.severity, SH.Info))
+            g.add((target, RDF.type, SH.SPARQLTarget))
+            g.add((target, SH.select, Literal(_sparql(spec, '?this', spec['domain_class'], other_domain=True))))
+            g.add((shape, SH.sparql, con))
+            g.add((con, RDF.type, SH.SPARQLConstraint))
+            g.add((con, SH.message, Literal(f'{spec["name"]}: {other_domain_result(spec)}')))
+            g.add((con, SH.select, Literal(_sparql(spec, other_domain=True))))
         if spec['flag']:
             base = spec['shape'] + '-flagged'
             shape, con, target = URIRef(base), URIRef(base + '-sparql'), URIRef(base + '-target')
@@ -263,6 +289,10 @@ def link_shapes(specs):
 
 def flag_result(spec):
     return f'target {spec["flag"]["column"]} ends in {spec["flag"]["ends_with"]}'
+
+
+def other_domain_result(spec):
+    return f'{spec["columns"][-1]} in another domain than {spec["other_domain"]}'
 
 
 def _flag_sparql(spec, this='$this', cls=None):
@@ -292,6 +322,11 @@ def reason(g, spec, node, value, result):
     """One sentence for a Link_Check row: what was looked for in the target table and not found, or
     what the target carries. Made only from links.yaml and the row's published values; no value of ours."""
     rng = spec['range']
+    if spec['other_domain'] and result == other_domain_result(spec):
+        vals = _values(g, node, spec['column_iris'])
+        od = _values(g, node, [spec['other_domain_iri']])[0]
+        return (f'{spec["other_domain"]} "{od}" and {spec["columns"][-1]} "{vals[-1]}" begin with other two characters; '
+                f'no row of {rng} has {_has(spec["target"], vals)}.')
     if result == 'no link':
         vals = _values(g, node, spec['column_iris'])
         empty = ''.join(f' and an empty {c}' for c in spec['target_empty'])
@@ -320,7 +355,7 @@ def reason(g, spec, node, value, result):
 LINK_CHECK_COLUMNS = ['Link', 'Kind', 'Result', 'Table', 'Row', 'Column', 'Value', 'Not resolved', 'Target table', 'Reason']
 LINKS_SHEET_COLUMNS = ['Link', 'Property', 'Kind', 'Rule', 'Rule function', 'Table', 'Columns', 'Separator',
                        'Requires', 'Unless', 'Target table', 'Target columns', 'Target columns empty', 'Targets',
-                       'Description', 'Flag', 'Ends with', 'Target separator', 'Not reported']
+                       'Description', 'Flag', 'Ends with', 'Target separator', 'Not reported', 'Other domain']
 
 
 def link_check_frame(report, g, specs):
@@ -332,6 +367,7 @@ def link_check_frame(report, g, specs):
     by_shape.update({URIRef(s['shape'] + '-ambiguous'): (s, 'more target rows than keys')
                      for s in specs if s['targets'] == 'all'})
     by_shape.update({URIRef(s['shape'] + '-flagged'): (s, flag_result(s)) for s in specs if s['flag']})
+    by_shape.update({URIRef(s['shape'] + '-other-domain'): (s, other_domain_result(s)) for s in specs if s['other_domain']})
     rows = []
     for r in report.subjects(RDF.type, SH.ValidationResult):
         if report.value(r, SH.resultSeverity) != SH.Info:
@@ -361,6 +397,7 @@ def link_check_graph(report, g, specs, name, links):
     by_shape.update({URIRef(s['shape'] + '-ambiguous'): (s, 'more target rows than keys')
                      for s in specs if s['targets'] == 'all'})
     by_shape.update({URIRef(s['shape'] + '-flagged'): (s, flag_result(s)) for s in specs if s['flag']})
+    by_shape.update({URIRef(s['shape'] + '-other-domain'): (s, other_domain_result(s)) for s in specs if s['other_domain']})
     out = Graph()
     rep = URIRef(f'{NS}check/{name}')
     out.add((rep, RDF.type, SH.ValidationReport))
@@ -397,7 +434,7 @@ def links_sheet(specs):
     rows = [[s['name'], s['iri'], s['kind'], s['rule'] or '', s['rule_function'] or '', s['domain'], js(s['columns']),
              s['separator'] or '', js(s['requires']), js(s['unless']), s['range'], js(s['target']),
              js(s['target_empty']), s['targets'], s['description'] or '', s['flag_rule'] or '',
-             s['ends_with'] or '', s['target_separator'] or '', s['unmatched_rule'] or '']
+             s['ends_with'] or '', s['target_separator'] or '', s['unmatched_rule'] or '', s['other_domain_rule'] or '']
             for s in specs]
     return pd.DataFrame(rows, columns=LINKS_SHEET_COLUMNS, dtype=str)
 

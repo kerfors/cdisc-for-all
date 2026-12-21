@@ -22,6 +22,9 @@
 #   target_separator: the last target column holds several keys, split at this text, surrounding spaces removed
 #   unmatched:     "not reported": a row without a link is not a Link_Check result (a link that matches names, not a
 #                  reference the row makes); unmatched_rule states why
+#   other_domain:  a column of the domain: a row without a link whose link column value begins with other two
+#                  characters than this column's value is reported with its own result ("in another domain");
+#                  other_domain_rule states it
 # A link is made only where the target row exists and is the only row that matches. A row that has a value in the
 # link column and no link is reported (SHACL, sh:Info): that report is Link_Check. Broken links stay broken.
 id: https://kerfors.github.io/cdisc-for-all/def/links
@@ -300,6 +303,8 @@ slots:
       columns: '["domain", "vlm_group_id", "object"]'
       target: '["domain", "vlm_group_id", "sdtm_variable"]'
       rule: "object equals the sdtm_variable of a row with the same domain and vlm_group_id."
+      other_domain: subject
+      other_domain_rule: "A row without this link whose object begins with other two characters than its subject (another domain) is reported with its own result; the target row would be in a Dataset Specialization of another domain, which the row does not name."
 
   # --- SDTMIG Appendix D, variable-naming fragments (sign-in; Kerstin, 2026-11-28)
 

@@ -62,6 +62,8 @@ def vocabulary(index_path, specs):
             g.add((p, RDFS.comment, Literal('Reported too: ' + s['flag_rule'])))
         if s['unmatched_rule']:
             g.add((p, RDFS.comment, Literal('A row without this link is not reported: ' + s['unmatched_rule'])))
+        if s['other_domain_rule']:
+            g.add((p, RDFS.comment, Literal(s['other_domain_rule'])))
         g.add((p, RDFS.seeAlso, URIRef(s['column_iris'][-1])))
         g.add((p, RDFS.isDefinedBy, links_module))
     return g

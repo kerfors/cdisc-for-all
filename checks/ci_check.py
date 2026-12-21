@@ -90,7 +90,7 @@ def check_link_check(data):
     # the published report, restricted to the results of the kept links
     shapes = set()
     for s in kept:
-        shapes |= {URIRef(s['shape']), URIRef(s['shape'] + '-ambiguous'), URIRef(s['shape'] + '-flagged')}
+        shapes |= {URIRef(s['shape']), URIRef(s['shape'] + '-ambiguous'), URIRef(s['shape'] + '-flagged'), URIRef(s['shape'] + '-other-domain')}
     pub = Graph().parse(REPO_ROOT / 'linked' / 'link-check.ttl')
     results = {r for r in pub.subjects(RDF.type, SH.ValidationResult) if pub.value(r, SH.sourceShape) in shapes}
     rep = URIRef(f'{NS}check/link-check')
