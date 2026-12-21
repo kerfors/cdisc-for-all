@@ -506,3 +506,11 @@ Of the conditional rules in the guidelines, only those about the meaning of the 
 **Code.** `examples/review_findings_topic_assigned_value.rq` (a Topic row for a --TESTCD variable without an assigned value; the SDTM class is not in the public export, so the findings Topic is read as the rule names it, --TESTCD) and `examples/review_lowest_level_bc_without_dec.rq` (a BC that no BC names as parent and that has no Data Element Concept; a BC marked "[RETIRED]" is not returned). The comment of `review_assigned_value_without_term.rq` quotes the guideline cells on assigned values it rests on. The llms.txt text in `cfa.catalog` names the queries.
 
 **Content.** Their results for the current pins, the review queries page, llms.txt; README and the cookbook README name them.
+
+## Link_Check from release to release (2026-12-21)
+
+Link_Check states where the published content does not resolve for one set of pins. The same report at two releases shows what a new pin, or a change of a link rule, resolved and what it added.
+
+**Code.** `examples/link_check_diff.py` reads `linked/link-check.ttl` and Reference_Versions.json at two git refs and writes one HTML page: per link, the results only in the older report, only in the newer, and in both with another shape, Value or reason; for a result in one report only, whether its row is in the base graph at the other ref. A result is the same when its IRI is the same. The page states no cause. The llms.txt text in `cfa.catalog` names the page.
+
+**Content.** The page for the two latest release tags; README, the example pages README, the start page and llms.txt name it.

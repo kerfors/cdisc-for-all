@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>cdisc-for-all: Link_Check from release to release</title>
+<style>
+body { font-family: system-ui, sans-serif; margin: 2em auto; max-width: 75em; padding: 0 1em; color: #222; }
+h1 { font-size: 1.5em; } h2 { font-size: 1.15em; margin-top: 2em; border-bottom: 1px solid #ccc; }
+h3 { font-size: 1em; margin: 1.5em 0 0.2em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88em; margin: 0.5em 0 1em; }
+th, td { border: 1px solid #ddd; padding: 0.25em 0.5em; text-align: left; vertical-align: top; }
+th { background: #f3f3f3; } td.n { text-align: right; } code { font-size: 0.95em; } .muted { color: #666; }
+</style></head><body>
+<h1>Link_Check from release to release</h1>
+<p>The results of <code>linked/link-check.ttl</code> at <code>ct-2026-09-25_cosmos-r19.4</code> (c7624b0): 407, and at <code>ct-2026-09-25_cosmos-r20</code> (447f4b6): 385. A result is the same in both when its IRI is the same. Per link: the results only in the old report, the results only in the new report, and the results in both whose shape, Value or reason differ (a result only in the old and one only in the new with the same link and row, and no other result of that row, count as one result that changed). For a result only in one report, "Row in" says whether its row is in the base graph of the other ref. The page states no cause: a result may come or go with a new pin or with a change of a link rule (see CHANGES.md between the two refs). Links that start from or end at a sign-in source are not shown.</p>
+<h2>Pinned versions</h2>
+<table><tr><th>Source</th><th>ct-2026-09-25_cosmos-r19.4</th><th>ct-2026-09-25_cosmos-r20</th></tr>
+<tr><td>cosmos</td><td>Package 19</td><td>Package 20 <span class="muted">(other pin)</span></td></tr>
+<tr><td>nci-code-cui-map</td><td>2026-07-11</td><td>2026-07-11</td></tr>
+<tr><td>ncit-flat</td><td>26.09d</td><td>26.09d</td></tr>
+<tr><td>nsv-registry</td><td>2026-04-03</td><td>2026-04-03</td></tr>
+<tr><td>sdtm-ct</td><td>2026-09-25</td><td>2026-09-25</td></tr>
+<tr><td>sdtm-model</td><td>2.0</td><td>2.0</td></tr>
+<tr><td>sdtmig</td><td>3.4</td><td>3.4</td></tr>
+<tr><td>sdtmig-fragments</td><td>3.4</td><td>3.4</td></tr>
+</table>
+<h2>Summary</h2><table><tr><th>Link</th><th class="n">Only in old</th><th class="n">Only in new</th><th class="n">Changed</th></tr>
+<tr><td><a href="#cosmos biomedical concept to NCIt">cosmos biomedical concept to NCIt</a></td><td class="n">1</td><td class="n">11</td><td class="n">0</td></tr>
+<tr><td><a href="#cosmos dataset specialization to assigned term">cosmos dataset specialization to assigned term</a></td><td class="n">2</td><td class="n">3</td><td class="n">0</td></tr>
+<tr><td><a href="#cosmos dataset specialization to nsv">cosmos dataset specialization to nsv</a></td><td class="n">23</td><td class="n">0</td><td class="n">3</td></tr>
+<tr><td><a href="#cosmos relationship object">cosmos relationship object</a></td><td class="n">9</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><td><a href="#cosmos value list to term">cosmos value list to term</a></td><td class="n">2</td><td class="n">1</td><td class="n">1</td></tr>
+</table>
+<h2 id="cosmos biomedical concept to NCIt">cosmos biomedical concept to NCIt</h2>
+<h3>Only in ct-2026-09-25_cosmos-r19.4 (1)</h3>
+<table><tr><th>Row (key after the table)</th><th>Shape</th><th>Value</th><th>Reason</th><th>Row in ct-2026-09-25_cosmos-r20</th></tr>
+<tr><td>C229125/C171000</td><td>cosmos biomedical concept to NCIt</td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td><td>no</td></tr>
+</table>
+<h3>Only in ct-2026-09-25_cosmos-r20 (11)</h3>
+<table><tr><th>Row (key after the table)</th><th>Shape</th><th>Value</th><th>Reason</th><th>Row in ct-2026-09-25_cosmos-r19.4</th></tr>
+<tr><td>C229125/C82510</td><td>cosmos biomedical concept to NCIt</td><td>C229125</td><td>No row of Thesaurus has code &quot;C229125&quot;.</td><td>no</td></tr>
+<tr><td>C229427/C117511</td><td>cosmos biomedical concept to NCIt</td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td><td>no</td></tr>
+<tr><td>C229427/C117512</td><td>cosmos biomedical concept to NCIt</td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td><td>no</td></tr>
+<tr><td>C229427/C117529</td><td>cosmos biomedical concept to NCIt</td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td><td>no</td></tr>
+<tr><td>C229427/C117530</td><td>cosmos biomedical concept to NCIt</td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td><td>no</td></tr>
+<tr><td>C229427/C127786</td><td>cosmos biomedical concept to NCIt</td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td><td>no</td></tr>
+<tr><td>C229427/C13717</td><td>cosmos biomedical concept to NCIt</td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td><td>no</td></tr>
+<tr><td>C229427/C171000</td><td>cosmos biomedical concept to NCIt</td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td><td>no</td></tr>
+<tr><td>C229427/C25185</td><td>cosmos biomedical concept to NCIt</td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td><td>no</td></tr>
+<tr><td>C229427/C25372</td><td>cosmos biomedical concept to NCIt</td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td><td>no</td></tr>
+<tr><td>C229427/C25692</td><td>cosmos biomedical concept to NCIt</td><td>C229427</td><td>No row of Thesaurus has code &quot;C229427&quot;.</td><td>no</td></tr>
+</table>
+<h2 id="cosmos dataset specialization to assigned term">cosmos dataset specialization to assigned term</h2>
+<h3>Only in ct-2026-09-25_cosmos-r19.4 (2)</h3>
+<table><tr><th>Row (key after the table)</th><th>Shape</th><th>Value</th><th>Reason</th><th>Row in ct-2026-09-25_cosmos-r20</th></tr>
+<tr><td>MK/GPBAEST/MKTEST</td><td>cosmos dataset specialization to assigned term</td><td>C181502</td><td>No row of SDTM Terminology has Codelist Code &quot;C127270&quot; and Code &quot;C181502&quot;.</td><td>yes</td></tr>
+<tr><td>MK/GPBAEST/MKTESTCD</td><td>cosmos dataset specialization to assigned term</td><td>C181502</td><td>No row of SDTM Terminology has Codelist Code &quot;C127269&quot; and Code &quot;C181502&quot;.</td><td>yes</td></tr>
+</table>
+<h3>Only in ct-2026-09-25_cosmos-r20 (3)</h3>
+<table><tr><th>Row (key after the table)</th><th>Shape</th><th>Value</th><th>Reason</th><th>Row in ct-2026-09-25_cosmos-r19.4</th></tr>
+<tr><td>LB/MICROCYRBC/LBTEST</td><td>cosmos dataset specialization to assigned term</td><td>C201227</td><td>No row of SDTM Terminology has Codelist Code &quot;C67154&quot; and Code &quot;C201227&quot;.</td><td>yes</td></tr>
+<tr><td>LB/MICROCYRBC/LBTESTCD</td><td>cosmos dataset specialization to assigned term</td><td>C201227</td><td>No row of SDTM Terminology has Codelist Code &quot;C65047&quot; and Code &quot;C201227&quot;.</td><td>yes</td></tr>
+<tr><td>PR/PETSCAN/PRDECOD</td><td>cosmos dataset specialization to assigned term</td><td>C17007</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and Code &quot;C17007&quot;.</td><td>yes</td></tr>
+</table>
+<h2 id="cosmos dataset specialization to nsv">cosmos dataset specialization to nsv</h2>
+<h3>Only in ct-2026-09-25_cosmos-r19.4 (23)</h3>
+<table><tr><th>Row (key after the table)</th><th>Shape</th><th>Value</th><th>Reason</th><th>Row in ct-2026-09-25_cosmos-r20</th></tr>
+<tr><td>GF/CPNUMVARALTEXON/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/CPNUMVARATIO/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/CPNUMVARINTP/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/CPNUMVARNUMGCPY/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/GENESIGINTP/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/GENESIGSCORE/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/SEQREAREADDEPTH/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/SEQREARGENE1/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/SEQREARGENE2/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/SEQREARIMPCLASS/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/SEQREARPREINFRIND/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/SEQREARTYPE/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/SNVGENOTYPE/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/SNVPRAMACHG/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/SNVPRCSEQCHG/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/SNVREADEPTH/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/SNVVAREADEPTHRD/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>GF/SNVVARIMPCLASS/GFPRVID</td><td>cosmos dataset specialization to nsv</td><td>GFPRVID</td><td>No row of Approved NSVs-alpha has Variable Name &quot;PRVID&quot;.</td><td>no</td></tr>
+<tr><td>MH/MEDHISTPRESP/MHEVTTYP</td><td>cosmos dataset specialization to nsv</td><td>MHEVTTYP</td><td>No row of Approved NSVs-alpha has Variable Name &quot;EVTTYP&quot;.</td><td>no</td></tr>
+<tr><td>MH/MHBRCADIAG/MHEVTTYP</td><td>cosmos dataset specialization to nsv</td><td>MHEVTTYP</td><td>No row of Approved NSVs-alpha has Variable Name &quot;EVTTYP&quot;.</td><td>no</td></tr>
+<tr><td>MH/MHBRCARELAPSE/MHEVTTYP</td><td>cosmos dataset specialization to nsv</td><td>MHEVTTYP</td><td>No row of Approved NSVs-alpha has Variable Name &quot;EVTTYP&quot;.</td><td>no</td></tr>
+<tr><td>TU/TUMIDENT/PRVIR</td><td>cosmos dataset specialization to nsv</td><td>PRVIR</td><td>The rule gives no key to look for in Approved NSVs-alpha for domain &quot;TU&quot; and sdtm_variable &quot;PRVIR&quot;.</td><td>yes</td></tr>
+<tr><td>TU/TUMIDENT/PRVIRP</td><td>cosmos dataset specialization to nsv</td><td>PRVIRP</td><td>The rule gives no key to look for in Approved NSVs-alpha for domain &quot;TU&quot; and sdtm_variable &quot;PRVIRP&quot;.</td><td>yes</td></tr>
+</table>
+<h3>In both, changed (3)</h3>
+<table><tr><th>Row (key after the table)</th><th>Column</th><th>ct-2026-09-25_cosmos-r19.4</th><th>ct-2026-09-25_cosmos-r20</th></tr>
+<tr><td rowspan="1">CE/CEHYPOGLYEVENT/WHENOCC</td><td>reason</td><td>The rule gives no key to look for in Approved NSVs-alpha for domain &quot;CE&quot; and sdtm_variable &quot;WHENOCC&quot;.</td><td>No row of Approved NSVs-alpha has Variable Name &quot;WHENOCC&quot;.</td></tr>
+<tr><td rowspan="1">IE/EXCL01/TIVERS</td><td>reason</td><td>The rule gives no key to look for in Approved NSVs-alpha for domain &quot;IE&quot; and sdtm_variable &quot;TIVERS&quot;.</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TIVERS&quot;.</td></tr>
+<tr><td rowspan="1">IE/INCL01/TIVERS</td><td>reason</td><td>The rule gives no key to look for in Approved NSVs-alpha for domain &quot;IE&quot; and sdtm_variable &quot;TIVERS&quot;.</td><td>No row of Approved NSVs-alpha has Variable Name &quot;TIVERS&quot;.</td></tr>
+</table>
+<h2 id="cosmos relationship object">cosmos relationship object</h2>
+<h3>Only in ct-2026-09-25_cosmos-r19.4 (9)</h3>
+<table><tr><th>Row (key after the table)</th><th>Shape</th><th>Value</th><th>Reason</th><th>Row in ct-2026-09-25_cosmos-r20</th></tr>
+<tr><td>HO/EMERGENCYVISIT/HOENDTC</td><td>cosmos relationship object</td><td>HOTRT</td><td>No row of cdisc_sdtm_dataset_specializations_latest has domain &quot;HO&quot;, vlm_group_id &quot;EMERGENCYVISIT&quot; and sdtm_variable &quot;HOTRT&quot;.</td><td>yes</td></tr>
+<tr><td>HO/HOSPITALSTAY/HOENDTC</td><td>cosmos relationship object</td><td>HOTRT</td><td>No row of cdisc_sdtm_dataset_specializations_latest has domain &quot;HO&quot;, vlm_group_id &quot;HOSPITALSTAY&quot; and sdtm_variable &quot;HOTRT&quot;.</td><td>yes</td></tr>
+<tr><td>RP/MENARAGE/RPSTRESU</td><td>cosmos relationship object</td><td>RPSTRESN</td><td>No row of cdisc_sdtm_dataset_specializations_latest has domain &quot;RP&quot;, vlm_group_id &quot;MENARAGE&quot; and sdtm_variable &quot;RPSTRESN&quot;.</td><td>yes</td></tr>
+<tr><td>RP/MENFDUR/RPSTRESU</td><td>cosmos relationship object</td><td>RPSTRESN</td><td>No row of cdisc_sdtm_dataset_specializations_latest has domain &quot;RP&quot;, vlm_group_id &quot;MENFDUR&quot; and sdtm_variable &quot;RPSTRESN&quot;.</td><td>yes</td></tr>
+<tr><td>RP/MENOAGE/RPSTRESU</td><td>cosmos relationship object</td><td>RPSTRESN</td><td>No row of cdisc_sdtm_dataset_specializations_latest has domain &quot;RP&quot;, vlm_group_id &quot;MENOAGE&quot; and sdtm_variable &quot;RPSTRESN&quot;.</td><td>yes</td></tr>
+<tr><td>RP/MENSDUR/RPSTRESU</td><td>cosmos relationship object</td><td>RPSTRESN</td><td>No row of cdisc_sdtm_dataset_specializations_latest has domain &quot;RP&quot;, vlm_group_id &quot;MENSDUR&quot; and sdtm_variable &quot;RPSTRESN&quot;.</td><td>yes</td></tr>
+<tr><td>RP/MENSDURA/RPSTRESU</td><td>cosmos relationship object</td><td>RPSTRESN</td><td>No row of cdisc_sdtm_dataset_specializations_latest has domain &quot;RP&quot;, vlm_group_id &quot;MENSDURA&quot; and sdtm_variable &quot;RPSTRESN&quot;.</td><td>yes</td></tr>
+<tr><td>SC/GSTABRTH/SCSTRESU</td><td>cosmos relationship object</td><td>SCSTRES</td><td>No row of cdisc_sdtm_dataset_specializations_latest has domain &quot;SC&quot;, vlm_group_id &quot;GSTABRTH&quot; and sdtm_variable &quot;SCSTRES&quot;.</td><td>yes</td></tr>
+<tr><td>TU/TUMIDENT_RECIST1_1/TUREFID</td><td>cosmos relationship object</td><td>PRTRT</td><td>No row of cdisc_sdtm_dataset_specializations_latest has domain &quot;TU&quot;, vlm_group_id &quot;TUMIDENT_RECIST1_1&quot; and sdtm_variable &quot;PRTRT&quot;.</td><td>yes</td></tr>
+</table>
+<h2 id="cosmos value list to term">cosmos value list to term</h2>
+<h3>Only in ct-2026-09-25_cosmos-r19.4 (2)</h3>
+<table><tr><th>Row (key after the table)</th><th>Shape</th><th>Value</th><th>Reason</th><th>Row in ct-2026-09-25_cosmos-r20</th></tr>
+<tr><td>FA/ACMITYPE/FAMETHOD</td><td>cosmos value list to term</td><td>CORONARY ANGIOGRAPHY;AUTOPSY</td><td>No row of SDTM Terminology has Codelist Code &quot;C85492&quot; and CDISC Submission Value &quot;AUTOPSY&quot;.</td><td>yes</td></tr>
+<tr><td>PR/ULTRASOUND/PRLOC</td><td>cosmos value list to term</td><td>ABDOMEN;PELVIS;HEART;BREAST</td><td>No row of SDTM Terminology has Codelist Code &quot;C74456&quot; and CDISC Submission Value &quot;ABDOMEN&quot;.</td><td>yes</td></tr>
+</table>
+<h3>Only in ct-2026-09-25_cosmos-r20 (1)</h3>
+<table><tr><th>Row (key after the table)</th><th>Shape</th><th>Value</th><th>Reason</th><th>Row in ct-2026-09-25_cosmos-r19.4</th></tr>
+<tr><td>PR/RADIATIONCANCER/PRDECOD</td><td>cosmos value list to term</td><td>3D CONFORMAL RADIATION THERAPY;INTENSITY-MODULATED RADIATION THERAPY;RADIOSURGERY;STEREOTACTIC BODY RADIATION THERAPY;TOTAL BODY IRRADIATION;BRACHYTHERAPY, INTRACAVITARY;BRACHYTHERAPY, INTERSTITIAL;RADIOEMBOLIZATION</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and CDISC Submission Value &quot;RADIOSURGERY&quot;, &quot;STEREOTACTIC BODY RADIATION THERAPY&quot;, &quot;TOTAL BODY IRRADIATION&quot; or &quot;RADIOEMBOLIZATION&quot;.</td><td>yes</td></tr>
+</table>
+<h3>In both, changed (1)</h3>
+<table><tr><th>Row (key after the table)</th><th>Column</th><th>ct-2026-09-25_cosmos-r19.4</th><th>ct-2026-09-25_cosmos-r20</th></tr>
+<tr><td rowspan="2">PR/RADTHERAPHYBREASTCANCER/PRDECOD</td><td>value</td><td>3D CONFORMAL RADIATION THERAPY;INTENSITY-MODULATED RADIATION THERAPY;RADIOSURGERY;STEREOTACTIC BODY RADIATION THERAPY;BRACHYTHERAPY, INTRACAVITARY;BRACHYTHERAPY, INTERSTITIAL</td><td>3D CONFORMAL RADIATION THERAPY;INTENSITY-MODULATED RADIATION THERAPY;RADIOSURGERY;STEREOTACTIC BODY RADIATION THERAPY;TOTAL BODY IRRADIATION;BRACHYTHERAPY, INTRACAVITARY;BRACHYTHERAPY, INTERSTITIAL;RADIOEMBOLIZATION</td></tr>
+<tr><td>reason</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and CDISC Submission Value &quot;RADIOSURGERY&quot; or &quot;STEREOTACTIC BODY RADIATION THERAPY&quot;.</td><td>No row of SDTM Terminology has Codelist Code &quot;C101858&quot; and CDISC Submission Value &quot;RADIOSURGERY&quot;, &quot;STEREOTACTIC BODY RADIATION THERAPY&quot;, &quot;TOTAL BODY IRRADIATION&quot; or &quot;RADIOEMBOLIZATION&quot;.</td></tr>
+</table>
+</body></html>
