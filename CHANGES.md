@@ -586,3 +586,9 @@ README, PLANNED.md, IDEAS.md, the start page and the cookbook README are correct
 ## A shorter README (2026-12-25)
 
 The README had grown to hold the design, the checks and the instructions for every tool. It now says what this is, where to start, the rules, and what to know before use. How it is built and checked, and why, is in DESIGN.md; the examples and the review queries are in examples/README.md; the MCP server is in mcp/README.md; the planned items are all in PLANNED.md. The start page links to the new places. No rule has changed, no code and no content.
+
+## Less repetition in PLANNED.md, the cookbook README and llms.txt (2026-12-25)
+
+**Code.** `cfa/catalog.py`: the section "Using it" of llms.txt points to the cookbook, the review queries and the MCP server instead of describing each query again. The list of links with their rules is unchanged.
+
+**Content.** llms.txt rebuilt; the catalogue is the same graph. PLANNED.md no longer lists steps that are done. The cookbook README points to the examples README for the review queries.

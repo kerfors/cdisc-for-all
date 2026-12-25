@@ -22,21 +22,11 @@ Facts below are from the pins in [`Reference_Versions.json`](Reference_Versions.
 - Temporal is not in C177910. NCIt has C73990 Temporal; it is in no CDISC codelist.
 - SDTM CT has no codelist of data types. NCIt has data-type concepts under C42645 Data Type; in NCIt 26.11d none of them is an ISO 8601 duration literal.
 
-**In cdisc-for-all today**
-
-- Both columns are cell text in the COSMoS base graph, and their values are in the COSMoS model graph as published. Result Scale has a link by rule to C177910; Result Data Type has no link: no published key and no codelist.
-- C177910 is in the SDTM CT graph, which carries SDTM CT in full.
+**In cdisc-for-all today:** each Result Scale value of a BC has a link by rule to the term of C177910 with the same CDISC Submission Value, compared without regard to case. A value without a term would be listed in Link_Check; in Package 20 there is none. Result Data Type stays text.
 
 **Asked of CDISC:** [BCD-98](https://jira.cdisc.org/browse/BCD-98) (2026-11-29). A codelist reference and an NCIt code per value for both pick-lists, as Origin Type and Origin Source have. Result Scale: refer to C177910, and decide on Temporal (add it to C177910, where NCIt C73990 exists, or move it to Result Data Type). Result Data Type: a new codelist that reuses the NCIt data-type concepts. In Package 20, CDISC moved the Temporal BCs to Quantitative; the codelist reference and the codes are not in the model yet.
 
-**Possible next steps**
-
-1. Done 2026-12-25: a link by rule from each Result Scale value of a BC to the term of C177910 (from the BC hierarchy table, one row per BC). The rule: the COSMoS value equals the term's CDISC Submission Value, compared without regard to case (COSMoS "Nominal", SDTM CT "NOMINAL"). The link goes in the by-rule graph.
-2. A value with no target in C177910 is listed in Link_Check. In Package 20 there is none: Temporal is no longer used.
-3. Result Data Type stays text until CDISC publishes a codelist for it.
-4. If CDISC adds the codes to COSMoS's model, the COSMoS model graph carries them as published, and a published-key link replaces the link by rule.
-
-To recheck with each new COSMoS package, SDTM CT and NCIt release.
+**If CDISC adds the codes** to COSMoS's model, the COSMoS model graph carries them as published, and a published-key link replaces the link by rule. To recheck with each new COSMoS package, SDTM CT and NCIt release.
 
 ## 2. Instrument membership
 
@@ -59,13 +49,4 @@ Which questionnaire, functional test or clinical classification an item belongs 
 
 **Asked of CDISC:** [BCD-91](https://jira.cdisc.org/browse/BCD-91), on instrument membership.
 
-**In cdisc-for-all today**
-
-- SDTM CT is carried in full (since 2026-12-15), so the three category codelists and all four test-code codelists (APCH1TC, ADCTC, ADC1TC, CSS01TC) are in the graphs.
-- An instrument term has a link by rule to its test-code codelist (since 2026-12-25).
-
-**Possible next steps**
-
-1. Done 2026-12-15: SDTM CT is carried in full, and the NCIt scope followed (the concepts of the SDTM CT rows with their ancestors).
-2. Done 2026-12-25: a link by rule from the instrument term to its test-code codelist, with that rule stated. Each test code term's membership then follows from its published Codelist Code, and the item's BC from the NCIt code they share (cookbook recipe 16). The names in `bc_categories` are not used: tested against the same content, they reach fewer item BCs than the codes do. A published key would replace the rule.
-3. Membership only. The kind of item is not published, so it is not added (see BCD-91).
+**In cdisc-for-all today:** an instrument term has a link by rule to its test-code codelist. The test codes follow from the published Codelist Code, and an item's BC from the NCIt code they share (cookbook recipe 16). The names in `bc_categories` are not used: they reach fewer item BCs than the codes do. The kind of item is not published, so it is not added. A published key would replace the rule.
