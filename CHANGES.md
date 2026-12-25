@@ -582,3 +582,7 @@ The page that compares Link_Check from release to release keeps showing the last
 ## The documentation read against the repository (2026-12-25)
 
 README, PLANNED.md, IDEAS.md, the start page and the cookbook README are corrected where they were older than what is built: the status date, the number of MCP tools, the two planned items that now have links by rule, the pins that the ideas rest on, the start page's text on the test MBAB, and the start page's planned list, which still named the cookbook. No code and no content changed.
+
+## A shorter README (2026-12-25)
+
+The README had grown to hold the design, the checks and the instructions for every tool. It now says what this is, where to start, the rules, and what to know before use. How it is built and checked, and why, is in DESIGN.md; the examples and the review queries are in examples/README.md; the MCP server is in mcp/README.md; the planned items are all in PLANNED.md. The start page links to the new places. No rule has changed, no code and no content.

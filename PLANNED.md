@@ -1,6 +1,13 @@
-# Planned: two items in detail
+# Planned
 
-Two of the [planned](README.md#planned) items, with what the sources publish today and the possible next steps. What is built is marked as done. Both follow [the rules](README.md#the-rules): a link rests on a published key or on a stated rule, and what does not resolve is reported in Link_Check, not repaired.
+In no fixed order. All of it follows [the rules](README.md#the-rules).
+
+- **Dereferenceable IRIs**: today `def/`, `id/`, `link/`, `rule/` and `check/` are identifiers only. Options: w3id redirects to generated pages, or the vocabulary graph served at `def/`.
+- **SSSOM** for the other links by rule.
+- **A DOI per release** (Zenodo), citable.
+- **Named relations, in a separate repository**: what a link means, for example that a Dataset Specialization specializes a BC, or that one concept is broader than another. Every statement there is marked as interpretation and points back to the cdisc-for-all link it rests on, so a reader can always tell what CDISC and NCI published from what that layer adds. It starts from the questions a study designer asks of the content, those with the fewest dependencies first, and reuses existing vocabularies (SKOS, the OBO Relation Ontology) where their meaning fits.
+- **Codes for COSMoS Result Scale and Result Data Type** (asked of CDISC as BCD-98). Result Scale has a link by rule until COSMoS publishes the codes; Result Data Type stays text. [Details](#1-cosmos-result-scale-and-result-data-type-words-not-codes).
+- **A published key for instrument membership** (raised with CDISC as BCD-91). Until then it is a link by rule. [Details](#2-instrument-membership).
 
 Facts below are from the pins in [`Reference_Versions.json`](Reference_Versions.json) (COSMoS Package 20, SDTM CT 2026-09-25, NCIt 26.09d), unless another release is named.
 

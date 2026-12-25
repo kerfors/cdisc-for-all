@@ -63,7 +63,7 @@ PREFIX csdtm: <https://www.cdisc.org/cosmos/sdtm_v1.0/>
 
 **A "/" in the local name.** The by-rule links name the target table after a "/": escape it with a backslash, `dsr:value_list\/sdtm-ct\/SDTM%20Terminology` (recipe 07), or write the full IRI in `<...>`.
 
-**Row IRIs.** A row's IRI is made by rule from the table and its key (README, Identifiers). To start from a row, build its IRI with `BIND(IRI(CONCAT(...)))` (recipe 10: a codelist row, whose empty Codelist Code gives an empty segment, `...SDTM%20Terminology//C78734`), or find it by a column value (most recipes).
+**Row IRIs.** A row's IRI is made by rule from the table and its key ([DESIGN.md](../../DESIGN.md#identifiers)). To start from a row, build its IRI with `BIND(IRI(CONCAT(...)))` (recipe 10: a codelist row, whose empty Codelist Code gives an empty segment, `...SDTM%20Terminology//C78734`), or find it by a column value (most recipes).
 
 **Parameters.** One `VALUES` line per recipe that has a parameter; a pair of parameters is `VALUES (?a ?b) { ("x" "y") }` (recipe 07).
 
