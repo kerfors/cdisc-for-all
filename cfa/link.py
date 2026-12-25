@@ -341,6 +341,9 @@ def unresolved(g, spec, node, value):
     if spec['separator'] is None:
         return [value]
     linked = {_values(g, t, spec['target_iris'])[-1] for t in g.objects(node, URIRef(spec['iri']))}
+    if spec['rule_function']:
+        func, vals = RULE_FUNCTIONS[spec['rule_function']](g), _values(g, node, spec['column_iris'])
+        return [t for t in _tokens(value, spec['separator']) if not {k[-1] for k in func(vals[:-1] + [t])} & linked]
     return [t for t in _tokens(value, spec['separator']) if t not in linked]
 
 
@@ -364,7 +367,8 @@ def reason(g, spec, node, value, result):
         empty = ''.join(f' and an empty {c}' for c in spec['target_empty'])
         within = f' (one of the values of its {spec["target"][-1]}, split at "{spec["target_separator"]}")' if spec['target_separator'] else ''
         if spec['rule_function']:
-            keys = RULE_FUNCTIONS[spec['rule_function']](g)(vals)
+            func = RULE_FUNCTIONS[spec['rule_function']](g)
+            keys = func(vals) if spec['separator'] is None else [k for t in unresolved(g, spec, node, value) for k in func(vals[:-1] + [t])]
             if not keys:
                 return f'The rule gives no key to look for in {rng} for {_has(spec["columns"], vals)}.'
             return f'No row of {rng} has ' + ', or '.join(_has(spec['target'], k) for k in keys) + f'{empty}{within}.'
@@ -562,6 +566,17 @@ def _instrument_test_codes(g):
     return keys
 
 
+def _domain_term(g):
+    """The term of the codelist DOMAIN (C66734) with the domain name as its submission value."""
+    return lambda vals: [('C66734', vals[-1])]
+
+
+def _result_scale_term(g):
+    """The term of the codelist RSLSCLRS (C177910) for each result scale, in upper case as SDTM CT
+    writes it."""
+    return lambda vals: [('C177910', x.upper()) for x in _tokens(vals[-1], ';')]
+
+
 RULE_FUNCTIONS = {
     'sdtmig-model-variable': _sdtmig_model_variable,
     'cosmos-model-variable': _cosmos_model_variable,
@@ -569,4 +584,6 @@ RULE_FUNCTIONS = {
     'cd-short-version': _cd_short_version,
     'model-name-fragment': _model_name_fragment,
     'instrument-test-codes': _instrument_test_codes,
+    'domain-term': _domain_term,
+    'result-scale-term': _result_scale_term,
 }

@@ -336,6 +336,48 @@ slots:
       names: '["ASSESSES", "CLASSIFIES", "DECODES", "DESCRIBES", "GROUPS", "GROUPS_BY", "IDENTIFIES", "IDENTIFIES_OBSERVATION", "IDENTIFIES_PRODUCT_IN", "IDENTIFIES_TUMOR_IN", "INDICATES", "IS_ATTRIBUTE_FOR", "IS_DECODED_BY", "IS_DERIVED_FROM", "IS_EPOCH_OF", "IS_GROUPED_BY", "IS_INDICATOR_FOR", "IS_ORIGINAL_TEXT_FOR", "IS_POSITION_FOR", "IS_REASON_FOR", "IS_RESULT_OF", "IS_SPECIMEN_TESTED_IN", "IS_SUBJECT_STATE_FOR", "IS_TIMING_FOR", "IS_UNIT_FOR", "PERFORMED", "PERFORMS", "QUALIFIES", "SPECIFIES", "IS_VALUE_OF", "IS_REFERENCE_TERMINOLOGY_FOR", "IS_REFERENCE_VALUE_FOR", "IS_DEVICE_FOR"]'
       named_by_rule: "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row."
 
+  # --- Names that are terms of an SDTM CT codelist the source does not give
+
+  "cosmos dataset specialization to domain":
+    description: A Dataset Specialization variable row to the SDTM CT term row of its domain.
+    slot_uri: https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#domain/sdtm-ct/SDTM%20Terminology
+    domain: cdisc_sdtm_dataset_specializations_latest
+    range: "SDTM Terminology"
+    annotations:
+      link: by rule
+      columns: '["domain"]'
+      target: '["Codelist Code", "CDISC Submission Value"]'
+      rule_function: domain-term
+      rule: "domain equals the CDISC Submission Value of a term of the codelist SDTM Domain Abbreviation (DOMAIN, C66734)."
+
+  "sdtmig dataset to domain":
+    description: An SDTMIG variable row to the SDTM CT term row of the domain its Dataset Name names.
+    slot_uri: https://kerfors.github.io/cdisc-for-all/rule/sdtmig/SDTMIG#Dataset%20Name/sdtm-ct/SDTM%20Terminology
+    domain: "SDTMIG"
+    range: "SDTM Terminology"
+    annotations:
+      link: by rule
+      columns: '["Dataset Name"]'
+      target: '["Codelist Code", "CDISC Submission Value"]'
+      rule_function: domain-term
+      rule: "Dataset Name equals the CDISC Submission Value of a term of the codelist SDTM Domain Abbreviation (DOMAIN, C66734)."
+      unmatched: not reported
+      unmatched_rule: "The rule matches names; it does not resolve a published reference. Dataset Name also holds SUPPQUAL, which is not a term of the codelist."
+
+  "cosmos hierarchy to result scale":
+    description: A BC hierarchy row to the SDTM CT term row of each value in its result_scales.
+    slot_uri: https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_biomedical_concepts_hierarchy_latest#result_scales/sdtm-ct/SDTM%20Terminology
+    domain: cdisc_biomedical_concepts_hierarchy_latest
+    range: "SDTM Terminology"
+    multivalued: true
+    annotations:
+      link: by rule
+      columns: '["result_scales"]'
+      target: '["Codelist Code", "CDISC Submission Value"]'
+      separator: ";"
+      rule_function: result-scale-term
+      rule: "Each value of result_scales (split at \";\"), in upper case, equals the CDISC Submission Value of a term of the codelist Result Scale Response (RSLSCLRS, C177910). COSMoS writes Nominal, SDTM CT writes NOMINAL."
+
   # --- Instruments (questionnaires, functional tests, clinical classifications)
 
   "sdtm-ct instrument term to test codes":
