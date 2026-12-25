@@ -395,6 +395,7 @@ check:link-check
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRDECOD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADTHERAPHYBREASTCANCER/PRDECOD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SURGBRCAPRESP/PRDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/nsv%20limited%20to%20domain/nsv-registry/Approved%20NSVs-alpha/ASYDTC/TAUG-PanCan%20v1.0> ,
         <https://kerfors.github.io/cdisc-for-all/check/nsv%20qualified%20variable%20to%20nsv-ambiguous/nsv-registry/Approved%20NSVs-alpha/INFRTU/CDASHIG%20v2.3> ,
         <https://kerfors.github.io/cdisc-for-all/check/nsv%20qualified%20variable%20to%20nsv-ambiguous/nsv-registry/Approved%20NSVs-alpha/STNGOT/TAUG-T1D%20-%20P%26D%20v1.0> ,
         <https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/ANTXHI/QRS%3A%20PI%20v2.0%20TAUG-COVID-19%20v2.0> ,
@@ -403,7 +404,9 @@ check:link-check
         <https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/ANVLLO/TAUG-COVID-19%20v2.0> ,
         <https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/ASYDTC/TAUG-PanCan%20v1.0> ,
         <https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/ATC4CD/CDASHIG%20%20v2.2> ,
-        <https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/SYMPTM/QRS%3A%20PRO-CTCAE%20v1.0> ;
+        <https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/SYMPTM/QRS%3A%20PRO-CTCAE%20v1.0> ,
+        <https://kerfors.github.io/cdisc-for-all/check/nsv%20used%20in%20domain/nsv-registry/Approved%20NSVs-alpha/CNTRY/TAUG-COVID-19%20v2.0> ,
+        <https://kerfors.github.io/cdisc-for-all/check/nsv%20used%20in%20domain/nsv-registry/Approved%20NSVs-alpha/CTRYSD/TAUG-COVID-19%20v2.0> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229123/C171435>
@@ -5852,6 +5855,20 @@ check:link-check
     sh:value "SIMPLE MASTECTOMY;LYMPH NODE DISSECTION;TOTAL MASTECTOMY;MODIFIED RADICAL MASTECTOMY;RADICAL MASTECTOMY;LUMPECTOMY" ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/check/nsv%20limited%20to%20domain/nsv-registry/Approved%20NSVs-alpha/ASYDTC/TAUG-PanCan%20v1.0>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ASYDTC/TAUG-PanCan%20v1.0> ;
+    sh:resultMessage
+        "No row of SDTM Terminology has Codelist Code \"C66734\" and CDISC Submission Value \"PF\"." ,
+        "nsv limited to domain: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Limited%20to%20Domain%28s%29> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/nsv%20limited%20to%20domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/nsv%20limited%20to%20domain> ;
+    sh:value "BS (Biospecimen Findings) GF (Genomics Findings) IS (Immunogenicity Specimen Assessments) LB (Laboratory Test Results) MB (Microbiology Specimen) MI (Microscopic Findings) MS (Microbiology Susceptibility) PC (Pharmacokinetics Concentrations) PF (Pharmacogenomics/Genetics Findings)" ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/check/nsv%20qualified%20variable%20to%20nsv-ambiguous/nsv-registry/Approved%20NSVs-alpha/INFRTU/CDASHIG%20v2.3>
     a sh:ValidationResult ;
     sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/INFRTU/CDASHIG%20v2.3> ;
@@ -5978,4 +5995,32 @@ check:link-check
     sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist> ;
     sh:value """This is the CODELIST reference: Patient-Reported Outcomes version Of The Common Terminology Criteria For Adverse Events (PRO-CTCAE™) QUICK GUIDE TO THE ITEM LIBRARY\r
 """ ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/nsv%20used%20in%20domain/nsv-registry/Approved%20NSVs-alpha/CNTRY/TAUG-COVID-19%20v2.0>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/CNTRY/TAUG-COVID-19%20v2.0> ;
+    sh:resultMessage
+        "No row of SDTM Terminology has Codelist Code \"C66734\" and CDISC Submission Value \"ER\"." ,
+        "nsv used in domain: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Used%20in%20Domain%28s%29> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/nsv%20used%20in%20domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/nsv%20used%20in%20domain> ;
+    sh:value "ER (Environmental and Social Factors)" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/nsv%20used%20in%20domain/nsv-registry/Approved%20NSVs-alpha/CTRYSD/TAUG-COVID-19%20v2.0>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/CTRYSD/TAUG-COVID-19%20v2.0> ;
+    sh:resultMessage
+        "No row of SDTM Terminology has Codelist Code \"C66734\" and CDISC Submission Value \"ER\"." ,
+        "nsv used in domain: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Used%20in%20Domain%28s%29> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/nsv%20used%20in%20domain-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/nsv%20used%20in%20domain> ;
+    sh:value "ER (Environmental and Social Factors)" ;
 .

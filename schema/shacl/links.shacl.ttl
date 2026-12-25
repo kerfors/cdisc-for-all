@@ -161,6 +161,13 @@ PREFIX sh: <http://www.w3.org/ns/shacl#>
     sh:target <https://kerfors.github.io/cdisc-for-all/shape/ncit%20concept%20to%20parent-target> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/shape/nsv%20limited%20to%20domain>
+    a sh:NodeShape ;
+    sh:severity sh:Info ;
+    sh:sparql <https://kerfors.github.io/cdisc-for-all/shape/nsv%20limited%20to%20domain-sparql> ;
+    sh:target <https://kerfors.github.io/cdisc-for-all/shape/nsv%20limited%20to%20domain-target> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/shape/nsv%20qualified%20variable%20to%20model%20variable>
     a sh:NodeShape ;
     sh:severity sh:Info ;
@@ -187,6 +194,13 @@ PREFIX sh: <http://www.w3.org/ns/shacl#>
     sh:severity sh:Info ;
     sh:sparql <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist-sparql> ;
     sh:target <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist-target> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/shape/nsv%20used%20in%20domain>
+    a sh:NodeShape ;
+    sh:severity sh:Info ;
+    sh:sparql <https://kerfors.github.io/cdisc-for-all/shape/nsv%20used%20in%20domain-sparql> ;
+    sh:target <https://kerfors.github.io/cdisc-for-all/shape/nsv%20used%20in%20domain-target> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/sdtm-ct%20term%20to%20codelist>
@@ -431,12 +445,12 @@ PREFIX sh: <http://www.w3.org/ns/shacl#>
 <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20result%20scale-sparql>
     a sh:SPARQLConstraint ;
     sh:message "cosmos hierarchy to result scale: no by rule link for the value" ;
-    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#result_scales> ?value . OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_biomedical_concepts_hierarchy_latest#result_scales/sdtm-ct/SDTM%20Terminology> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\", \"q\"))) / STRLEN(\";\") + 1)" ;
+    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#result_scales> ?value . OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_biomedical_concepts_hierarchy_latest#result_scales/sdtm-ct/SDTM%20Terminology> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\"))) / STRLEN(\";\") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20result%20scale-target>
     a sh:SPARQLTarget ;
-    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/cosmos#cdisc_biomedical_concepts_hierarchy_latest> . ?this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#result_scales> ?value . OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_biomedical_concepts_hierarchy_latest#result_scales/sdtm-ct/SDTM%20Terminology> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\", \"q\"))) / STRLEN(\";\") + 1)" ;
+    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/cosmos#cdisc_biomedical_concepts_hierarchy_latest> . ?this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#result_scales> ?value . OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_biomedical_concepts_hierarchy_latest#result_scales/sdtm-ct/SDTM%20Terminology> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\"))) / STRLEN(\";\") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20relationship%20object-other-domain-sparql>
@@ -475,12 +489,12 @@ PREFIX sh: <http://www.w3.org/ns/shacl#>
 <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20value%20list%20to%20term-sparql>
     a sh:SPARQLConstraint ;
     sh:message "cosmos value list to term: no by rule link for the value" ;
-    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#value_list> ?value . $this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#codelist> ?r0 . OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#value_list/sdtm-ct/SDTM%20Terminology> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\", \"q\"))) / STRLEN(\";\") + 1)" ;
+    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#value_list> ?value . $this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#codelist> ?r0 . OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#value_list/sdtm-ct/SDTM%20Terminology> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\"))) / STRLEN(\";\") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20value%20list%20to%20term-target>
     a sh:SPARQLTarget ;
-    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/cosmos#cdisc_sdtm_dataset_specializations_latest> . ?this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#value_list> ?value . ?this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#codelist> ?r0 . OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#value_list/sdtm-ct/SDTM%20Terminology> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\", \"q\"))) / STRLEN(\";\") + 1)" ;
+    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/cosmos#cdisc_sdtm_dataset_specializations_latest> . ?this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#value_list> ?value . ?this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#codelist> ?r0 . OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#value_list/sdtm-ct/SDTM%20Terminology> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\"))) / STRLEN(\";\") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/nci%20code-cui%20map%20to%20NCIt-sparql>
@@ -497,45 +511,56 @@ PREFIX sh: <http://www.w3.org/ns/shacl#>
 <https://kerfors.github.io/cdisc-for-all/shape/ncit%20concept%20to%20parent-sparql>
     a sh:SPARQLConstraint ;
     sh:message "ncit concept to parent: no published key link for the value" ;
-    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#parents> ?value . OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/link/ncit-flat/Thesaurus#parents> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \"|\", \"\", \"q\"))) / STRLEN(\"|\") + 1)" ;
+    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#parents> ?value . OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/link/ncit-flat/Thesaurus#parents> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \"\\\\|\", \"\"))) / STRLEN(\"|\") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/ncit%20concept%20to%20parent-target>
     a sh:SPARQLTarget ;
-    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/ncit-flat#Thesaurus> . ?this <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#parents> ?value . OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/link/ncit-flat/Thesaurus#parents> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \"|\", \"\", \"q\"))) / STRLEN(\"|\") + 1)" ;
+    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/ncit-flat#Thesaurus> . ?this <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#parents> ?value . OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/link/ncit-flat/Thesaurus#parents> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \"\\\\|\", \"\"))) / STRLEN(\"|\") + 1)" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/shape/nsv%20limited%20to%20domain-sparql>
+    a sh:SPARQLConstraint ;
+    sh:message "nsv limited to domain: no by rule link for the value" ;
+    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Limited%20to%20Domain%28s%29> ?value . OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Limited%20to%20Domain%28s%29/sdtm-ct/SDTM%20Terminology> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \"\\\\) \", \"\"))) / STRLEN(\") \") + 1)" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/shape/nsv%20limited%20to%20domain-target>
+    a sh:SPARQLTarget ;
+    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/nsv-registry#Approved%20NSVs-alpha> . ?this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Limited%20to%20Domain%28s%29> ?value . OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Limited%20to%20Domain%28s%29/sdtm-ct/SDTM%20Terminology> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \"\\\\) \", \"\"))) / STRLEN(\") \") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/nsv%20qualified%20variable%20to%20model%20variable-ambiguous-sparql>
     a sh:SPARQLConstraint ;
     sh:message "nsv qualified variable to model variable: more target rows than keys for the value" ;
-    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29> ?value . FILTER NOT EXISTS { $this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/Approved%20NSVs-alpha> ?u0 } OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/sdtm-model/SDTM> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) > (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\", \"q\"))) / STRLEN(\";\") + 1)" ;
+    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29> ?value . FILTER NOT EXISTS { $this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/Approved%20NSVs-alpha> ?u0 } OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/sdtm-model/SDTM> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) > (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\"))) / STRLEN(\";\") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/nsv%20qualified%20variable%20to%20model%20variable-ambiguous-target>
     a sh:SPARQLTarget ;
-    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/nsv-registry#Approved%20NSVs-alpha> . ?this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29> ?value . FILTER NOT EXISTS { ?this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/Approved%20NSVs-alpha> ?u0 } OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/sdtm-model/SDTM> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) > (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\", \"q\"))) / STRLEN(\";\") + 1)" ;
+    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/nsv-registry#Approved%20NSVs-alpha> . ?this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29> ?value . FILTER NOT EXISTS { ?this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/Approved%20NSVs-alpha> ?u0 } OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/sdtm-model/SDTM> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) > (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\"))) / STRLEN(\";\") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/nsv%20qualified%20variable%20to%20model%20variable-sparql>
     a sh:SPARQLConstraint ;
     sh:message "nsv qualified variable to model variable: no by rule link for the value" ;
-    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29> ?value . FILTER NOT EXISTS { $this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/Approved%20NSVs-alpha> ?u0 } OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/sdtm-model/SDTM> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\", \"q\"))) / STRLEN(\";\") + 1)" ;
+    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29> ?value . FILTER NOT EXISTS { $this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/Approved%20NSVs-alpha> ?u0 } OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/sdtm-model/SDTM> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\"))) / STRLEN(\";\") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/nsv%20qualified%20variable%20to%20model%20variable-target>
     a sh:SPARQLTarget ;
-    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/nsv-registry#Approved%20NSVs-alpha> . ?this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29> ?value . FILTER NOT EXISTS { ?this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/Approved%20NSVs-alpha> ?u0 } OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/sdtm-model/SDTM> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\", \"q\"))) / STRLEN(\";\") + 1)" ;
+    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/nsv-registry#Approved%20NSVs-alpha> . ?this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29> ?value . FILTER NOT EXISTS { ?this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/Approved%20NSVs-alpha> ?u0 } OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/sdtm-model/SDTM> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\"))) / STRLEN(\";\") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/nsv%20qualified%20variable%20to%20nsv-ambiguous-sparql>
     a sh:SPARQLConstraint ;
     sh:message "nsv qualified variable to nsv: more target rows than keys for the value" ;
-    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29> ?value . OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/Approved%20NSVs-alpha> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) > (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\", \"q\"))) / STRLEN(\";\") + 1)" ;
+    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29> ?value . OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/Approved%20NSVs-alpha> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) > (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\"))) / STRLEN(\";\") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/nsv%20qualified%20variable%20to%20nsv-ambiguous-target>
     a sh:SPARQLTarget ;
-    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/nsv-registry#Approved%20NSVs-alpha> . ?this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29> ?value . OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/Approved%20NSVs-alpha> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) > (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\", \"q\"))) / STRLEN(\";\") + 1)" ;
+    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/nsv-registry#Approved%20NSVs-alpha> . ?this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29> ?value . OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/Approved%20NSVs-alpha> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) > (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\"))) / STRLEN(\";\") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist-sparql>
@@ -547,6 +572,17 @@ PREFIX sh: <http://www.w3.org/ns/shacl#>
 <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist-target>
     a sh:SPARQLTarget ;
     sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/nsv-registry#Approved%20NSVs-alpha> . ?this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Codelist%20Reference> ?value . FILTER NOT EXISTS { ?this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Codelist%20Reference/sdtm-ct/SDTM%20Terminology> ?t } }" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/shape/nsv%20used%20in%20domain-sparql>
+    a sh:SPARQLConstraint ;
+    sh:message "nsv used in domain: no by rule link for the value" ;
+    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Used%20in%20Domain%28s%29> ?value . OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Used%20in%20Domain%28s%29/sdtm-ct/SDTM%20Terminology> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \"\\\\) \", \"\"))) / STRLEN(\") \") + 1)" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/shape/nsv%20used%20in%20domain-target>
+    a sh:SPARQLTarget ;
+    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/nsv-registry#Approved%20NSVs-alpha> . ?this <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Used%20in%20Domain%28s%29> ?value . OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Used%20in%20Domain%28s%29/sdtm-ct/SDTM%20Terminology> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \"\\\\) \", \"\"))) / STRLEN(\") \") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/sdtm-ct%20term%20to%20codelist-sparql>
@@ -607,12 +643,12 @@ PREFIX sh: <http://www.w3.org/ns/shacl#>
 <https://kerfors.github.io/cdisc-for-all/shape/sdtm-model%20variables%20qualified-sparql>
     a sh:SPARQLConstraint ;
     sh:message "sdtm-model variables qualified: no by rule link for the value" ;
-    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/sdtm-model/SDTM#Variables%20Qualified> ?value . OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/rule/sdtm-model/SDTM#Variables%20Qualified/sdtm-model/SDTM> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\", \"q\"))) / STRLEN(\";\") + 1)" ;
+    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/sdtm-model/SDTM#Variables%20Qualified> ?value . OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/rule/sdtm-model/SDTM#Variables%20Qualified/sdtm-model/SDTM> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\"))) / STRLEN(\";\") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/sdtm-model%20variables%20qualified-target>
     a sh:SPARQLTarget ;
-    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/sdtm-model#SDTM> . ?this <https://kerfors.github.io/cdisc-for-all/def/sdtm-model/SDTM#Variables%20Qualified> ?value . OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/rule/sdtm-model/SDTM#Variables%20Qualified/sdtm-model/SDTM> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\", \"q\"))) / STRLEN(\";\") + 1)" ;
+    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/sdtm-model#SDTM> . ?this <https://kerfors.github.io/cdisc-for-all/def/sdtm-model/SDTM#Variables%20Qualified> ?value . OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/rule/sdtm-model/SDTM#Variables%20Qualified/sdtm-model/SDTM> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\"))) / STRLEN(\";\") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/sdtmig%20CD%20variable%20to%20variable%20without%20CD-sparql>
@@ -629,12 +665,12 @@ PREFIX sh: <http://www.w3.org/ns/shacl#>
 <https://kerfors.github.io/cdisc-for-all/shape/sdtmig%20variable%20to%20codelist-sparql>
     a sh:SPARQLConstraint ;
     sh:message "sdtmig variable to codelist: no published key link for the value" ;
-    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/sdtmig/SDTMIG#CDISC%20CT%20Codelist%20Code%28s%29> ?value . OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/link/sdtmig/SDTMIG#CDISC%20CT%20Codelist%20Code%28s%29> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\", \"q\"))) / STRLEN(\";\") + 1)" ;
+    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/sdtmig/SDTMIG#CDISC%20CT%20Codelist%20Code%28s%29> ?value . OPTIONAL { $this <https://kerfors.github.io/cdisc-for-all/link/sdtmig/SDTMIG#CDISC%20CT%20Codelist%20Code%28s%29> ?t } } GROUP BY $this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\"))) / STRLEN(\";\") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/sdtmig%20variable%20to%20codelist-target>
     a sh:SPARQLTarget ;
-    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/sdtmig#SDTMIG> . ?this <https://kerfors.github.io/cdisc-for-all/def/sdtmig/SDTMIG#CDISC%20CT%20Codelist%20Code%28s%29> ?value . OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/link/sdtmig/SDTMIG#CDISC%20CT%20Codelist%20Code%28s%29> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\", \"q\"))) / STRLEN(\";\") + 1)" ;
+    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/sdtmig#SDTMIG> . ?this <https://kerfors.github.io/cdisc-for-all/def/sdtmig/SDTMIG#CDISC%20CT%20Codelist%20Code%28s%29> ?value . OPTIONAL { ?this <https://kerfors.github.io/cdisc-for-all/link/sdtmig/SDTMIG#CDISC%20CT%20Codelist%20Code%28s%29> ?t } } GROUP BY ?this ?value HAVING (COUNT(DISTINCT ?t) < (STRLEN(?value) - STRLEN(REPLACE(?value, \";\", \"\"))) / STRLEN(\";\") + 1)" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/sdtmig%20variable%20to%20model%20variable-sparql>

@@ -181,7 +181,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "2c89f959e9c10a34bbbf41510331ba8c23624fbf4961ace037f121538460b748"^^xsd:hexBinary ;
+            spdx:checksumValue "6d04687099879a36573cf4a8137d06d467d75c86b079b572ed24826d8db883fe"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/Link_Check.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -205,7 +205,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "f64f22d109b36f4fc6f63db091fbdda27f01a7067f4b9d3658266645992f4009"^^xsd:hexBinary ;
+            spdx:checksumValue "875ab9ac77ac1e78b552cf852cd6a5718ea1037a05750d180726bf2159913bf5"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/by-rule.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -229,7 +229,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "a400a6cc5513973554d073cc137f31f1029bae290b5869160640cce8e03a3de5"^^xsd:hexBinary ;
+            spdx:checksumValue "73fb9dc574be958a91ff30828b2918f5da3f3cf7dc3f04f4ef5240dbdd7ae3bc"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/link-check.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -253,7 +253,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "3d2b0ee036f635bdfe4e21eca64344917381c15b5c3951801349481922d7aeec"^^xsd:hexBinary ;
+            spdx:checksumValue "8b64b232fb50a64364cc848c863e88378910fcc2d702d4a90af1629e8f8eb913"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/schema/vocabulary.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -505,6 +505,17 @@ cat:catalog
     void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/ncit-flat> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/catalog#linkset/nsv_limited_to_domain>
+    a void:Linkset ;
+    dcterms:description "An NSV Registry row to the SDTM CT term row of each domain in its Limited to Domain(s)." ;
+    dcterms:title "nsv limited to domain" ;
+    dcterms:type "by rule" ;
+    void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Limited%20to%20Domain%28s%29/sdtm-ct/SDTM%20Terminology> ;
+    void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/sdtm-ct> ;
+    void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/nsv-registry> ;
+    rdfs:comment "Rule: Limited to Domain(s) writes each domain as its code and its name, as in \"EC (Exposure as Collected) EX (Exposure)\". For each (split at \") \"), the two characters before \" (\" equal the CDISC Submission Value of a term of the codelist SDTM Domain Abbreviation (DOMAIN, C66734)." ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/catalog#linkset/nsv_qualified_variable_to_model_variable>
     a void:Linkset ;
     dcterms:accessRights "Built locally, not published: it starts from or ends at a sign-in source." ;
@@ -537,6 +548,17 @@ cat:catalog
     void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/sdtm-ct> ;
     void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/nsv-registry> ;
     rdfs:comment "Rule: The C-code written in Codelist Reference, either in a link to the EVS page of the codelist (after \"#CL.\", as in \"#CL.C66742.NY\") or before a \"/\" (as in \"C171445/CNTMODE\"), equals the Code of a codelist row. A Codelist Reference without a C-code (such as \"ISO 8601\") has no link and is reported." ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/catalog#linkset/nsv_used_in_domain>
+    a void:Linkset ;
+    dcterms:description "An NSV Registry row to the SDTM CT term row of each domain in its Used in Domain(s)." ;
+    dcterms:title "nsv used in domain" ;
+    dcterms:type "by rule" ;
+    void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Used%20in%20Domain%28s%29/sdtm-ct/SDTM%20Terminology> ;
+    void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/sdtm-ct> ;
+    void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/nsv-registry> ;
+    rdfs:comment "Rule: Used in Domain(s) writes each domain as its code and its name, as in \"EC (Exposure as Collected) EX (Exposure)\". For each (split at \") \"), the two characters before \" (\" equal the CDISC Submission Value of a term of the codelist SDTM Domain Abbreviation (DOMAIN, C66734)." ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-ct_instrument_term_to_test_codes>
@@ -678,7 +700,7 @@ cat:sssom
     dcterms:license <https://opensource.org/licenses/MIT> ;
     dcterms:title "Link_Check: every reference in the published content that does not resolve, and every link to a row that carries a marker its source publishes, such as COSMoS \"[RETIRED]\"" ;
     void:dataDump <https://kerfors.github.io/cdisc-for-all/linked/link-check.ttl> ;
-    void:triples 4380 ;
+    void:triples 4413 ;
     rdfs:comment "The results of the links that start from or end at a row of a sign-in source are in link-check-signin.ttl and its view Link_Check-signin.xlsx, built locally and not published." ;
     dcat:distribution
         <https://kerfors.github.io/cdisc-for-all/catalog#file/linked/Link_Check.xlsx> ,
@@ -701,9 +723,11 @@ cat:sssom
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_relationship_object> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_relationship_subject> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_value_list_to_term> ,
+        <https://kerfors.github.io/cdisc-for-all/catalog#linkset/nsv_limited_to_domain> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/nsv_qualified_variable_to_model_variable> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/nsv_qualified_variable_to_nsv> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/nsv_to_codelist> ,
+        <https://kerfors.github.io/cdisc-for-all/catalog#linkset/nsv_used_in_domain> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-ct_instrument_term_to_test_codes> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-model_CD_variable_to_variable_without_CD> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-model_variable_name_as_fragment> ,
@@ -711,7 +735,7 @@ cat:sssom
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_CD_variable_to_variable_without_CD> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_dataset_to_domain> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_variable_to_model_variable> ;
-    void:triples 70588 ;
+    void:triples 70825 ;
     rdfs:comment "The links to and from the sign-in sources are in a -signin file, built locally and not published." ;
     dcat:distribution <https://kerfors.github.io/cdisc-for-all/catalog#file/linked/by-rule.ttl> ;
 .
@@ -795,6 +819,17 @@ cat:sssom
     dcat:version "3.4" ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/graph/sdtmig>
+    a
+        void:Dataset ,
+        dcat:Dataset ;
+    dcterms:accessRights "Not published: cdisc.org sign-in: the graph, its view and its links are built locally and not published." ;
+    dcterms:publisher "CDISC" ;
+    dcterms:rights "cdisc.org sign-in: the graph, its view and its links are built locally and not published." ;
+    dcterms:title "SDTMIG v3.4 variable table (base graph)" ;
+    dcat:version "3.4" ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/graph/nsv-registry>
     a
         void:Dataset ,
@@ -809,17 +844,6 @@ cat:sssom
         <https://kerfors.github.io/cdisc-for-all/catalog#file/base/nsv-registry/NSV_Registry.xlsx> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#file/base/nsv-registry/nsv-registry.ttl> ;
     dcat:version "2026-04-03" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/graph/sdtmig>
-    a
-        void:Dataset ,
-        dcat:Dataset ;
-    dcterms:accessRights "Not published: cdisc.org sign-in: the graph, its view and its links are built locally and not published." ;
-    dcterms:publisher "CDISC" ;
-    dcterms:rights "cdisc.org sign-in: the graph, its view and its links are built locally and not published." ;
-    dcterms:title "SDTMIG v3.4 variable table (base graph)" ;
-    dcat:version "3.4" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/graph/ncit-flat>

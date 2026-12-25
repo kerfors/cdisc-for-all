@@ -11,8 +11,8 @@
   "base/nci-code-cui-map/nci-code-cui-map.ttl": "bd4d613c82d9f2237c2f30af9bb26660e9f434d6428ecaf250cd84c8bd3a3859"
  },
  "schema": {
-  "schema/links.yaml": "3144c9d14a31869fd018f30e015af36853ee0f7da9ffec2f5aeaf3b22483cc68",
-  "schema/shacl/links.shacl.ttl": "3c66bfabe3633521c8d4faae8e9459df3a691414038c9910ba9c41a2627093f0"
+  "schema/links.yaml": "332ff0c385329e791c1cf3e50af3f417fd306cef4c1d1f8d65094d6ba21c97a0",
+  "schema/shacl/links.shacl.ttl": "33cec64c0ecc00d3925ea5e1af63ab14fc9d37b8f3dba07d737837d02a80f867"
  },
  "link_graphs": {
   "links": {
@@ -24,8 +24,8 @@
   "by-rule": {
    "file": "by-rule.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/graph/by-rule",
-   "triples": 70588,
-   "graph_sha256": "81d3b6d5eb250d069ef94371134bfd8678b0601032e172c3b562d0bfb1e02434"
+   "triples": 70825,
+   "graph_sha256": "c85bf68299c78b59e5a5f488ebc1c83502d013f9cde608de93fd3c9ac06085ae"
   },
   "links-signin": {
    "file": "links-signin.ttl",
@@ -56,9 +56,9 @@
   "link-check": {
    "file": "link-check.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/check/link-check",
-   "results": 398,
-   "triples": 4380,
-   "graph_sha256": "3c1d54e56c39c14635f12b5fc2eb24134d1e69d75dfa911e7975fe636ff81533"
+   "results": 401,
+   "triples": 4413,
+   "graph_sha256": "6305abe93acaacc682a047885bc6351fa9b8081639331d9a9f335d20a54b74a6"
   },
   "link-check-signin": {
    "file": "link-check-signin.ttl",
@@ -69,7 +69,7 @@
   }
  },
  "graph_sha256_method": "SHA-256 of the canonical N-Triples (RDFC-1.0; no blank nodes)",
- "link_check_text_sha256": "a27fe21f7cb32a120258308d6052af5a56bafbf2e53ea2bb4ef5838032d359a7",
+ "link_check_text_sha256": "f8d89fd50f95ca14b17c433e21c9d5a9478e3fcc3285dd47db941288136bbeb1",
  "link_check_signin_text_sha256": "41455e34f3a081d1cb4d8416881a5af047c59b2c03246cec4244aeb81f1799a1",
  "text_sha256_method": "SHA-256 (UTF-8) of the JSON array [header, row, ...], each an array of strings (empty cell \"\"), rows sorted by the key columns in code point order, json.dumps(ensure_ascii=False, separators=(\",\", \":\")).",
  "tools": {

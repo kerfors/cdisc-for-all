@@ -563,6 +563,14 @@ The NSV Registry refers to an SDTM CT codelist and to the variable that a non-st
 
 **Content.** The links by rule, Link_Check, the vocabulary and link shapes, the catalogue and llms.txt, the link map and the Link_Check page rebuilt. Every link that was there before is still there. Link_Check also lists the codelist references without a C-code and the qualified names with more than one registry row. The README says which of the links to the registry depend on the sign-in sources.
 
+## The domains of the NSV Registry as links, and a recipe for LOINC codes (2026-12-25)
+
+A check of what was still text found two things within the purpose of this repository. The NSV Registry names the domains a non-standard variable is limited to or used in, as code and name in running text. COSMoS publishes LOINC codes both on BCs and on Dataset Specializations, and the two were not shown together.
+
+**Code.** Two links by rule in `schema/links.yaml`, "nsv limited to domain" and "nsv used in domain", with one rule function in `cfa.link`: each domain code to its term in the codelist SDTM Domain Abbreviation (C66734). `examples/cookbook/17_loinc_codes.rq`: the LOINC codes as published, per BC and Dataset Specialization. LOINC is not a source here, so there is no link to a LOINC code. The link shapes count the keys of a cell with the separator escaped as a pattern: the flag they used before is ignored by rdflib, so a separator such as "|" was not counted. This has not hidden a result.
+
+**Content.** The links by rule, Link_Check, the vocabulary and link shapes, the catalogue and llms.txt, the link map and the Link_Check page rebuilt; the result of the recipe. Every link that was there before is still there. Link_Check also lists the domain codes that are not in the codelist.
+
 ## The README says what is linked, and what stays as text (2026-12-25)
 
 "Fully linked" was too strong. Some published cells refer to something and have no link, and a few rules that match names do not report a name without a match. The README now says how each kind of reference is treated, and lists what stays as text, with the reason. No code and no content changed.

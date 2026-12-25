@@ -6,7 +6,9 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_sdtm_variable_nsv-r
 PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos: <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#subject/cosmos/>
 PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct: <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#value_list/sdtm-ct/>
 PREFIX rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct: <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Codelist%20Reference/sdtm-ct/>
+PREFIX rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct: <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Limited%20to%20Domain%28s%29/sdtm-ct/>
 PREFIX rule_nsv-registry_Approved_NSVs-alpha_Qualifying_Variable_s__nsv-registry: <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/>
+PREFIX rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct: <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Used%20in%20Domain%28s%29/sdtm-ct/>
 PREFIX rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct: <https://kerfors.github.io/cdisc-for-all/rule/sdtm-ct/SDTM%20Terminology#CDISC%20Synonym%28s%29/sdtm-ct/>
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C100177>
@@ -8899,8 +8901,66 @@ PREFIX rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct: <https://kerfors.
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_domain_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C106577> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ABTRG/SDTMIG%20v4.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C112320> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C112320> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ADMDEV/QRS%3A%20ADCS-ADL%20MCI%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ADMODP/QRS%3A%20ADCS-ADL%20MCI%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/AFFPER/QRS%3A%20NHPT%20v1.0%20QRS%3A%20PASAT%20v1.0%20QRS%3A%20T25FW%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/AFIJDS/TAUG-T1D-Exercise%26Nutrition%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C66742> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102674> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ALGREG/SDTMIG%20v4.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C112320> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C112320> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ANTPLN/QRS%3A%20RECIST%20V1.1%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C106577> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C106577> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/APPDST%20/QRS%3A%20CDRS-R%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ASLTTY/QRS%3A%20T25FW%20v1.0%20QRS%3A%20SIX%20MINUTE%20WALK%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ASYDTC/TAUG-PanCan%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C111137> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C112320> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C181320> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49592> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49602> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49606> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C61531> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C95095> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C181320> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ATC2CD/CDASHIG%20%20v2.2>
@@ -8919,6 +8979,22 @@ PREFIX rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct: <https://kerfors.
     rule_nsv-registry_Approved_NSVs-alpha_Qualifying_Variable_s__nsv-registry:Approved%20NSVs-alpha <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ATC5/CDASHIG%20%20v2.2> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/CAGETXT/CDASHIG%20%20v2.2>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49572> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49572> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/CBRFL/QRS%3A%20PRO-CTCAE%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/CIRPDU/CDASHIG%20v2.3>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C71620> ;
     rule_nsv-registry_Approved_NSVs-alpha_Qualifying_Variable_s__nsv-registry:Approved%20NSVs-alpha <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/CIRPD/CDASHIG%20v2.3> ;
@@ -8926,6 +9002,11 @@ PREFIX rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct: <https://kerfors.
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/CLSDTP/TAUG-COVID-19%20v2.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C177908> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117466> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49568> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49587> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49568> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/CMPTRT/CDASHIG%20v2.3>
@@ -8934,14 +9015,28 @@ PREFIX rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct: <https://kerfors.
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/CNTMOD/TAUG-CVD19-Ongo%20Stud%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C171445> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49578> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/COLAID/QRS%3A%20DAD%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/COND/CDASHIG%20%20v2.2>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C66742> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/CRNORD/TAUG-T1D-Exercise%26Nutrition%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49604> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/CSEV/UG-Pediatrics%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C165643> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49562> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49562> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/CSTDIS/CDASHIG%20v2.3>
@@ -8950,10 +9045,22 @@ PREFIX rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct: <https://kerfors.
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/DCGDSP/CDMH%20SDTM%20NSVs%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C101863> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117757> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117757> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/DNAMVR/TAUG-T1D-Exercise%26Nutrition%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49604> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/DSCONT/CDASHIG%20%20v2.2>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C66742> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49576> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49576> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/DURADJ/TAUG-TCM-Acupuncture%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102617> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/DZCTRL/CDASHIG%20v2.3>
@@ -8962,10 +9069,49 @@ PREFIX rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct: <https://kerfors.
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/EVAL/TAUG-T1D-Prevention%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C78735> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C85441> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/EVMETH/TAUG-Rare%20Diseases%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C132314> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C111138> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/EVNUM/TAUG-Rare%20Diseases%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C85441> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/EVOTH/TAUG-Rare%20Diseases%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C85441> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/FETNUM/UG-Pediatrics%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49603> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C85441> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/FOIIND/TAUG-COVID-19%20v2.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C95098> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/FORM/QRS%3A%20PASAT%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/FRQADJ/TAUG-PanCan%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117466> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49587> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/FTINID/UG-Pediatrics%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102700> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49603> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49622> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C85441> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/HLGTCD/CDASHIG%20%20v2.2>
@@ -8976,8 +9122,61 @@ PREFIX rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct: <https://kerfors.
     rule_nsv-registry_Approved_NSVs-alpha_Qualifying_Variable_s__nsv-registry:Approved%20NSVs-alpha <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/HLT/CDASHIG%20%20v2.2> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ICINSL/TAUG-COVID-19%20v2.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C95098> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ICMOTD/TAUG-COVID-19%20v2.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C95098> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ICNOIS/TAUG-COVID-19%20v2.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C95098> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/IMCND/TAUG-Crohn%27s%20Disease%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102640> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C95095> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/IMCND1/TAUG-Crohn%27s%20Disease%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C95095> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/IMCND2/TAUG-Crohn%27s%20Disease%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C95095> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/IMTOBZ/TAUG-COVID-19%20v2.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C95098> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/IMVIEW/TAUG-DMD-Cardiac%20Imaging%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102605> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/INDADJ/TAUG-PanCan%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117466> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49587> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117466> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49587> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/INDC/CDMH%20SDTM%20NSVs%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117757> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/INFIRP/TAUG-PanCan%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C66742> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117466> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49587> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117466> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49587> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/INFRTU/CDASHIG%20v2.3>
@@ -8987,60 +9186,299 @@ PREFIX rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct: <https://kerfors.
         <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/INFRT/CDASHIG%20vX.Y> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ISOTYP/TAUG-COVID-19%20v2.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117757> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117757> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ISRSYS/QRS%3A%20SF36%20V2.0%20ACUTE%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/LLTCD/CDASHIG%20%20v2.2>
     rule_nsv-registry_Approved_NSVs-alpha_Qualifying_Variable_s__nsv-registry:Approved%20NSVs-alpha <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/LLT/CDASHIG%20%20v2.2> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/LOC1/QRS%3A%20RECIST%20V1.1%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C74456> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102700> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102700> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/LOC1/TAUG-COVID-19%20v2.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C74456> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102700> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/LOC1/TAUG-Crohn%27s%20Disease%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C74456> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49603> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/LOC2/QRS%3A%20RECIST%20V1.1%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C74456> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102700> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102700> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/LOC2/TAUG-COVID-19%20v2.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C74456> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102700> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/LOC2/TAUG-Crohn%27s%20Disease%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C74456> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49603> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/MAGTRG/SDTMIG%20v4.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49602> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49602> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/MOTRG/SDTMIG%20v4.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49602> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49602> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/MRKSTR/TAUG-Rare%20Diseases%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C111137> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/NCF/CDMH%20SDTM%20NSVs%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C78738> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49615> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/NMDOSE/TAUG-Psoriasis%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117466> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49587> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/OIQ/TAUG-DMD-Cardiac%20Imaging%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102605> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/OTHPRX/QRS%3A%20WHODAS%202.0%20-%2012%2B24-ITEM%20INTERVIEWER%20v1.0%20QRS%3A%20WHODAS%202.0%20-%2012-ITEM%20INTERVIEWER%20v1.0%20QRS%3A%20WHODAS%202.0%20-%2036-ITEM%20INTERVIEWER%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/OTHRSP/QRS%3A%20CDRS-R%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/OTHWKS/QRS%3A%20WHODAS%202.0%20-%2012%2B24-ITEM%20INTERVIEWER%20v1.0%20QRS%3A%20WHODAS%202.0%20-%2012-ITEM%20INTERVIEWER%20v1.0%20QRS%3A%20WHODAS%202.0%20-%2036-ITEM%20INTERVIEWER%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PCTDSK/QRS%3A%20MDS-UPDRS%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PCTHOF/QRS%3A%20MDS-UPDRS%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PCTODS/QRS%3A%20MDS-UPDRS%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PLDUIC/TAUG-PanCan%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102700> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PLDUSA/TAUG-PanCan%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117466> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49587> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117466> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49587> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PNWOMO/QRS%3A%20PI%20%20v1.2%20QRS%3A%20PR%20v1.2>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PPRAID/QRS%3A%20ADCS-ADL%20MCI%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PPRRID/QRS%3A%20DAD%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PPRRRI/QRS%3A%20DAD%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PRCTID/TAUG-TCM-Acupuncture%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102617> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PRTYP/QRS%3A%20RECIST%20V1.1%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C127268> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C106577> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C106577> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PURGNC/UG-Pediatrics%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C101856> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102700> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102700> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/RACEOTH/CDASHIG%20%20v2.2>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49572> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49572> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/REASDL/QRS%3A%20NHPT%20v1.0%20QRS%3A%20PASAT%20v1.0%20QRS%3A%20T25FW%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/REASDX/TAUG-T1D%20-%20P%26D%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49603> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/REASEV/CDASHIG%20v2.3>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117757> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/REASM1/QRS%3A%20PASAT%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/REASM2/QRS%3A%20NHPT%20v1.0%20QRS%3A%20T25FW%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/RECVFL/TAUG-T1D-Exercise%26Nutrition%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C66742> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49622> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C85442> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/RINCAS/TAUG-COVID-19%20v2.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C85442> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/RSNRVF/TAUG-T1D-Exercise%26Nutrition%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49622> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C85442> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/RSPMOD/QRS%3A%20SDMT%20V1.0%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SCMIND/TAUG-T1D-Exercise%26Nutrition%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C66742> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C95098> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SINTV/TAUG-T1D%20-%20P%26D%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C66742> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49562> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49562> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SLNUM/QRS%3A%20RECIST%20V1.1%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C106577> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C106577> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SLPDS1/QRS%3A%20CDRS-R%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SLPDS2/QRS%3A%20CDRS-R%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SLPDS3/QRS%3A%20CDRS-R%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SLPSTA/UG-Pediatrics%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49622> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SLTHK/QRS%3A%20RECIST%20V1.1%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102700> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102700> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SOCCD/CDASHIG%20%20v2.2>
     rule_nsv-registry_Approved_NSVs-alpha_Qualifying_Variable_s__nsv-registry:Approved%20NSVs-alpha <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SOC/CDASHIG%20%20v2.2> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SOURCE/TAUG-PanCan%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49622> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SSEVCN/TAUG-T1D%20-%20P%26D%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49562> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/STCRNM/TAUG-T1D-Exercise%26Nutrition%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C95098> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/STDSEV/TAUG-T1D%20-%20P%26D%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49562> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/STMDTL/UG-Pediatrics%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102677> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/STMTH/TAUG-Crohn%27s%20Disease%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C111138> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/STNGOT/TAUG-T1D%20-%20P%26D%20v1.0>
@@ -9048,10 +9486,65 @@ PREFIX rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct: <https://kerfors.
         <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SETTNG/TAUG-T1D%20-%20P%26D%20v2.0> ,
         <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SETTNG/TAUG-T1D-Exercise%26Nutrition%20v1.0> ,
         <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SETTNG/UG-Pediatrics%20v1.0> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102616> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SUABTS/TAUG-T1D%20-%20P%26D%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C66742> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49603> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SVGNUM/TAUG-T1D-Exercise%26Nutrition%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49604> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SYMPTM/QRS%3A%20PRO-CTCAE%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/THRAWK/QRS%3A%20MDS-UPDRS%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/THRDSK/QRS%3A%20MDS-UPDRS%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/THRODS/QRS%3A%20MDS-UPDRS%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/TLVRSN/QRS%3A%20BACS%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/TMRFNC/TAUG-PanCan%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49603> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49603> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/TOTHOF/QRS%3A%20MDS-UPDRS%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49609> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/TSTCND/TAUG-T1D-Exercise%26Nutrition%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C95098> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/TTSORI/TAUG-PanCan%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C111138> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C111138> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/VMVRSN/QRS%3A%20BACS%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C100759>
@@ -87548,20 +88041,54 @@ PREFIX rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct: <https://kerfors.
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/VS/WTHTPCTL/VSSTRESN> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ANTXHI/QRS%3A%20PI%20v2.0%20TAUG-COVID-19%20v2.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C85442> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ANTXLO/QRS%3A%20PI%20v2.0%20TAUG-COVID-19%20v2.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C85442> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ANVLHI/TAUG-COVID-19%20v2.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C85442> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ANVLHI/UG-Pediatrics%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C85442> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ANVLLO/TAUG-COVID-19%20v2.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C85442> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ANVLLO/UG-Pediatrics%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C85442> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/INFRT/CDASHIG%20vX.Y>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C71620> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SETTNG/TAUG-T1D%20-%20P%26D%20v2.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C127262> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102616> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102616> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SETTNG/TAUG-T1D-Exercise%26Nutrition%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C127262> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102700> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49604> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49622> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C85442> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SETTNG/UG-Pediatrics%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C127262> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C49603> ,
+        <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C85441> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DM/AGE/AGE>
@@ -87570,10 +88097,14 @@ PREFIX rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct: <https://kerfors.
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PRVIR/QRS%3A%20RECIST%20V1.1%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C66742> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C106577> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C106577> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/PRVIRP/QRS%3A%20RECIST%20V1.1%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C66742> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C106577> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C106577> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/AE/AE/AECAT>
@@ -113713,8 +114244,19 @@ PREFIX rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct: <https://kerfors.
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/VS/WTHTPCTL/VSTEST> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/LOCDTL/QRS%3A%20RECIST%20V1.1%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C106577> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C106577> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/REASNE/QRS%3A%20RECIST%20V1.1%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C107097> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/TRTSTT/TAUG-PanCan%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C124308> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C102700> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CM/CMFREE/CMDOSE>
@@ -114983,6 +115525,11 @@ PREFIX rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct: <https://kerfors.
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C74456/C12415> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ASTDEV/QRS%3A%20T25FW%20v1.0%20QRS%3A%20SIX%20MINUTE%20WALK%20v1.0>
+    rule_nsv-registry_Approved_NSVs-alpha_Limited_to_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C117756> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/BE/CULTURING/BETERM>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_domain_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C111138> ;
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos:cdisc_sdtm_dataset_specializations_latest <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/BE/CULTURING/BEDECOD> ;
@@ -115146,6 +115693,7 @@ PREFIX rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct: <https://kerfors.
 
 <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SPEC/TAUG-T1D-Prevention%20v1.0>
     rule_nsv-registry_Approved_NSVs-alpha_Codelist_Reference_sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C78734> ;
+    rule_nsv-registry_Approved_NSVs-alpha_Used_in_Domain_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66734/C111138> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/CE/CEFREE/CETERM>

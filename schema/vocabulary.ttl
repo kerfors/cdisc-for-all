@@ -746,16 +746,6 @@ questions (e.g., laboratory tests, ECG testing, questions listed on questionnair
     rdfs:range xsd:string ;
 .
 
-def_nsv_registry_Approved_NSVs_alpha:Limited%20to%20Domain%28s%29
-    a rdf:Property ;
-    rdfs:label "Limited to Domain(s)" ;
-    dcterms:source <https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx> ;
-    rdfs:comment "The SDTMIG provides standard descriptions of some of the most commonly used data domains, with metadata attributes. " ;
-    rdfs:domain def_nsv_registry:Approved%20NSVs-alpha ;
-    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/nsv-registry> ;
-    rdfs:range xsd:string ;
-.
-
 def_nsv_registry_Approved_NSVs_alpha:Notes
     a rdf:Property ;
     rdfs:label "Notes" ;
@@ -841,14 +831,6 @@ def_nsv_registry_Approved_NSVs_alpha:Status%20of%20the%20Source%20Document
     rdfs:label "Status of the Source Document" ;
     dcterms:source <https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx> ;
     rdfs:comment "Status of the CDISC document: In-Development, Internal Review, Public Review, Published." ;
-    rdfs:domain def_nsv_registry:Approved%20NSVs-alpha ;
-    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/nsv-registry> ;
-    rdfs:range xsd:string ;
-.
-
-def_nsv_registry_Approved_NSVs_alpha:Used%20in%20Domain%28s%29
-    a rdf:Property ;
-    rdfs:label "Used in Domain(s)" ;
     rdfs:domain def_nsv_registry:Approved%20NSVs-alpha ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/nsv-registry> ;
     rdfs:range xsd:string ;
@@ -1883,6 +1865,19 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:seeAlso def_nsv_registry_Approved_NSVs_alpha:Codelist%20Reference ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Limited%20to%20Domain%28s%29/sdtm-ct/SDTM%20Terminology>
+    a rdf:Property ;
+    rdfs:label "nsv limited to domain" ;
+    dcterms:type "by rule" ;
+    rdfs:comment
+        "An NSV Registry row to the SDTM CT term row of each domain in its Limited to Domain(s)." ,
+        "Rule: Limited to Domain(s) writes each domain as its code and its name, as in \"EC (Exposure as Collected) EX (Exposure)\". For each (split at \") \"), the two characters before \" (\" equal the CDISC Submission Value of a term of the codelist SDTM Domain Abbreviation (DOMAIN, C66734)." ;
+    rdfs:domain def_nsv_registry:Approved%20NSVs-alpha ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_sdtm_ct:SDTM%20Terminology ;
+    rdfs:seeAlso def_nsv_registry_Approved_NSVs_alpha:Limited%20to%20Domain%28s%29 ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/Approved%20NSVs-alpha>
     a rdf:Property ;
     rdfs:label "nsv qualified variable to nsv" ;
@@ -1908,6 +1903,19 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
     rdfs:range def_sdtm_model:SDTM ;
     rdfs:seeAlso def_nsv_registry_Approved_NSVs_alpha:Qualifying%20Variable%28s%29 ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Used%20in%20Domain%28s%29/sdtm-ct/SDTM%20Terminology>
+    a rdf:Property ;
+    rdfs:label "nsv used in domain" ;
+    dcterms:type "by rule" ;
+    rdfs:comment
+        "An NSV Registry row to the SDTM CT term row of each domain in its Used in Domain(s)." ,
+        "Rule: Used in Domain(s) writes each domain as its code and its name, as in \"EC (Exposure as Collected) EX (Exposure)\". For each (split at \") \"), the two characters before \" (\" equal the CDISC Submission Value of a term of the codelist SDTM Domain Abbreviation (DOMAIN, C66734)." ;
+    rdfs:domain def_nsv_registry:Approved%20NSVs-alpha ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_sdtm_ct:SDTM%20Terminology ;
+    rdfs:seeAlso def_nsv_registry_Approved_NSVs_alpha:Used%20in%20Domain%28s%29 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/rule/sdtm-ct/SDTM%20Terminology#CDISC%20Synonym%28s%29/sdtm-ct/SDTM%20Terminology>
@@ -2183,6 +2191,24 @@ def_nsv_registry_Approved_NSVs_alpha:Codelist%20Reference
     rdfs:label "Codelist Reference" ;
     dcterms:source <https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx> ;
     rdfs:comment "Contains the descriptive name of the codelist which is also referred to as the codelist label in the implementation guide. As with the Codelist Code, the Codelist Name is repeated for each controlled term belonging to a codelist." ;
+    rdfs:domain def_nsv_registry:Approved%20NSVs-alpha ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/nsv-registry> ;
+    rdfs:range xsd:string ;
+.
+
+def_nsv_registry_Approved_NSVs_alpha:Limited%20to%20Domain%28s%29
+    a rdf:Property ;
+    rdfs:label "Limited to Domain(s)" ;
+    dcterms:source <https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx> ;
+    rdfs:comment "The SDTMIG provides standard descriptions of some of the most commonly used data domains, with metadata attributes. " ;
+    rdfs:domain def_nsv_registry:Approved%20NSVs-alpha ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/nsv-registry> ;
+    rdfs:range xsd:string ;
+.
+
+def_nsv_registry_Approved_NSVs_alpha:Used%20in%20Domain%28s%29
+    a rdf:Property ;
+    rdfs:label "Used in Domain(s)" ;
     rdfs:domain def_nsv_registry:Approved%20NSVs-alpha ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/nsv-registry> ;
     rdfs:range xsd:string ;

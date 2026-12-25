@@ -11,7 +11,7 @@ p.rule { font-size: 0.9em; color: #444; } .muted { color: #666; }
 h3 { font-size: 1em; margin: 1.5em 0 0.2em; } p.where { font-size: 0.9em; margin: 0.2em 0; }
 </style></head><body>
 <h1>Link_Check</h1>
-<p>Every place where a stated link does not resolve, as published in <code>linked/link-check.ttl</code> (a SHACL validation report): 398 results. A result reports what was looked for and not found; it states no cause and repairs nothing. Per link the results are grouped by Value; a row is named by its key (its IRI after the table). Links that start from or end at a sign-in source are not shown.</p>
+<p>Every place where a stated link does not resolve, as published in <code>linked/link-check.ttl</code> (a SHACL validation report): 401 results. A result reports what was looked for and not found; it states no cause and repairs nothing. Per link the results are grouped by Value; a row is named by its key (its IRI after the table). Links that start from or end at a sign-in source are not shown.</p>
 <table><tr><th>Link</th><th>Kind</th><th>Result</th><th class="n">Rows</th><th class="n">Values</th></tr>
 <tr><td><a href="#cosmos dataset specialization to codelist">cosmos dataset specialization to codelist</a></td><td>published key</td><td>no link</td><td class="n">2</td><td class="n">2</td></tr>
 <tr><td><a href="#cosmos dataset specialization to assigned term">cosmos dataset specialization to assigned term</a></td><td>published key</td><td>no link</td><td class="n">55</td><td class="n">27</td></tr>
@@ -25,6 +25,8 @@ h3 { font-size: 1em; margin: 1.5em 0 0.2em; } p.where { font-size: 0.9em; margin
 <tr><td><a href="#cosmos relationship object">cosmos relationship object</a></td><td>by rule</td><td>no link</td><td class="n">43</td><td class="n">7</td></tr>
 <tr><td><a href="#cosmos relationship object">cosmos relationship object</a></td><td>by rule</td><td>object in another domain than subject</td><td class="n">25</td><td class="n">4</td></tr>
 <tr><td><a href="#nsv to codelist">nsv to codelist</a></td><td>by rule</td><td>no link</td><td class="n">7</td><td class="n">4</td></tr>
+<tr><td><a href="#nsv limited to domain">nsv limited to domain</a></td><td>by rule</td><td>no link</td><td class="n">1</td><td class="n">1</td></tr>
+<tr><td><a href="#nsv used in domain">nsv used in domain</a></td><td>by rule</td><td>no link</td><td class="n">2</td><td class="n">1</td></tr>
 <tr><td><a href="#nsv qualified variable to nsv">nsv qualified variable to nsv</a></td><td>by rule</td><td>more target rows than keys</td><td class="n">2</td><td class="n">2</td></tr>
 </table>
 <h2 id="cosmos dataset specialization to codelist">cosmos dataset specialization to codelist <span class="muted">(published key, 2)</span></h2>
@@ -655,6 +657,24 @@ h3 { font-size: 1em; margin: 1.5em 0 0.2em; } p.where { font-size: 0.9em; margin
 <p class="where">In SDTM Terminology (2026-09-25): The rule gives no key to look for in SDTM Terminology for Codelist Reference &quot;https://www.whocc.no/atc/structure_and_principles/&quot;.</p>
 <table><tr><th>Result</th><th>Rows (key after the table, by its first part)</th></tr>
 <tr><td>no link</td><td>ATC4CD (1): CDASHIG  v2.2</td></tr>
+</table>
+<h2 id="nsv limited to domain">nsv limited to domain <span class="muted">(by rule, 1)</span></h2>
+<p>An NSV Registry row to the SDTM CT term row of each domain in its Limited to Domain(s).</p>
+<p class="rule">From Approved NSVs-alpha [Limited to Domain(s)] to SDTM Terminology [Codelist Code, CDISC Submission Value]. Rule: Limited to Domain(s) writes each domain as its code and its name, as in &quot;EC (Exposure as Collected) EX (Exposure)&quot;. For each (split at &quot;) &quot;), the two characters before &quot; (&quot; equal the CDISC Submission Value of a term of the codelist SDTM Domain Abbreviation (DOMAIN, C66734).</p>
+<p>Grouped by Value: 1 values. Under each: the reason the report gives, then one line per result, with the rows that give the Value.</p>
+<h3 id="nsv limited to domain:BS (Biospecimen Findings) GF (Genomics Findings) IS (Immunogenicity Specimen Assessments) LB (Laboratory Test Results) MB (Microbiology Specimen) MI (Microscopic Findings) MS (Microbiology Susceptibility) PC (Pharmacokinetics Concentrations) PF (Pharmacogenomics/Genetics Findings)">BS (Biospecimen Findings) GF (Genomics Findings) IS (Immunogenicity Specimen Assessments) LB (Laboratory Test Results) MB (Microbiology Specimen) MI (Microscopic Findings) MS (Microbiology Susceptibility) PC (Pharmacokinetics Concentrations) PF (Pharmacogenomics/Genetics Findings) <span class="muted">(1)</span></h3>
+<p class="where">In SDTM Terminology (2026-09-25): No row of SDTM Terminology has Codelist Code &quot;C66734&quot; and CDISC Submission Value &quot;PF&quot;.</p>
+<table><tr><th>Result</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>ASYDTC (1): TAUG-PanCan v1.0</td></tr>
+</table>
+<h2 id="nsv used in domain">nsv used in domain <span class="muted">(by rule, 2)</span></h2>
+<p>An NSV Registry row to the SDTM CT term row of each domain in its Used in Domain(s).</p>
+<p class="rule">From Approved NSVs-alpha [Used in Domain(s)] to SDTM Terminology [Codelist Code, CDISC Submission Value]. Rule: Used in Domain(s) writes each domain as its code and its name, as in &quot;EC (Exposure as Collected) EX (Exposure)&quot;. For each (split at &quot;) &quot;), the two characters before &quot; (&quot; equal the CDISC Submission Value of a term of the codelist SDTM Domain Abbreviation (DOMAIN, C66734).</p>
+<p>Grouped by Value: 1 values. Under each: the reason the report gives, then one line per result, with the rows that give the Value.</p>
+<h3 id="nsv used in domain:ER (Environmental and Social Factors)">ER (Environmental and Social Factors) <span class="muted">(2)</span></h3>
+<p class="where">In SDTM Terminology (2026-09-25): No row of SDTM Terminology has Codelist Code &quot;C66734&quot; and CDISC Submission Value &quot;ER&quot;.</p>
+<table><tr><th>Result</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>CNTRY (1): TAUG-COVID-19 v2.0<br>CTRYSD (1): TAUG-COVID-19 v2.0</td></tr>
 </table>
 <h2 id="nsv qualified variable to nsv">nsv qualified variable to nsv <span class="muted">(by rule, 2)</span></h2>
 <p>An NSV Registry row to the NSV Registry rows of each variable named in its Qualifying Variable(s).</p>
