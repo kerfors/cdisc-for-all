@@ -36,6 +36,7 @@ with the property {ns}rule/{source}/{table}#{named_by column}/{name} (link/ for 
 """
 
 import json
+import re
 
 from linkml_runtime.utils.schemaview import SchemaView
 from rdflib import RDF, Graph, Literal, Namespace, URIRef
@@ -577,6 +578,17 @@ def _result_scale_term(g):
     return lambda vals: [('C177910', x.upper()) for x in _tokens(vals[-1], ';')]
 
 
+def _nsv_codelist(g):
+    """The codelist C-code written in a Codelist Reference: in a link to the EVS page of the codelist
+    ("#CL.C66742.NY"), or before a "/" ("C171445/CNTMODE")."""
+    return lambda vals: [(x,) for x in re.findall(r'(?:(?<=#CL\.)C\d+(?=\.)|^C\d+(?=/))', vals[-1])]
+
+
+def _nsv_qualified_model_variable(g):
+    """Each name in Qualifying Variable(s), as written, or with "--" in front."""
+    return lambda vals: [k for x in _tokens(vals[-1], ';') for k in ((x,), ('--' + x,))]
+
+
 RULE_FUNCTIONS = {
     'sdtmig-model-variable': _sdtmig_model_variable,
     'cosmos-model-variable': _cosmos_model_variable,
@@ -586,4 +598,6 @@ RULE_FUNCTIONS = {
     'instrument-test-codes': _instrument_test_codes,
     'domain-term': _domain_term,
     'result-scale-term': _result_scale_term,
+    'nsv-codelist': _nsv_codelist,
+    'nsv-qualified-model-variable': _nsv_qualified_model_variable,
 }

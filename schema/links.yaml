@@ -397,6 +397,53 @@ slots:
       unmatched: not reported
       unmatched_rule: "The rule matches names; it does not resolve a published reference. A term without a codelist of that name has no test codes in SDTM CT under this naming."
 
+  # --- References the NSV Registry writes as text
+
+  "nsv to codelist":
+    description: An NSV Registry row to the SDTM CT codelist row of the C-code written in its Codelist Reference.
+    slot_uri: https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Codelist%20Reference/sdtm-ct/SDTM%20Terminology
+    domain: "Approved NSVs-alpha"
+    range: "SDTM Terminology"
+    annotations:
+      link: by rule
+      columns: '["Codelist Reference"]'
+      target: '["Code"]'
+      target_empty: '["Codelist Code"]'
+      rule_function: nsv-codelist
+      rule: "The C-code written in Codelist Reference, either in a link to the EVS page of the codelist (after \"#CL.\", as in \"#CL.C66742.NY\") or before a \"/\" (as in \"C171445/CNTMODE\"), equals the Code of a codelist row. A Codelist Reference without a C-code (such as \"ISO 8601\") has no link and is reported."
+
+  "nsv qualified variable to nsv":
+    description: An NSV Registry row to the NSV Registry rows of each variable named in its Qualifying Variable(s).
+    slot_uri: https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/Approved%20NSVs-alpha
+    domain: "Approved NSVs-alpha"
+    range: "Approved NSVs-alpha"
+    multivalued: true
+    annotations:
+      link: by rule
+      columns: '["Qualifying Variable(s)"]'
+      target: '["Variable Name"]'
+      separator: ";"
+      targets: all
+      unmatched: not reported
+      unmatched_rule: "Qualifying Variable(s) names variables of the SDTM Model as well as NSVs. A name that is not in the registry is tried in the Model (\"nsv qualified variable to model variable\"), and reported there."
+      rule: "Each name in Qualifying Variable(s) (split at \";\", surrounding spaces removed) equals the registry Variable Name as published (no trimming). Every matching registry row is linked (the registry key is Variable Name + Source(s)); a name with more than one row is reported."
+
+  "nsv qualified variable to model variable":
+    description: An NSV Registry row that has no link to the NSV it qualifies, to the SDTM Model variable rows of each variable named in its Qualifying Variable(s).
+    slot_uri: https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/sdtm-model/SDTM
+    domain: "Approved NSVs-alpha"
+    range: "SDTM"
+    multivalued: true
+    annotations:
+      link: by rule
+      columns: '["Qualifying Variable(s)"]'
+      target: '["Variable Name"]'
+      separator: ";"
+      unless: '["nsv qualified variable to nsv"]'
+      targets: all
+      rule_function: nsv-qualified-model-variable
+      rule: "Only where the row has no link by \"nsv qualified variable to nsv\": the registry has its own rows for names such as HLGT, for the class Interventions, where the Model has --HLGT for Events only. Each name in Qualifying Variable(s) (split at \";\", surrounding spaces removed), as written or with \"--\" in front (the registry writes both \"TRT\" and \"--TRT\"), equals the Variable Name of a Model row. Every matching row is linked; a name the Model publishes for more than one class is reported."
+
   # --- SDTMIG Appendix D, variable-naming fragments (sign-in; Kerstin, 2026-11-28)
 
   "sdtmig CD variable to variable without CD":
