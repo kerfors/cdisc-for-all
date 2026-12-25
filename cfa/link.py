@@ -268,7 +268,8 @@ def _sparql(spec, this='$this', cls=None, ambiguous=False, other_domain=False):
         keys = '1'
     else:
         sep = json.dumps(spec['separator'])
-        keys = f'(STRLEN(?value) - STRLEN(REPLACE(?value, {sep}, "", "q"))) / STRLEN({sep}) + 1'
+        pattern = json.dumps(re.sub(r'([\\.^$|?*+(){}\[\]])', r'\\\1', spec['separator']))  # rdflib ignores the flag "q"
+        keys = f'(STRLEN(?value) - STRLEN(REPLACE(?value, {pattern}, ""))) / STRLEN({sep}) + 1'
     return (head + f'OPTIONAL {{ {this} <{link}> ?t }} }} GROUP BY {this} ?value '
             f'HAVING (COUNT(DISTINCT ?t) {">" if ambiguous else "<"} {keys})')
 
@@ -584,6 +585,12 @@ def _nsv_codelist(g):
     return lambda vals: [(x,) for x in re.findall(r'(?:(?<=#CL\.)C\d+(?=\.)|^C\d+(?=/))', vals[-1])]
 
 
+def _nsv_domain_term(g):
+    """The term of the codelist DOMAIN (C66734) for each domain written as "QS (Questionnaires)": the
+    two characters before the " ("."""
+    return lambda vals: [('C66734', x[:2]) for x in _tokens(vals[-1], ') ') if x[2:4] == ' (']
+
+
 def _nsv_qualified_model_variable(g):
     """Each name in Qualifying Variable(s), as written, or with "--" in front."""
     return lambda vals: [k for x in _tokens(vals[-1], ';') for k in ((x,), ('--' + x,))]
@@ -599,5 +606,6 @@ RULE_FUNCTIONS = {
     'domain-term': _domain_term,
     'result-scale-term': _result_scale_term,
     'nsv-codelist': _nsv_codelist,
+    'nsv-domain-term': _nsv_domain_term,
     'nsv-qualified-model-variable': _nsv_qualified_model_variable,
 }

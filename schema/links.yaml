@@ -412,6 +412,34 @@ slots:
       rule_function: nsv-codelist
       rule: "The C-code written in Codelist Reference, either in a link to the EVS page of the codelist (after \"#CL.\", as in \"#CL.C66742.NY\") or before a \"/\" (as in \"C171445/CNTMODE\"), equals the Code of a codelist row. A Codelist Reference without a C-code (such as \"ISO 8601\") has no link and is reported."
 
+  "nsv limited to domain":
+    description: An NSV Registry row to the SDTM CT term row of each domain in its Limited to Domain(s).
+    slot_uri: https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Limited%20to%20Domain%28s%29/sdtm-ct/SDTM%20Terminology
+    domain: "Approved NSVs-alpha"
+    range: "SDTM Terminology"
+    multivalued: true
+    annotations:
+      link: by rule
+      columns: '["Limited to Domain(s)"]'
+      target: '["Codelist Code", "CDISC Submission Value"]'
+      separator: ") "
+      rule_function: nsv-domain-term
+      rule: "Limited to Domain(s) writes each domain as its code and its name, as in \"EC (Exposure as Collected) EX (Exposure)\". For each (split at \") \"), the two characters before \" (\" equal the CDISC Submission Value of a term of the codelist SDTM Domain Abbreviation (DOMAIN, C66734)."
+
+  "nsv used in domain":
+    description: An NSV Registry row to the SDTM CT term row of each domain in its Used in Domain(s).
+    slot_uri: https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Used%20in%20Domain%28s%29/sdtm-ct/SDTM%20Terminology
+    domain: "Approved NSVs-alpha"
+    range: "SDTM Terminology"
+    multivalued: true
+    annotations:
+      link: by rule
+      columns: '["Used in Domain(s)"]'
+      target: '["Codelist Code", "CDISC Submission Value"]'
+      separator: ") "
+      rule_function: nsv-domain-term
+      rule: "Used in Domain(s) writes each domain as its code and its name, as in \"EC (Exposure as Collected) EX (Exposure)\". For each (split at \") \"), the two characters before \" (\" equal the CDISC Submission Value of a term of the codelist SDTM Domain Abbreviation (DOMAIN, C66734)."
+
   "nsv qualified variable to nsv":
     description: An NSV Registry row to the NSV Registry rows of each variable named in its Qualifying Variable(s).
     slot_uri: https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/Approved%20NSVs-alpha

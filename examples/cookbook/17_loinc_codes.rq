@@ -1,0 +1,46 @@
+# 17. Which LOINC codes does COSMoS give, on the Biomedical Concept and on its Dataset Specializations?
+#
+# COSMoS publishes LOINC codes in two places: as the code of a BC in the system LOINC, and as the
+# value of the --LOINC variable of a Dataset Specialization (one assigned value, or a list of
+# permitted values). The result shows both side by side, one row per BC and Dataset Specialization;
+# an empty cell means that COSMoS gives no code there. The codes are as published, and a list is
+# one cell. LOINC is not a source here, so a code has no name and no link.
+#
+# Parameter: none. To ask for one BC, add for example VALUES ?bc_id { "C64431" } (Albumin).
+# Links followed: cosmos biomedical concept to hierarchy; cosmos dataset specialization to
+# biomedical concept.
+
+PREFIX ct:    <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#>
+PREFIX ctl:   <https://kerfors.github.io/cdisc-for-all/link/sdtm-ct/SDTM%20Terminology#>
+PREFIX nci:   <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#>
+PREFIX ncil:  <https://kerfors.github.io/cdisc-for-all/link/ncit-flat/Thesaurus#>
+PREFIX bc:    <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#>
+PREFIX bcl:   <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_latest#>
+PREFIX bch:   <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#>
+PREFIX bchl:  <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_hierarchy_latest#>
+PREFIX ds:    <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#>
+PREFIX dsl:   <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_sdtm_dataset_specializations_latest#>
+PREFIX dsr:   <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#>
+PREFIX cui:   <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map/nci_code_cui_map#>
+PREFIX cuil:  <https://kerfors.github.io/cdisc-for-all/link/nci-code-cui-map/nci_code_cui_map#>
+PREFIX nsv:   <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#>
+PREFIX cbc:   <https://www.cdisc.org/cosmos/biomedical_concept_v1.0>
+PREFIX csdtm: <https://www.cdisc.org/cosmos/sdtm_v1.0/>
+
+SELECT DISTINCT ?bc_id ?bc_short_name ?bc_loinc ?vlm_group_id ?assigned_loinc ?loinc_list
+WHERE {
+    ?h bch:bc_id ?bc_id ;
+       bch:bc_short_name ?bc_short_name .
+    OPTIONAL { ?b bcl:bc_id ?h ;
+                  bc:system_name "LOINC" ;
+                  bc:code ?bc_loinc }
+    OPTIONAL { ?d dsl:bc_id ?h ;
+                  ds:sdtm_variable ?variable ;
+                  ds:vlm_group_id ?vlm_group_id .
+               FILTER(STRENDS(?variable, "LOINC"))
+               OPTIONAL { ?d ds:assigned_value ?assigned_loinc }
+               OPTIONAL { ?d ds:value_list ?loinc_list }
+               FILTER(BOUND(?assigned_loinc) || BOUND(?loinc_list)) }
+    FILTER(BOUND(?bc_loinc) || BOUND(?vlm_group_id))
+}
+ORDER BY ?bc_short_name ?bc_loinc ?vlm_group_id
