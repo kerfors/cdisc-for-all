@@ -11,8 +11,8 @@
   "base/nci-code-cui-map/nci-code-cui-map.ttl": "bd4d613c82d9f2237c2f30af9bb26660e9f434d6428ecaf250cd84c8bd3a3859"
  },
  "schema": {
-  "schema/links.yaml": "62474727b673f3f5a80fde7f7719ccfc13cab8af9af8f798e595d4665a3de8eb",
-  "schema/shacl/links.shacl.ttl": "4a7ca47f7e4b0919762e26f6787d15c54182545b4d847d4ae22fe2f378631772"
+  "schema/links.yaml": "3144c9d14a31869fd018f30e015af36853ee0f7da9ffec2f5aeaf3b22483cc68",
+  "schema/shacl/links.shacl.ttl": "3c66bfabe3633521c8d4faae8e9459df3a691414038c9910ba9c41a2627093f0"
  },
  "link_graphs": {
   "links": {
@@ -24,8 +24,8 @@
   "by-rule": {
    "file": "by-rule.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/graph/by-rule",
-   "triples": 70538,
-   "graph_sha256": "9d4326afb6aec8045b1032345c48ec69656175aef2fdf233489c6d3d3dc1dedd"
+   "triples": 70588,
+   "graph_sha256": "81d3b6d5eb250d069ef94371134bfd8678b0601032e172c3b562d0bfb1e02434"
   },
   "links-signin": {
    "file": "links-signin.ttl",
@@ -36,8 +36,8 @@
   "by-rule-signin": {
    "file": "by-rule-signin.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/graph/by-rule",
-   "triples": 19873,
-   "graph_sha256": "ce0c6dfd73bed1e5dcd33297c8d8d320f5ef30fa7e85d5547d8ef4ee45fab8fb"
+   "triples": 19917,
+   "graph_sha256": "6afc872c1f8710ce932a473323b1ceea8e18a7c825233b1284c2ace3da628e6d"
   }
  },
  "sssom": {
@@ -56,21 +56,21 @@
   "link-check": {
    "file": "link-check.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/check/link-check",
-   "results": 389,
-   "triples": 4281,
-   "graph_sha256": "e4a533e3f30760f6b53cd83d44404ce6117c0c7c97284dee469a7d818301f2fc"
+   "results": 398,
+   "triples": 4380,
+   "graph_sha256": "3c1d54e56c39c14635f12b5fc2eb24134d1e69d75dfa911e7975fe636ff81533"
   },
   "link-check-signin": {
    "file": "link-check-signin.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/check/link-check-signin",
-   "results": 464,
-   "triples": 5106,
-   "graph_sha256": "2017229f74c8d7001dff836322aad118b6983404511d923cd6e112d71da448a8"
+   "results": 467,
+   "triples": 5139,
+   "graph_sha256": "54b5de8253a612d7e245c484ac6c0172ba884ec4e74219a0b74fc2e2de21b8e5"
   }
  },
  "graph_sha256_method": "SHA-256 of the canonical N-Triples (RDFC-1.0; no blank nodes)",
- "link_check_text_sha256": "89afb24706f03ac9de9ddc4f52d080dad9d121373c9d7c3409197c42c52f8e05",
- "link_check_signin_text_sha256": "3ef05a0bd0b47cdc892d309f519fb19a53e8b7d4ea42fcd02f91cabf6f70f2c9",
+ "link_check_text_sha256": "a27fe21f7cb32a120258308d6052af5a56bafbf2e53ea2bb4ef5838032d359a7",
+ "link_check_signin_text_sha256": "41455e34f3a081d1cb4d8416881a5af047c59b2c03246cec4244aeb81f1799a1",
  "text_sha256_method": "SHA-256 (UTF-8) of the JSON array [header, row, ...], each an array of strings (empty cell \"\"), rows sorted by the key columns in code point order, json.dumps(ensure_ascii=False, separators=(\",\", \":\")).",
  "tools": {
   "rdflib": "7.6.0",

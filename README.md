@@ -69,7 +69,7 @@ Every pin is in [`Reference_Versions.json`](Reference_Versions.json): version, f
 
 **Scope.** SDTM CT is carried in full: every codelist row and every term row of the file. NCIt is not carried in full: it is carried for the concepts of the SDTM CT codelists and terms, the COSMoS concepts and the SDTM Model variable concepts, with all their ancestors. COSMoS is carried as its latest export only (the `_latest` files of `export/`), not the archived packages.
 
-**What depends on the sign-in sources.** Three published files are shaped by the SDTMIG or SDTM Model graphs: the scope of `ncit-flat.ttl` (it includes the SDTM Model variable concepts); the links by rule to the NSV Registry in `by-rule.ttl` (made only where a row has no SDTMIG or SDTM Model link); and, through those links, which results `link-check.ttl` (and its view `Link_Check.xlsx`) lists for them. Without a cdisc.org sign-in these files cannot be rebuilt exactly; the published files are as built, with their inputs and hashes in Provenance.
+**What depends on the sign-in sources.** Three published files are shaped by the SDTMIG or SDTM Model graphs: the scope of `ncit-flat.ttl` (it includes the SDTM Model variable concepts); the links by rule from COSMoS to the NSV Registry in `by-rule.ttl` (made only where a row has no SDTMIG or SDTM Model link); and, through those links, which results `link-check.ttl` (and its view `Link_Check.xlsx`) lists for them. Without a cdisc.org sign-in these files cannot be rebuilt exactly; the published files are as built, with their inputs and hashes in Provenance.
 
 ## Identifiers
 

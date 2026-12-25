@@ -554,3 +554,11 @@ COSMoS and the SDTMIG write a domain, and COSMoS a result scale, as a name witho
 **Code.** The source URLs in `schema/cosmos.yaml` name the pinned commit. The texts are the same. The notebook runs to its end.
 
 **Content.** The vocabulary; the COSMoS Provenance files, views and the catalogue rebuilt, as they carry the hash of the schema. The COSMoS graphs are unchanged.
+
+## The references of the NSV Registry as links (2026-12-25)
+
+The NSV Registry refers to an SDTM CT codelist and to the variable that a non-standard variable qualifies, but as text. The codelist is an HTML link to the EVS page, with the C-code in it. The qualified variable is a name, sometimes with "--" and sometimes without, and it may be a variable of the SDTM Model or another NSV.
+
+**Code.** Three links by rule in `schema/links.yaml`, with rule functions in `cfa.link`: "nsv to codelist", "nsv qualified variable to nsv", and, where that gives no link, "nsv qualified variable to model variable" (sign-in, local). The registry comes first because it has its own rows for names such as HLGT, for another class than the Model has them.
+
+**Content.** The links by rule, Link_Check, the vocabulary and link shapes, the catalogue and llms.txt, the link map and the Link_Check page rebuilt. Every link that was there before is still there. Link_Check also lists the codelist references without a C-code and the qualified names with more than one registry row. The README says which of the links to the registry depend on the sign-in sources.

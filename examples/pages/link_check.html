@@ -11,7 +11,7 @@ p.rule { font-size: 0.9em; color: #444; } .muted { color: #666; }
 h3 { font-size: 1em; margin: 1.5em 0 0.2em; } p.where { font-size: 0.9em; margin: 0.2em 0; }
 </style></head><body>
 <h1>Link_Check</h1>
-<p>Every place where a stated link does not resolve, as published in <code>linked/link-check.ttl</code> (a SHACL validation report): 389 results. A result reports what was looked for and not found; it states no cause and repairs nothing. Per link the results are grouped by Value; a row is named by its key (its IRI after the table). Links that start from or end at a sign-in source are not shown.</p>
+<p>Every place where a stated link does not resolve, as published in <code>linked/link-check.ttl</code> (a SHACL validation report): 398 results. A result reports what was looked for and not found; it states no cause and repairs nothing. Per link the results are grouped by Value; a row is named by its key (its IRI after the table). Links that start from or end at a sign-in source are not shown.</p>
 <table><tr><th>Link</th><th>Kind</th><th>Result</th><th class="n">Rows</th><th class="n">Values</th></tr>
 <tr><td><a href="#cosmos dataset specialization to codelist">cosmos dataset specialization to codelist</a></td><td>published key</td><td>no link</td><td class="n">2</td><td class="n">2</td></tr>
 <tr><td><a href="#cosmos dataset specialization to assigned term">cosmos dataset specialization to assigned term</a></td><td>published key</td><td>no link</td><td class="n">55</td><td class="n">27</td></tr>
@@ -24,6 +24,8 @@ h3 { font-size: 1em; margin: 1.5em 0 0.2em; } p.where { font-size: 0.9em; margin
 <tr><td><a href="#cosmos value list to term">cosmos value list to term</a></td><td>by rule</td><td>no link</td><td class="n">5</td><td class="n">4</td></tr>
 <tr><td><a href="#cosmos relationship object">cosmos relationship object</a></td><td>by rule</td><td>no link</td><td class="n">43</td><td class="n">7</td></tr>
 <tr><td><a href="#cosmos relationship object">cosmos relationship object</a></td><td>by rule</td><td>object in another domain than subject</td><td class="n">25</td><td class="n">4</td></tr>
+<tr><td><a href="#nsv to codelist">nsv to codelist</a></td><td>by rule</td><td>no link</td><td class="n">7</td><td class="n">4</td></tr>
+<tr><td><a href="#nsv qualified variable to nsv">nsv qualified variable to nsv</a></td><td>by rule</td><td>more target rows than keys</td><td class="n">2</td><td class="n">2</td></tr>
 </table>
 <h2 id="cosmos dataset specialization to codelist">cosmos dataset specialization to codelist <span class="muted">(published key, 2)</span></h2>
 <p>A Dataset Specialization variable row to the SDTM CT codelist row of its codelist.</p>
@@ -626,5 +628,46 @@ h3 { font-size: 1em; margin: 1.5em 0 0.2em; } p.where { font-size: 0.9em; margin
 <p class="where">No row of cdisc_sdtm_dataset_specializations_latest (Package 20) has sdtm_variable "SCSTRES".</p>
 <table><tr><th>Result</th><th>subject</th><th>linking_phrase</th><th>predicate_term</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
 <tr><td>no link</td><td>SCSTRESU</td><td>is the unit for the value in</td><td>IS_UNIT_FOR</td><td>2026-11-02</td><td>SC (1): <span title="SC_Estimated Gestational Age">EGESTAGE/SCSTRESU</span></td></tr>
+</table>
+<h2 id="nsv to codelist">nsv to codelist <span class="muted">(by rule, 7)</span></h2>
+<p>An NSV Registry row to the SDTM CT codelist row of the C-code written in its Codelist Reference.</p>
+<p class="rule">From Approved NSVs-alpha [Codelist Reference] to SDTM Terminology [Code]. Rule: The C-code written in Codelist Reference, either in a link to the EVS page of the codelist (after &quot;#CL.&quot;, as in &quot;#CL.C66742.NY&quot;) or before a &quot;/&quot; (as in &quot;C171445/CNTMODE&quot;), equals the Code of a codelist row. A Codelist Reference without a C-code (such as &quot;ISO 8601&quot;) has no link and is reported.</p>
+<p>Grouped by Value: 4 values. Under each: the reason the report gives, then one line per result, with the rows that give the Value.</p>
+<h3 id="nsv to codelist:Instrument Specific">Instrument Specific <span class="muted">(4)</span></h3>
+<p class="where">In SDTM Terminology (2026-09-25): The rule gives no key to look for in SDTM Terminology for Codelist Reference &quot;Instrument Specific&quot;.</p>
+<table><tr><th>Result</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>ANTXHI (1): QRS: PI v2.0 TAUG-COVID-19 v2.0<br>ANTXLO (1): QRS: PI v2.0 TAUG-COVID-19 v2.0<br>ANVLHI (1): TAUG-COVID-19 v2.0<br>ANVLLO (1): TAUG-COVID-19 v2.0</td></tr>
+</table>
+<h3 id="nsv to codelist:ISO 8601">ISO 8601 <span class="muted">(1)</span></h3>
+<p class="where">In SDTM Terminology (2026-09-25): The rule gives no key to look for in SDTM Terminology for Codelist Reference &quot;ISO 8601&quot;.</p>
+<table><tr><th>Result</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>ASYDTC (1): TAUG-PanCan v1.0</td></tr>
+</table>
+<h3 id="nsv to codelist:This is the CODELIST reference: Patient-Reported Outcomes version Of The Common Terminology Criteria For Adverse Events (PRO-CTCAE™) QUICK GUIDE TO THE ITEM LIBRARY
+">This is the CODELIST reference: Patient-Reported Outcomes version Of The Common Terminology Criteria For Adverse Events (PRO-CTCAE™) QUICK GUIDE TO THE ITEM LIBRARY
+ <span class="muted">(1)</span></h3>
+<p class="where">In SDTM Terminology (2026-09-25): The rule gives no key to look for in SDTM Terminology for Codelist Reference &quot;This is the CODELIST reference: Patient-Reported Outcomes version Of The Common Terminology Criteria For Adverse Events (PRO-CTCAE™) QUICK GUIDE TO THE ITEM LIBRARY
+&quot;.</p>
+<table><tr><th>Result</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>SYMPTM (1): QRS: PRO-CTCAE v1.0</td></tr>
+</table>
+<h3 id="nsv to codelist:https://www.whocc.no/atc/structure_and_principles/">https://www.whocc.no/atc/structure_and_principles/ <span class="muted">(1)</span></h3>
+<p class="where">In SDTM Terminology (2026-09-25): The rule gives no key to look for in SDTM Terminology for Codelist Reference &quot;https://www.whocc.no/atc/structure_and_principles/&quot;.</p>
+<table><tr><th>Result</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>ATC4CD (1): CDASHIG  v2.2</td></tr>
+</table>
+<h2 id="nsv qualified variable to nsv">nsv qualified variable to nsv <span class="muted">(by rule, 2)</span></h2>
+<p>An NSV Registry row to the NSV Registry rows of each variable named in its Qualifying Variable(s).</p>
+<p class="rule">From Approved NSVs-alpha [Qualifying Variable(s)] to Approved NSVs-alpha [Variable Name]. Rule: Each name in Qualifying Variable(s) (split at &quot;;&quot;, surrounding spaces removed) equals the registry Variable Name as published (no trimming). Every matching registry row is linked (the registry key is Variable Name + Source(s)); a name with more than one row is reported.</p>
+<p>Grouped by Value: 2 values. Under each: the reason the report gives, then one line per result, with the rows that give the Value.</p>
+<h3 id="nsv qualified variable to nsv:INFRT">INFRT <span class="muted">(1)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): 2 rows of Approved NSVs-alpha match (Variable Name &quot;INFRT&quot;); every one is linked.</p>
+<table><tr><th>Result</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>more target rows than keys</td><td>INFRTU (1): CDASHIG v2.3</td></tr>
+</table>
+<h3 id="nsv qualified variable to nsv:SETTNG">SETTNG <span class="muted">(1)</span></h3>
+<p class="where">In Approved NSVs-alpha (2026-04-03): 3 rows of Approved NSVs-alpha match (Variable Name &quot;SETTNG&quot;); every one is linked.</p>
+<table><tr><th>Result</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>more target rows than keys</td><td>STNGOT (1): TAUG-T1D - P&amp;D v1.0</td></tr>
 </table>
 </body></html>

@@ -394,7 +394,16 @@ check:link-check
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/DM/RACE/RACE> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRDECOD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADTHERAPHYBREASTCANCER/PRDECOD> ,
-        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SURGBRCAPRESP/PRDECOD> ;
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SURGBRCAPRESP/PRDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/nsv%20qualified%20variable%20to%20nsv-ambiguous/nsv-registry/Approved%20NSVs-alpha/INFRTU/CDASHIG%20v2.3> ,
+        <https://kerfors.github.io/cdisc-for-all/check/nsv%20qualified%20variable%20to%20nsv-ambiguous/nsv-registry/Approved%20NSVs-alpha/STNGOT/TAUG-T1D%20-%20P%26D%20v1.0> ,
+        <https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/ANTXHI/QRS%3A%20PI%20v2.0%20TAUG-COVID-19%20v2.0> ,
+        <https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/ANTXLO/QRS%3A%20PI%20v2.0%20TAUG-COVID-19%20v2.0> ,
+        <https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/ANVLHI/TAUG-COVID-19%20v2.0> ,
+        <https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/ANVLLO/TAUG-COVID-19%20v2.0> ,
+        <https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/ASYDTC/TAUG-PanCan%20v1.0> ,
+        <https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/ATC4CD/CDASHIG%20%20v2.2> ,
+        <https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/SYMPTM/QRS%3A%20PRO-CTCAE%20v1.0> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20biomedical%20concept%20to%20NCIt/cosmos/cdisc_biomedical_concepts_latest/C229123/C171435>
@@ -5841,4 +5850,132 @@ check:link-check
     sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
     sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20value%20list%20to%20term> ;
     sh:value "SIMPLE MASTECTOMY;LYMPH NODE DISSECTION;TOTAL MASTECTOMY;MODIFIED RADICAL MASTECTOMY;RADICAL MASTECTOMY;LUMPECTOMY" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/nsv%20qualified%20variable%20to%20nsv-ambiguous/nsv-registry/Approved%20NSVs-alpha/INFRTU/CDASHIG%20v2.3>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/INFRTU/CDASHIG%20v2.3> ;
+    sh:resultMessage
+        "2 rows of Approved NSVs-alpha match (Variable Name \"INFRT\"); every one is linked." ,
+        "nsv qualified variable to nsv: more target rows than keys for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/nsv%20qualified%20variable%20to%20nsv-ambiguous-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/nsv%20qualified%20variable%20to%20nsv-ambiguous> ;
+    sh:value "INFRT" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/nsv%20qualified%20variable%20to%20nsv-ambiguous/nsv-registry/Approved%20NSVs-alpha/STNGOT/TAUG-T1D%20-%20P%26D%20v1.0>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/STNGOT/TAUG-T1D%20-%20P%26D%20v1.0> ;
+    sh:resultMessage
+        "3 rows of Approved NSVs-alpha match (Variable Name \"SETTNG\"); every one is linked." ,
+        "nsv qualified variable to nsv: more target rows than keys for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/nsv%20qualified%20variable%20to%20nsv-ambiguous-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/nsv%20qualified%20variable%20to%20nsv-ambiguous> ;
+    sh:value "SETTNG" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/ANTXHI/QRS%3A%20PI%20v2.0%20TAUG-COVID-19%20v2.0>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ANTXHI/QRS%3A%20PI%20v2.0%20TAUG-COVID-19%20v2.0> ;
+    sh:resultMessage
+        "The rule gives no key to look for in SDTM Terminology for Codelist Reference \"Instrument Specific\"." ,
+        "nsv to codelist: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Codelist%20Reference> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist> ;
+    sh:value "Instrument Specific" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/ANTXLO/QRS%3A%20PI%20v2.0%20TAUG-COVID-19%20v2.0>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ANTXLO/QRS%3A%20PI%20v2.0%20TAUG-COVID-19%20v2.0> ;
+    sh:resultMessage
+        "The rule gives no key to look for in SDTM Terminology for Codelist Reference \"Instrument Specific\"." ,
+        "nsv to codelist: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Codelist%20Reference> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist> ;
+    sh:value "Instrument Specific" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/ANVLHI/TAUG-COVID-19%20v2.0>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ANVLHI/TAUG-COVID-19%20v2.0> ;
+    sh:resultMessage
+        "The rule gives no key to look for in SDTM Terminology for Codelist Reference \"Instrument Specific\"." ,
+        "nsv to codelist: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Codelist%20Reference> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist> ;
+    sh:value "Instrument Specific" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/ANVLLO/TAUG-COVID-19%20v2.0>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ANVLLO/TAUG-COVID-19%20v2.0> ;
+    sh:resultMessage
+        "The rule gives no key to look for in SDTM Terminology for Codelist Reference \"Instrument Specific\"." ,
+        "nsv to codelist: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Codelist%20Reference> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist> ;
+    sh:value "Instrument Specific" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/ASYDTC/TAUG-PanCan%20v1.0>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ASYDTC/TAUG-PanCan%20v1.0> ;
+    sh:resultMessage
+        "The rule gives no key to look for in SDTM Terminology for Codelist Reference \"ISO 8601\"." ,
+        "nsv to codelist: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Codelist%20Reference> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist> ;
+    sh:value "ISO 8601" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/ATC4CD/CDASHIG%20%20v2.2>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/ATC4CD/CDASHIG%20%20v2.2> ;
+    sh:resultMessage
+        "The rule gives no key to look for in SDTM Terminology for Codelist Reference \"https://www.whocc.no/atc/structure_and_principles/\"." ,
+        "nsv to codelist: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Codelist%20Reference> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist> ;
+    sh:value "https://www.whocc.no/atc/structure_and_principles/" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/nsv%20to%20codelist/nsv-registry/Approved%20NSVs-alpha/SYMPTM/QRS%3A%20PRO-CTCAE%20v1.0>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/nsv-registry/Approved%20NSVs-alpha/SYMPTM/QRS%3A%20PRO-CTCAE%20v1.0> ;
+    sh:resultMessage
+        """The rule gives no key to look for in SDTM Terminology for Codelist Reference "This is the CODELIST reference: Patient-Reported Outcomes version Of The Common Terminology Criteria For Adverse Events (PRO-CTCAE™) QUICK GUIDE TO THE ITEM LIBRARY\r
+".""" ,
+        "nsv to codelist: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#Codelist%20Reference> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/nsv%20to%20codelist> ;
+    sh:value """This is the CODELIST reference: Patient-Reported Outcomes version Of The Common Terminology Criteria For Adverse Events (PRO-CTCAE™) QUICK GUIDE TO THE ITEM LIBRARY\r
+""" ;
 .

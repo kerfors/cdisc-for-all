@@ -664,16 +664,6 @@ def_ncit_flat_Thesaurus:synonyms
     rdfs:range xsd:string ;
 .
 
-def_nsv_registry_Approved_NSVs_alpha:Codelist%20Reference
-    a rdf:Property ;
-    rdfs:label "Codelist Reference" ;
-    dcterms:source <https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx> ;
-    rdfs:comment "Contains the descriptive name of the codelist which is also referred to as the codelist label in the implementation guide. As with the Codelist Code, the Codelist Name is repeated for each controlled term belonging to a codelist." ;
-    rdfs:domain def_nsv_registry:Approved%20NSVs-alpha ;
-    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/nsv-registry> ;
-    rdfs:range xsd:string ;
-.
-
 def_nsv_registry_Approved_NSVs_alpha:Curator%20Remarks
     a rdf:Property ;
     rdfs:label "Curator Remarks" ;
@@ -785,33 +775,6 @@ def_nsv_registry_Approved_NSVs_alpha:Publication%20Date%20of%20the%20Source%20Do
     rdfs:label "Publication Date of the Source Document" ;
     dcterms:source <https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx> ;
     rdfs:comment "Date the source document was published. This field is a work in progress." ;
-    rdfs:domain def_nsv_registry:Approved%20NSVs-alpha ;
-    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/nsv-registry> ;
-    rdfs:range xsd:string ;
-.
-
-def_nsv_registry_Approved_NSVs_alpha:Qualifying%20Variable%28s%29
-    a rdf:Property ;
-    rdfs:label "Qualifying Variable(s)" ;
-    dcterms:source <https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx> ;
-    rdfs:comment """The set of Qualifier variables can be further categorized into 5 subclasses:
-• Grouping Qualifiers are used to group together a collection of observations within the same domain.
-Examples include --CAT and --SCAT.
-• Result Qualifiers describe the specific results associated with the topic variable in a Findings dataset. They
-answer the question raised by the topic variable. Result Qualifiers are --ORRES, --STRESC, and --
-STRESN.
-• Synonym Qualifiers specify an alternative name for a particular variable in an observation. Examples
-include ‑‑MODIFY and --DECOD, which are equivalent terms for a --TRT or --TERM topic variable, and -
--TEST and ‑‑LOINC, which are equivalent terms for a --TESTCD.
-• Record Qualifiers define additional attributes of the observation record as a whole (rather than describing a
-particular variable within a record). Examples include --REASND, AESLIFE, and all other serious adverse
-event (SAE) flag variables in the AE domain; AGE, SEX, and RACE in the DM domain; and --BLFL, --
-POS, --LOC, --SPEC and --NAM in a Findings domain
-• Variable Qualifiers are used to further modify or describe a specific variable within an observation and are
-only meaningful in the context of the variable they qualify. Examples include --ORRESU, --ORNRHI, and
-‑‑ORNRLO, all of which are Variable Qualifiers of --ORRES; and --DOSU, which is a Variable Qualifier
-of ‑‑DOSE.
-""" ;
     rdfs:domain def_nsv_registry:Approved%20NSVs-alpha ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/nsv-registry> ;
     rdfs:range xsd:string ;
@@ -1907,6 +1870,46 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:seeAlso def_cosmos_cdisc_sdtm_dataset_specializations_latest:value_list ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Codelist%20Reference/sdtm-ct/SDTM%20Terminology>
+    a rdf:Property ;
+    rdfs:label "nsv to codelist" ;
+    dcterms:type "by rule" ;
+    rdfs:comment
+        "An NSV Registry row to the SDTM CT codelist row of the C-code written in its Codelist Reference." ,
+        "Rule: The C-code written in Codelist Reference, either in a link to the EVS page of the codelist (after \"#CL.\", as in \"#CL.C66742.NY\") or before a \"/\" (as in \"C171445/CNTMODE\"), equals the Code of a codelist row. A Codelist Reference without a C-code (such as \"ISO 8601\") has no link and is reported." ;
+    rdfs:domain def_nsv_registry:Approved%20NSVs-alpha ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_sdtm_ct:SDTM%20Terminology ;
+    rdfs:seeAlso def_nsv_registry_Approved_NSVs_alpha:Codelist%20Reference ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/nsv-registry/Approved%20NSVs-alpha>
+    a rdf:Property ;
+    rdfs:label "nsv qualified variable to nsv" ;
+    dcterms:type "by rule" ;
+    rdfs:comment
+        "A row without this link is not reported: Qualifying Variable(s) names variables of the SDTM Model as well as NSVs. A name that is not in the registry is tried in the Model (\"nsv qualified variable to model variable\"), and reported there." ,
+        "An NSV Registry row to the NSV Registry rows of each variable named in its Qualifying Variable(s)." ,
+        "Rule: Each name in Qualifying Variable(s) (split at \";\", surrounding spaces removed) equals the registry Variable Name as published (no trimming). Every matching registry row is linked (the registry key is Variable Name + Source(s)); a name with more than one row is reported." ;
+    rdfs:domain def_nsv_registry:Approved%20NSVs-alpha ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_nsv_registry:Approved%20NSVs-alpha ;
+    rdfs:seeAlso def_nsv_registry_Approved_NSVs_alpha:Qualifying%20Variable%28s%29 ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Qualifying%20Variable%28s%29/sdtm-model/SDTM>
+    a rdf:Property ;
+    rdfs:label "nsv qualified variable to model variable" ;
+    dcterms:type "by rule" ;
+    rdfs:comment
+        "An NSV Registry row that has no link to the NSV it qualifies, to the SDTM Model variable rows of each variable named in its Qualifying Variable(s)." ,
+        "Rule: Only where the row has no link by \"nsv qualified variable to nsv\": the registry has its own rows for names such as HLGT, for the class Interventions, where the Model has --HLGT for Events only. Each name in Qualifying Variable(s) (split at \";\", surrounding spaces removed), as written or with \"--\" in front (the registry writes both \"TRT\" and \"--TRT\"), equals the Variable Name of a Model row. Every matching row is linked; a name the Model publishes for more than one class is reported." ;
+    rdfs:domain def_nsv_registry:Approved%20NSVs-alpha ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_sdtm_model:SDTM ;
+    rdfs:seeAlso def_nsv_registry_Approved_NSVs_alpha:Qualifying%20Variable%28s%29 ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/rule/sdtm-ct/SDTM%20Terminology#CDISC%20Synonym%28s%29/sdtm-ct/SDTM%20Terminology>
     a rdf:Property ;
     rdfs:label "sdtm-ct instrument term to test codes" ;
@@ -2175,6 +2178,16 @@ def_ncit_flat_Thesaurus:parents
     rdfs:range xsd:string ;
 .
 
+def_nsv_registry_Approved_NSVs_alpha:Codelist%20Reference
+    a rdf:Property ;
+    rdfs:label "Codelist Reference" ;
+    dcterms:source <https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx> ;
+    rdfs:comment "Contains the descriptive name of the codelist which is also referred to as the codelist label in the implementation guide. As with the Codelist Code, the Codelist Name is repeated for each controlled term belonging to a codelist." ;
+    rdfs:domain def_nsv_registry:Approved%20NSVs-alpha ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/nsv-registry> ;
+    rdfs:range xsd:string ;
+.
+
 def_sdtm_ct_SDTM_Terminology:CDISC%20Synonym%28s%29
     a rdf:Property ;
     rdfs:label "CDISC Synonym(s)" ;
@@ -2234,6 +2247,33 @@ def_sdtmig_SDTMIG:Dataset%20Name
     rdfs:label "Dataset Name" ;
     rdfs:domain def_sdtmig:SDTMIG ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/sdtmig> ;
+    rdfs:range xsd:string ;
+.
+
+def_nsv_registry_Approved_NSVs_alpha:Qualifying%20Variable%28s%29
+    a rdf:Property ;
+    rdfs:label "Qualifying Variable(s)" ;
+    dcterms:source <https://www.cdisc.org/sites/default/files/2026-07/Approved-Non-Standard-Variable-Registry_2026-04-03_0.xlsx> ;
+    rdfs:comment """The set of Qualifier variables can be further categorized into 5 subclasses:
+• Grouping Qualifiers are used to group together a collection of observations within the same domain.
+Examples include --CAT and --SCAT.
+• Result Qualifiers describe the specific results associated with the topic variable in a Findings dataset. They
+answer the question raised by the topic variable. Result Qualifiers are --ORRES, --STRESC, and --
+STRESN.
+• Synonym Qualifiers specify an alternative name for a particular variable in an observation. Examples
+include ‑‑MODIFY and --DECOD, which are equivalent terms for a --TRT or --TERM topic variable, and -
+-TEST and ‑‑LOINC, which are equivalent terms for a --TESTCD.
+• Record Qualifiers define additional attributes of the observation record as a whole (rather than describing a
+particular variable within a record). Examples include --REASND, AESLIFE, and all other serious adverse
+event (SAE) flag variables in the AE domain; AGE, SEX, and RACE in the DM domain; and --BLFL, --
+POS, --LOC, --SPEC and --NAM in a Findings domain
+• Variable Qualifiers are used to further modify or describe a specific variable within an observation and are
+only meaningful in the context of the variable they qualify. Examples include --ORRESU, --ORNRHI, and
+‑‑ORNRLO, all of which are Variable Qualifiers of --ORRES; and --DOSU, which is a Variable Qualifier
+of ‑‑DOSE.
+""" ;
+    rdfs:domain def_nsv_registry:Approved%20NSVs-alpha ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/nsv-registry> ;
     rdfs:range xsd:string ;
 .
 
