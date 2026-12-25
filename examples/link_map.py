@@ -68,7 +68,7 @@ def page_data():
             'from': s['domain'], 'to': s['range'], 'columns': s['columns'], 'target': s['target'],
             'separator': s['separator'], 'rule': s['rule'], 'flag_rule': s['flag_rule'],
             'ends_with': s['ends_with'], 'target_separator': s['target_separator'], 'unmatched_rule': s['unmatched_rule'],
-            'other_domain_rule': s['other_domain_rule'],
+            'other_domain_rule': s['other_domain_rule'], 'named_by_rule': s['named_by_rule'], 'names': list(s['names']),
             'signin': bool({s['domain_source'], s['range_source']} & SIGNIN),
             'check': rows[['Result', 'Row', 'Column', 'Value']].values.tolist(),
         })

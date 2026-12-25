@@ -159,6 +159,9 @@ classes:
       bc_id:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#bc_id
         range: string
+      ncit_code:
+        slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#ncit_code
+        range: string
       bc_short_name_id:
         slot_uri: https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#bc_short_name_id
         range: string

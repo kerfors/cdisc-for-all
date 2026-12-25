@@ -115,6 +115,7 @@ function show(i) {
   if (l.flag_rule) h += `<tr><td>marker</td><td>${esc(l.flag_rule)}</td></tr>`;
   if (l.unmatched_rule) h += `<tr><td>no link</td><td>not reported: ${esc(l.unmatched_rule)}</td></tr>`;
   if (l.other_domain_rule) h += `<tr><td>other domain</td><td>${esc(l.other_domain_rule)}</td></tr>`;
+  if (l.named_by_rule) h += `<tr><td>named</td><td>${esc(l.named_by_rule)} ${esc(l.names.join(', '))}</td></tr>`;
   if (l.signin) h += `<tr><td>graph</td><td>built locally (a sign-in source); its Link_Check rows are in the local Link_Check-signin</td></tr>`;
   h += '</table>';
   if (l.check.length) {

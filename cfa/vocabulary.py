@@ -6,6 +6,8 @@ without it is not reported, as stated; rdfs:seeAlso the column property the link
 the last of its key columns, where a publisher's description of that column is kept). A class or column with a publisher description in its
 module gets it as rdfs:comment, its document as dcterms:source, and (COSMoS) the slot IRI of
 COSMoS's own model as rdfs:seeAlso.
+A link that its source names row by row (named_by) also has one property per name: label = the name as
+published, rdfs:subPropertyOf the link, rdfs:seeAlso the column and the publisher's own IRI of the name.
 Nothing is added that the schema does not state."""
 from linkml_runtime.utils.schemaview import SchemaView
 from rdflib import Graph, Literal, URIRef
@@ -66,6 +68,18 @@ def vocabulary(index_path, specs):
             g.add((p, RDFS.comment, Literal(s['other_domain_rule'])))
         g.add((p, RDFS.seeAlso, URIRef(s['column_iris'][-1])))
         g.add((p, RDFS.isDefinedBy, links_module))
+        for name, iri in s['names'].items():
+            q = URIRef(iri)
+            g.add((q, RDF.type, RDF.Property))
+            g.add((q, RDFS.label, Literal(name)))
+            g.add((q, RDFS.subPropertyOf, p))
+            g.add((q, RDFS.domain, classes[s['domain']]))
+            g.add((q, RDFS.range, classes[s['range']]))
+            g.add((q, DCTERMS.type, Literal(s['kind'])))
+            g.add((q, RDFS.comment, Literal(s['named_by_rule'])))
+            g.add((q, RDFS.seeAlso, URIRef(s['named_by_iri'])))
+            g.add((q, RDFS.seeAlso, URIRef(f"{s['names_source']}#{name}")))
+            g.add((q, RDFS.isDefinedBy, links_module))
     return g
 
 

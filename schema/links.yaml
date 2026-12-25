@@ -25,6 +25,12 @@
 #   other_domain:  a column of the domain: a row without a link whose link column value begins with other two
 #                  characters than this column's value is reported with its own result ("in another domain");
 #                  other_domain_rule states it
+# Links that the source itself names, row by row (optional, all four together):
+#   named_by:      the column of the domain in which the source names the relation of the row to the target row
+#   names:         the names it may have: the publisher's own list, checked against its pinned model (checks/00_Schema)
+#   names_source:  the IRI of that list in the publisher's model
+#   named_by_rule: states it. A linked row gets a second link to the same target row, with the property
+#                  {ns}rule/{source}/{table}#{named_by column}/{name}
 # A link is made only where the target row exists and is the only row that matches. A row that has a value in the
 # link column and no link is reported (SHACL, sh:Info): that report is Link_Check. Broken links stay broken.
 id: https://kerfors.github.io/cdisc-for-all/def/links
@@ -113,6 +119,16 @@ slots:
       columns: '["bc_id", "dec_id"]'
       target: '["bc_id", "dec_id"]'
 
+  "cosmos biomedical concept to hierarchy":
+    description: A BC row to the row of its BC in the BC hierarchy table (one row per BC).
+    slot_uri: https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_latest#bc_id
+    domain: cdisc_biomedical_concepts_latest
+    range: cdisc_biomedical_concepts_hierarchy_latest
+    annotations:
+      link: published key
+      columns: '["bc_id"]'
+      target: '["bc_id"]'
+
   "cosmos biomedical concept to NCIt":
     description: A BC row to the NCIt concept of its ncit_code.
     slot_uri: https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_latest#ncit_code
@@ -142,6 +158,16 @@ slots:
       link: published key
       columns: '["parent_bc_id"]'
       target: '["bc_id"]'
+
+  "cosmos hierarchy to NCIt":
+    description: A BC hierarchy row to the NCIt concept of its ncit_code.
+    slot_uri: https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_hierarchy_latest#ncit_code
+    domain: cdisc_biomedical_concepts_hierarchy_latest
+    range: "Thesaurus"
+    annotations:
+      link: published key
+      columns: '["ncit_code"]'
+      target: '["code"]'
 
   "cosmos hierarchy to parent":
     description: A BC hierarchy row to the hierarchy row of its parent BC.
@@ -305,6 +331,10 @@ slots:
       rule: "object equals the sdtm_variable of a row with the same domain and vlm_group_id."
       other_domain: subject
       other_domain_rule: "A row without this link whose object begins with other two characters than its subject (another domain) is reported with its own result; the target row would be in a Dataset Specialization of another domain, which the row does not name."
+      named_by: predicate_term
+      names_source: https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum
+      names: '["ASSESSES", "CLASSIFIES", "DECODES", "DESCRIBES", "GROUPS", "GROUPS_BY", "IDENTIFIES", "IDENTIFIES_OBSERVATION", "IDENTIFIES_PRODUCT_IN", "IDENTIFIES_TUMOR_IN", "INDICATES", "IS_ATTRIBUTE_FOR", "IS_DECODED_BY", "IS_DERIVED_FROM", "IS_EPOCH_OF", "IS_GROUPED_BY", "IS_INDICATOR_FOR", "IS_ORIGINAL_TEXT_FOR", "IS_POSITION_FOR", "IS_REASON_FOR", "IS_RESULT_OF", "IS_SPECIMEN_TESTED_IN", "IS_SUBJECT_STATE_FOR", "IS_TIMING_FOR", "IS_UNIT_FOR", "PERFORMED", "PERFORMS", "QUALIFIES", "SPECIFIES", "IS_VALUE_OF", "IS_REFERENCE_TERMINOLOGY_FOR", "IS_REFERENCE_VALUE_FOR", "IS_DEVICE_FOR"]'
+      named_by_rule: "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row."
 
   # --- SDTMIG Appendix D, variable-naming fragments (sign-in; Kerstin, 2026-11-28)
 

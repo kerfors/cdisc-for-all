@@ -161,11 +161,15 @@ def catalog(root, specs):
         g.add((ls, DCTERMS.title, Literal(s['name'])))
         g.add((ls, DCTERMS.description, Literal(s['description'])))
         g.add((ls, VOID.linkPredicate, URIRef(s['iri'])))
+        for iri in s['names'].values():
+            g.add((ls, VOID.linkPredicate, URIRef(iri)))
         g.add((ls, VOID.subjectsTarget, graphs[s['domain_source']]))
         g.add((ls, VOID.objectsTarget, graphs[s['range_source']]))
         g.add((ls, DCTERMS.type, Literal(s['kind'])))
         if s['rule']:
             g.add((ls, RDFS.comment, Literal('Rule: ' + s['rule'])))
+        if s['named_by_rule']:
+            g.add((ls, RDFS.comment, Literal(s['named_by_rule'])))
         if {s['domain_source'], s['range_source']} & {'sdtmig', 'sdtm-model', 'sdtmig-fragments'}:
             g.add((ls, DCTERMS.accessRights, Literal('Built locally, not published: it starts from or ends at a sign-in source.')))
     return g
@@ -184,7 +188,8 @@ def llms_txt(root, specs, g):
            'published key or on a stated rule (links by rule are in their own graph); broken references are reported in Link_Check, '
            'not repaired; nothing is added: no classification, no counts, no interpretation. Do not present an inference as published content. '
            'A link is named by its two ends and its key or rule, not by a meaning: the sources publish keys, not what a link means, so do not read a link '
-           'as sameness, hierarchy or part-of. The SSSOM predicate "matched by stated rule" claims only that the two rows meet the rule.', '',
+           'as sameness, hierarchy or part-of. One exception: between the variables of a Dataset Specialization COSMoS itself names the relation '
+           '(predicate_term), and those links also carry that name as published, such as IS_SPECIMEN_TESTED_IN. The SSSOM predicate "matched by stated rule" claims only that the two rows meet the rule.', '',
            f'IRIs: `{SITE}def/<source>/<table>#<column>` (a published column), `{SITE}id/<source>/<table>/<key>` (a row), '
            f'`{SITE}link/...` (a link on a published key), `{SITE}rule/...` (a link by rule), `{SITE}check/<link shape>/<row>` (a Link_Check result). They are identifiers, not dereferenceable, and stable only within a pin; this is not a general RDF representation of the CDISC standards. '
            'NCIt concepts keep NCI\'s own IRIs (http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C...).', '',
@@ -257,6 +262,9 @@ def llms_txt(root, specs, g):
             rule += f" A row without this link is not reported: {s['unmatched_rule']}"
         if s['other_domain_rule']:
             rule += f" {s['other_domain_rule']}"
+        if s['named_by_rule']:
+            base = next(iter(s['names'].values())).rsplit('/', 1)[0]
+            rule += f" {s['named_by_rule']} Predicate: `{base}/<name>`, with <name> one of {', '.join(s['names'])}."
         out.append(f"- `{s['iri']}` ({s['kind']}): {s['domain']} -> {s['range']}. {s['description']}{rule}{note}")
     out += ['', '## Using it', '',
             f'- [Start page]({SITE}) and [example pages]({SITE}examples/pages/): the test concept graph of ten lab tests, Weight, and seven tests from the IS, EG, RE, MB and GF domains; [link map]({SITE}examples/pages/link_map.html); [Link_Check page]({SITE}examples/pages/link_check.html); [Link_Check from release to release]({SITE}examples/pages/link_check_diff.html); [review queries page]({SITE}examples/pages/review_queries.html).',

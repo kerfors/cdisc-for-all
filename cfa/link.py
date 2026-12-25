@@ -28,6 +28,11 @@ column holds several keys, split at this text, surrounding spaces removed), and 
 matches names rather than resolving a reference; the reason stated), and other_domain with
 other_domain_rule (a column: a row without a link whose link column value begins with other two
 characters than that column's value is a result of its own shape, "-other-domain").
+
+A link of one key per row may have named_by, names, names_source and named_by_rule: a column in which
+the source itself names the relation of the row to the target row, the names it may have, and the IRI
+of the publisher's own list of them. named_links() then gives each triple of the link a second one,
+with the property {ns}rule/{source}/{table}#{named_by column}/{name} (link/ for a published key).
 """
 
 import json
@@ -88,6 +93,14 @@ def load_links(path):
         other_domain = ann.get('other_domain')
         if (other_domain is None) != ('other_domain_rule' not in ann):
             raise ValueError(f'{name}: other_domain is stated in other_domain_rule, both or neither')
+        named_by = ann.get('named_by')
+        if len({k in ann for k in ('named_by', 'names', 'names_source', 'named_by_rule')}) != 1:
+            raise ValueError(f'{name}: named_by, names, names_source and named_by_rule are given together')
+        if named_by and sep is not None:
+            raise ValueError(f'{name}: named_by is for a link of one key per row')
+        names = json.loads(ann.get('names', '[]'))
+        if len(set(names)) != len(names):
+            raise ValueError(f'{name}: a name repeats in names')
         if (flag is None) != ('flag_rule' not in ann) or (flag is not None and set(flag) != {'column', 'ends_with'}):
             raise ValueError(f'{name}: flag is {{"column", "ends_with"}}, stated in flag_rule, both or neither')
         if targets not in ('one', 'all'):
@@ -115,7 +128,7 @@ def load_links(path):
             raise ValueError(f'{name}: multivalued if and only if a separator is given')
         dom, rng = slot.domain, slot.range
         dsrc, rsrc = _class_source(sv, dom), _class_source(sv, rng)
-        for c in cols + requires + ([other_domain] if other_domain else []):
+        for c in cols + requires + ([other_domain] if other_domain else []) + ([named_by] if named_by else []):
             if c not in sv.get_class(dom).attributes:
                 raise ValueError(f'{name}: {c!r} is not a column of {dom}')
         for c in target + target_empty + ([flag['column']] if flag else []):
@@ -144,6 +157,9 @@ def load_links(path):
             'flag_iri': property_iri(rsrc, rng, flag['column']) if flag else None,
             'other_domain': other_domain, 'other_domain_rule': ann.get('other_domain_rule'),
             'other_domain_iri': property_iri(dsrc, dom, other_domain) if other_domain else None,
+            'named_by': named_by, 'named_by_rule': ann.get('named_by_rule'), 'names_source': ann.get('names_source'),
+            'named_by_iri': property_iri(dsrc, dom, named_by) if named_by else None,
+            'names': {x: f'{NS}{KINDS[kind]}/{dsrc}/{pct(dom)}#{pct(named_by)}/{pct(x)}' for x in names},
             'shape': f'{NS}shape/{pct(name)}',
         })
     iris = [s['iri'] for s in specs]
@@ -212,6 +228,21 @@ def make_links(g, spec, made=None, matched=None):
         for k in keys:
             for t in index.get(k, []):
                 out.add((s, p, t))
+    return out
+
+
+def named_links(g, spec, triples):
+    """For a link with named_by: per triple of the link, one more triple between the same two rows,
+    with the property of the name the row gives in the named_by column. A row without a value in that
+    column gets none. Stops on a name that names (links.yaml) does not list."""
+    out = Graph()
+    for s, _, t in triples:
+        value = _values(g, s, [spec['named_by_iri']])[0]
+        if value == '':
+            continue
+        if value not in spec['names']:
+            raise ValueError(f'{s}: {spec["named_by"]} {value!r} is not in names of {spec["name"]}')
+        out.add((s, URIRef(spec['names'][value]), t))
     return out
 
 
@@ -355,7 +386,7 @@ def reason(g, spec, node, value, result):
 LINK_CHECK_COLUMNS = ['Link', 'Kind', 'Result', 'Table', 'Row', 'Column', 'Value', 'Not resolved', 'Target table', 'Reason']
 LINKS_SHEET_COLUMNS = ['Link', 'Property', 'Kind', 'Rule', 'Rule function', 'Table', 'Columns', 'Separator',
                        'Requires', 'Unless', 'Target table', 'Target columns', 'Target columns empty', 'Targets',
-                       'Description', 'Flag', 'Ends with', 'Target separator', 'Not reported', 'Other domain']
+                       'Description', 'Flag', 'Ends with', 'Target separator', 'Not reported', 'Other domain', 'Named by']
 
 
 def link_check_frame(report, g, specs):
@@ -434,7 +465,8 @@ def links_sheet(specs):
     rows = [[s['name'], s['iri'], s['kind'], s['rule'] or '', s['rule_function'] or '', s['domain'], js(s['columns']),
              s['separator'] or '', js(s['requires']), js(s['unless']), s['range'], js(s['target']),
              js(s['target_empty']), s['targets'], s['description'] or '', s['flag_rule'] or '',
-             s['ends_with'] or '', s['target_separator'] or '', s['unmatched_rule'] or '', s['other_domain_rule'] or '']
+             s['ends_with'] or '', s['target_separator'] or '', s['unmatched_rule'] or '', s['other_domain_rule'] or '',
+             s['named_by_rule'] or '']
             for s in specs]
     return pd.DataFrame(rows, columns=LINKS_SHEET_COLUMNS, dtype=str)
 
