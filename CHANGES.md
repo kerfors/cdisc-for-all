@@ -538,3 +538,19 @@ Which instrument (questionnaire, functional test, clinical classification) an it
 **Code.** "sdtm-ct instrument term to test codes" in `schema/links.yaml`, with its rule function in `cfa.link`: a term of the category codelists QSCAT, FTCAT and CCCAT to the codelist whose submission value is a CDISC synonym of the term followed by "TC". A term without such a codelist is not reported in Link_Check, as the rule matches names and does not resolve a reference. A rule function may now be used with a separator (one link per key). `examples/cookbook/16_instrument_items.rq`: the test codes of an instrument and their BCs. The llms.txt text in `cfa.catalog` names the recipe.
 
 **Content.** The links by rule, the vocabulary, the catalogue and llms.txt, and the link map rebuilt; the result of the recipe. Every link that was there before is still there; Link_Check has the same results. README and PLANNED.md state the instrument item as done.
+
+## Domain and Result Scale linked to their SDTM CT terms (2026-12-25)
+
+COSMoS and the SDTMIG write a domain, and COSMoS a result scale, as a name without its codelist. SDTM CT has a codelist for each: SDTM Domain Abbreviation (C66734) and Result Scale Response (C177910). The names equal its terms, so three links by rule follow them; from the term the published C-code goes on to NCIt.
+
+**Code.** In `schema/links.yaml`: "cosmos dataset specialization to domain", "sdtmig dataset to domain" (sign-in, local) and "cosmos hierarchy to result scale", with their rule functions in `cfa.link`. A COSMoS domain or result scale without a term is a result in Link_Check. For a link with both a rule function and a separator, Link_Check names only the values that did not resolve.
+
+**Content.** The links by rule, the vocabulary and link shapes, the catalogue and llms.txt, and the link map rebuilt. Every link that was there before is still there; Link_Check has the same results. README and PLANNED.md state the Result Scale link as done; the codelist reference in COSMoS's own model is still asked of CDISC (BCD-98).
+
+## The COSMoS descriptions name the pinned commit again (2026-12-25)
+
+`checks/00_Schema.ipynb` compares the source URL of every kept publisher description with the pin. The COSMoS pin had moved, and the URLs in `schema/cosmos.yaml` still named the older commit, so the notebook stopped there and its last checks (the tools on test fixtures) did not run.
+
+**Code.** The source URLs in `schema/cosmos.yaml` name the pinned commit. The texts are the same. The notebook runs to its end.
+
+**Content.** The vocabulary; the COSMoS Provenance files, views and the catalogue rebuilt, as they carry the hash of the schema. The COSMoS graphs are unchanged.

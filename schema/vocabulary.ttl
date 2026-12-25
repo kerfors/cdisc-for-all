@@ -169,18 +169,10 @@ def_cosmos_cdisc_biomedical_concepts_hierarchy_latest:dec_n
     rdfs:range xsd:string ;
 .
 
-def_cosmos_cdisc_biomedical_concepts_hierarchy_latest:result_scales
-    a rdf:Property ;
-    rdfs:label "result_scales" ;
-    rdfs:domain def_cosmos:cdisc_biomedical_concepts_hierarchy_latest ;
-    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
-    rdfs:range xsd:string ;
-.
-
 def_cosmos_cdisc_biomedical_concepts_latest:bc_categories
     a rdf:Property ;
     rdfs:label "bc_categories" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "Biomedical Concept category for the faciliation of API search and extract" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -191,7 +183,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:bc_categories
 def_cosmos_cdisc_biomedical_concepts_latest:code
     a rdf:Property ;
     rdfs:label "code" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "Synonym concept for the Biomedical Concept as defined in a code system" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -202,7 +194,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:code
 def_cosmos_cdisc_biomedical_concepts_latest:data_type
     a rdf:Property ;
     rdfs:label "data_type" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "Data Type for the Data Element Concept" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -213,7 +205,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:data_type
 def_cosmos_cdisc_biomedical_concepts_latest:dec_id
     a rdf:Property ;
     rdfs:label "dec_id" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "An identifier for a Data Element Concept (DEC) which will be assigned as the NCIt code if it exists or a placeholder identifier if the concept is not yet available in NCIt" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -224,7 +216,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:dec_id
 def_cosmos_cdisc_biomedical_concepts_latest:dec_label
     a rdf:Property ;
     rdfs:label "dec_label" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "NCI Preferred Name for the concept; provisional name will be used if concept is not available in NCIt" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -235,7 +227,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:dec_label
 def_cosmos_cdisc_biomedical_concepts_latest:definition
     a rdf:Property ;
     rdfs:label "definition" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "NCIt definition for the Biomedical Concept; provisional defintion if concept is not available in NCIt" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -246,7 +238,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:definition
 def_cosmos_cdisc_biomedical_concepts_latest:example_set
     a rdf:Property ;
     rdfs:label "example_set" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "Example values for the Data Element Concept" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -257,7 +249,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:example_set
 def_cosmos_cdisc_biomedical_concepts_latest:package_date
     a rdf:Property ;
     rdfs:label "package_date" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "Biomedical Concept package release date indicating when the BC package was published to production" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -268,7 +260,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:package_date
 def_cosmos_cdisc_biomedical_concepts_latest:result_scales
     a rdf:Property ;
     rdfs:label "result_scales" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "Scale of measurement for the Biomedical Concept result" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -279,7 +271,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:result_scales
 def_cosmos_cdisc_biomedical_concepts_latest:short_name
     a rdf:Property ;
     rdfs:label "short_name" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "NCI Preferred Name for the concept; provisional name will be used if concept is not available in NCIt" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -290,7 +282,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:short_name
 def_cosmos_cdisc_biomedical_concepts_latest:synonyms
     a rdf:Property ;
     rdfs:label "synonyms" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "Biomedical Concept synonym equivalent to BC short name for the facilitation of API search and extraction" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -301,7 +293,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:synonyms
 def_cosmos_cdisc_biomedical_concepts_latest:system
     a rdf:Property ;
     rdfs:label "system" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "Identifies the code system for the synonym concept. The URL of the code system should be used if it exists" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -312,7 +304,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:system
 def_cosmos_cdisc_biomedical_concepts_latest:system_name
     a rdf:Property ;
     rdfs:label "system_name" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "Human-readable name for the code system" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -323,7 +315,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:system_name
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:assigned_value
     a rdf:Property ;
     rdfs:label "assigned_value" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Submission value for assigned term in NCIt if it exists, or an assigned value which will be the default value" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -334,7 +326,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:assigned_value
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:codelist_submission_value
     a rdf:Property ;
     rdfs:label "codelist_submission_value" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "CDISC submission value for the codelist" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -345,7 +337,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:codelist_submission_value
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:comparator
     a rdf:Property ;
     rdfs:label "comparator" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Comparison operator for SDTM group variables included in VLM" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -356,7 +348,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:comparator
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:data_type
     a rdf:Property ;
     rdfs:label "data_type" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Variable data type" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -364,21 +356,10 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:data_type
     rdfs:seeAlso <https://www.cdisc.org/cosmos/sdtm_v1.0/dataType> ;
 .
 
-def_cosmos_cdisc_sdtm_dataset_specializations_latest:domain
-    a rdf:Property ;
-    rdfs:label "domain" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
-    rdfs:comment "Domain for the SDTM specialization group" ;
-    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
-    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
-    rdfs:range xsd:string ;
-    rdfs:seeAlso <https://www.cdisc.org/cosmos/sdtm_v1.0/domain> ;
-.
-
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:format
     a rdf:Property ;
     rdfs:label "format" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Variable display format" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -389,7 +370,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:format
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:length
     a rdf:Property ;
     rdfs:label "length" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Variable length" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -400,7 +381,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:length
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:linking_phrase
     a rdf:Property ;
     rdfs:label "linking_phrase" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Variable relationship descriptive linking phrase" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -411,7 +392,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:linking_phrase
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:mandatory_value
     a rdf:Property ;
     rdfs:label "mandatory_value" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Indicator that variable must be populated within the SDTM group" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -422,7 +403,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:mandatory_value
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:mandatory_variable
     a rdf:Property ;
     rdfs:label "mandatory_variable" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Indicator that variable must be present within the SDTM group" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -433,7 +414,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:mandatory_variable
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:nsv_flag
     a rdf:Property ;
     rdfs:label "nsv_flag" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Flag that indicates if the variable is a non-standard variable" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -444,7 +425,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:nsv_flag
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:origin_source
     a rdf:Property ;
     rdfs:label "origin_source" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Variable origin source (define-XML v21)" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -455,7 +436,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:origin_source
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:origin_type
     a rdf:Property ;
     rdfs:label "origin_type" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Variable origin type (define-XML v21)" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -466,7 +447,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:origin_type
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:package_date
     a rdf:Property ;
     rdfs:label "package_date" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Biomedical Concept package release date indicating when the BC package was published to production" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -477,7 +458,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:package_date
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:role
     a rdf:Property ;
     rdfs:label "role" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "SDTM variable role" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -488,7 +469,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:role
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:sdtmig_end_version
     a rdf:Property ;
     rdfs:label "sdtmig_end_version" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "The last SDTMIG version that is applicable to the BC dataset specialization" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -499,7 +480,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:sdtmig_end_version
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:sdtmig_start_version
     a rdf:Property ;
     rdfs:label "sdtmig_start_version" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "The earliest SDTMIG version applicable to the BC dataset specialization" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -510,7 +491,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:sdtmig_start_version
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:short_name
     a rdf:Property ;
     rdfs:label "short_name" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "SDTM group short name which provides a user friendly and intuitive name for the vlm_group_id" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -521,7 +502,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:short_name
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:significant_digits
     a rdf:Property ;
     rdfs:label "significant_digits" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Variable significant_digits" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -532,7 +513,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:significant_digits
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:subset_codelist
     a rdf:Property ;
     rdfs:label "subset_codelist" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Subset codelist short name" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -543,7 +524,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:subset_codelist
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:vlm_group_id
     a rdf:Property ;
     rdfs:label "vlm_group_id" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Identifier for SDTM Value Level Metadata group" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -554,7 +535,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:vlm_group_id
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:vlm_source
     a rdf:Property ;
     rdfs:label "vlm_source" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "SDTM VLM Source which categorizes VLM groups by topic variable" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -565,7 +546,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:vlm_source
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:vlm_target
     a rdf:Property ;
     rdfs:label "vlm_target" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Target variable for VLM" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -1139,14 +1120,6 @@ def_sdtmig_SDTMIG:Core
     rdfs:range xsd:string ;
 .
 
-def_sdtmig_SDTMIG:Dataset%20Name
-    a rdf:Property ;
-    rdfs:label "Dataset Name" ;
-    rdfs:domain def_sdtmig:SDTMIG ;
-    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/sdtmig> ;
-    rdfs:range xsd:string ;
-.
-
 def_sdtmig_SDTMIG:Described%20Value%20Domain%28s%29
     a rdf:Property ;
     rdfs:label "Described Value Domain(s)" ;
@@ -1379,6 +1352,32 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
     rdfs:range def_sdtm_ct:SDTM%20Terminology ;
     rdfs:seeAlso def_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29 ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_biomedical_concepts_hierarchy_latest#result_scales/sdtm-ct/SDTM%20Terminology>
+    a rdf:Property ;
+    rdfs:label "cosmos hierarchy to result scale" ;
+    dcterms:type "by rule" ;
+    rdfs:comment
+        "A BC hierarchy row to the SDTM CT term row of each value in its result_scales." ,
+        "Rule: Each value of result_scales (split at \";\"), in upper case, equals the CDISC Submission Value of a term of the codelist Result Scale Response (RSLSCLRS, C177910). COSMoS writes Nominal, SDTM CT writes NOMINAL." ;
+    rdfs:domain def_cosmos:cdisc_biomedical_concepts_hierarchy_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_sdtm_ct:SDTM%20Terminology ;
+    rdfs:seeAlso def_cosmos_cdisc_biomedical_concepts_hierarchy_latest:result_scales ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#domain/sdtm-ct/SDTM%20Terminology>
+    a rdf:Property ;
+    rdfs:label "cosmos dataset specialization to domain" ;
+    dcterms:type "by rule" ;
+    rdfs:comment
+        "A Dataset Specialization variable row to the SDTM CT term row of its domain." ,
+        "Rule: domain equals the CDISC Submission Value of a term of the codelist SDTM Domain Abbreviation (DOMAIN, C66734)." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_sdtm_ct:SDTM%20Terminology ;
+    rdfs:seeAlso def_cosmos_cdisc_sdtm_dataset_specializations_latest:domain ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/ASSESSES>
@@ -1962,6 +1961,20 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:seeAlso def_sdtm_model_SDTM:Variables%20Qualified ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/rule/sdtmig/SDTMIG#Dataset%20Name/sdtm-ct/SDTM%20Terminology>
+    a rdf:Property ;
+    rdfs:label "sdtmig dataset to domain" ;
+    dcterms:type "by rule" ;
+    rdfs:comment
+        "A row without this link is not reported: The rule matches names; it does not resolve a published reference. Dataset Name also holds SUPPQUAL, which is not a term of the codelist." ,
+        "An SDTMIG variable row to the SDTM CT term row of the domain its Dataset Name names." ,
+        "Rule: Dataset Name equals the CDISC Submission Value of a term of the codelist SDTM Domain Abbreviation (DOMAIN, C66734)." ;
+    rdfs:domain def_sdtmig:SDTMIG ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_sdtm_ct:SDTM%20Terminology ;
+    rdfs:seeAlso def_sdtmig_SDTMIG:Dataset%20Name ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/rule/sdtmig/SDTMIG#Variable%20Name/sdtm-model/SDTM>
     a rdf:Property ;
     rdfs:label "sdtmig variable to model variable" ;
@@ -2004,10 +2017,18 @@ def_cosmos_cdisc_biomedical_concepts_hierarchy_latest:parent_bc_id
     rdfs:range xsd:string ;
 .
 
+def_cosmos_cdisc_biomedical_concepts_hierarchy_latest:result_scales
+    a rdf:Property ;
+    rdfs:label "result_scales" ;
+    rdfs:domain def_cosmos:cdisc_biomedical_concepts_hierarchy_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
+    rdfs:range xsd:string ;
+.
+
 def_cosmos_cdisc_biomedical_concepts_latest:bc_id
     a rdf:Property ;
     rdfs:label "bc_id" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "A unique identifier for a Biomedical Concept which will be assigned as the NCIt code if it exists or a placeholder identifier if the concept is not yet available in NCIt" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -2018,7 +2039,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:bc_id
 def_cosmos_cdisc_biomedical_concepts_latest:ncit_code
     a rdf:Property ;
     rdfs:label "ncit_code" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "NCIt C-code for the Biomedical Concept" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -2029,7 +2050,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:ncit_code
 def_cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code
     a rdf:Property ;
     rdfs:label "ncit_dec_code" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "NCI C-code for the BC Data Element Concept" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -2040,7 +2061,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code
 def_cosmos_cdisc_biomedical_concepts_latest:parent_bc_id
     a rdf:Property ;
     rdfs:label "parent_bc_id" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml> ;
     rdfs:comment "C-code for the parent concept in the NCIt hiearchy; blank if concept is not available in NCIt" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -2051,7 +2072,7 @@ def_cosmos_cdisc_biomedical_concepts_latest:parent_bc_id
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:assigned_term
     a rdf:Property ;
     rdfs:label "assigned_term" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "C-code for assigned term in NCIt or left blank when CDISC terminology does not apply" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -2062,7 +2083,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:assigned_term
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:bc_id
     a rdf:Property ;
     rdfs:label "bc_id" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Biomedical Concept identifier foreign key" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -2073,7 +2094,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:bc_id
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:codelist
     a rdf:Property ;
     rdfs:label "codelist" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "C-code for a codelist in NCIt" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -2084,7 +2105,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:codelist
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:dec_id
     a rdf:Property ;
     rdfs:label "dec_id" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Biomedical Concept Data Element Concept identifier foreign key" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -2092,10 +2113,21 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:dec_id
     rdfs:seeAlso <https://www.cdisc.org/cosmos/sdtm_v1.0/dataElementConceptId> ;
 .
 
+def_cosmos_cdisc_sdtm_dataset_specializations_latest:domain
+    a rdf:Property ;
+    rdfs:label "domain" ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
+    rdfs:comment "Domain for the SDTM specialization group" ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://www.cdisc.org/cosmos/sdtm_v1.0/domain> ;
+.
+
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:object
     a rdf:Property ;
     rdfs:label "object" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Object in a variable relationship" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -2106,7 +2138,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:object
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:subject
     a rdf:Property ;
     rdfs:label "subject" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Subject in a variable relationship" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -2117,7 +2149,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:subject
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:value_list
     a rdf:Property ;
     rdfs:label "value_list" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "List of SDTM submission values used if subset codelist is not applicable" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -2197,6 +2229,14 @@ def_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:range xsd:string ;
 .
 
+def_sdtmig_SDTMIG:Dataset%20Name
+    a rdf:Property ;
+    rdfs:label "Dataset Name" ;
+    rdfs:domain def_sdtmig:SDTMIG ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/sdtmig> ;
+    rdfs:range xsd:string ;
+.
+
 def_sdtm_model_SDTM:Variable%20Name
     a rdf:Property ;
     rdfs:label "Variable Name" ;
@@ -2216,7 +2256,7 @@ def_sdtmig_SDTMIG:Variable%20Name
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:sdtm_variable
     a rdf:Property ;
     rdfs:label "sdtm_variable" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Variable included in the SDTM dataset specialization" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
@@ -2227,7 +2267,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:sdtm_variable
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term
     a rdf:Property ;
     rdfs:label "predicate_term" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
     rdfs:comment "Short variable relationship linking phrase for programming purposes" ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;

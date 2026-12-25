@@ -11,8 +11,8 @@
   "base/nci-code-cui-map/nci-code-cui-map.ttl": "bd4d613c82d9f2237c2f30af9bb26660e9f434d6428ecaf250cd84c8bd3a3859"
  },
  "schema": {
-  "schema/links.yaml": "d22c3c2b6c969291a8d0eb41384854c7476530b0d780c2fbe49e7cb2c4da6669",
-  "schema/shacl/links.shacl.ttl": "87535b6b902d96bceb5f51d47857892c2037f3d648861391278bdf23871c853f"
+  "schema/links.yaml": "62474727b673f3f5a80fde7f7719ccfc13cab8af9af8f798e595d4665a3de8eb",
+  "schema/shacl/links.shacl.ttl": "4a7ca47f7e4b0919762e26f6787d15c54182545b4d847d4ae22fe2f378631772"
  },
  "link_graphs": {
   "links": {
@@ -24,8 +24,8 @@
   "by-rule": {
    "file": "by-rule.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/graph/by-rule",
-   "triples": 53248,
-   "graph_sha256": "7733c585ab06abd552fe63dc414070eedfb22301a3f6d4a170c7d7d2b2d64bda"
+   "triples": 70538,
+   "graph_sha256": "9d4326afb6aec8045b1032345c48ec69656175aef2fdf233489c6d3d3dc1dedd"
   },
   "links-signin": {
    "file": "links-signin.ttl",
@@ -36,8 +36,8 @@
   "by-rule-signin": {
    "file": "by-rule-signin.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/graph/by-rule",
-   "triples": 17966,
-   "graph_sha256": "83da612f7398d9c3250bdf3d49d3f2797aa277153585b32f6d5d5cc03ac60359"
+   "triples": 19873,
+   "graph_sha256": "ce0c6dfd73bed1e5dcd33297c8d8d320f5ef30fa7e85d5547d8ef4ee45fab8fb"
   }
  },
  "sssom": {
