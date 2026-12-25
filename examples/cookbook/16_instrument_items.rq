@@ -1,0 +1,50 @@
+# 16. What are the test codes of an instrument, and which of them have a Biomedical Concept?
+#
+# An instrument is a term of the category codelist QSCAT (questionnaires), FTCAT (functional
+# tests) or CCCAT (clinical classifications). The result is every term of its test-code
+# codelist, with the BC that has the same NCIt concept, if COSMoS has one. What kind of item a
+# test code is (a question, a score) is not published, so it is not in the result.
+#
+# Parameter: the C-code of the instrument term, in the VALUES line. Example: C121005 (APACHE II).
+# Links followed: sdtm-ct instrument term to test codes (by rule: the codelist is named after the
+# CDISC synonym of the instrument); sdtm-ct term to codelist; sdtm-ct to NCIt; cosmos hierarchy
+# to NCIt.
+# Note: an empty result means that no test-code codelist has the instrument's name. The "/" in
+# the local name of the by-rule link is escaped with a backslash.
+
+PREFIX ct:    <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#>
+PREFIX ctl:   <https://kerfors.github.io/cdisc-for-all/link/sdtm-ct/SDTM%20Terminology#>
+PREFIX nci:   <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#>
+PREFIX ncil:  <https://kerfors.github.io/cdisc-for-all/link/ncit-flat/Thesaurus#>
+PREFIX bc:    <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#>
+PREFIX bcl:   <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_latest#>
+PREFIX bch:   <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#>
+PREFIX bchl:  <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_hierarchy_latest#>
+PREFIX ds:    <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#>
+PREFIX dsl:   <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_sdtm_dataset_specializations_latest#>
+PREFIX dsr:   <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#>
+PREFIX cui:   <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map/nci_code_cui_map#>
+PREFIX cuil:  <https://kerfors.github.io/cdisc-for-all/link/nci-code-cui-map/nci_code_cui_map#>
+PREFIX nsv:   <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#>
+PREFIX cbc:   <https://www.cdisc.org/cosmos/biomedical_concept_v1.0>
+PREFIX csdtm: <https://www.cdisc.org/cosmos/sdtm_v1.0/>
+
+PREFIX ctr:   <https://kerfors.github.io/cdisc-for-all/rule/sdtm-ct/SDTM%20Terminology#>
+
+SELECT ?instrument ?codelist ?test_code ?code ?name ?bc_id ?bc_short_name
+WHERE {
+    VALUES ?instrument_code { "C121005" }
+    ?i ct:Code ?instrument_code ;
+       ct:CDISC%20Submission%20Value ?instrument ;
+       ctr:CDISC%20Synonym%28s%29\/sdtm-ct\/SDTM%20Terminology ?cl .
+    ?cl ct:CDISC%20Submission%20Value ?codelist .
+    ?t ctl:Codelist%20Code ?cl ;
+       ct:CDISC%20Submission%20Value ?test_code ;
+       ct:Code ?code ;
+       ctl:Code ?concept .
+    OPTIONAL { ?t ct:NCI%20Preferred%20Term ?name }
+    OPTIONAL { ?b bchl:ncit_code ?concept ;
+                  bch:bc_id ?bc_id ;
+                  bch:bc_short_name ?bc_short_name }
+}
+ORDER BY ?test_code

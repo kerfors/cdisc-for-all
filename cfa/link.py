@@ -108,8 +108,6 @@ def load_links(path):
         if func is not None:
             if kind != 'by rule' or func not in RULE_FUNCTIONS:
                 raise ValueError(f'{name}: rule_function {func!r} is not a rule function (by rule only)')
-            if sep is not None:
-                raise ValueError(f'{name}: a rule_function takes no separator')
         elif len(cols) != len(target):
             raise ValueError(f'{name}: columns and target differ in length')
         if (requires or unless or match_empty or targets != 'one' or ends_with or target_sep
@@ -212,10 +210,13 @@ def make_links(g, spec, made=None, matched=None):
         if any((s, URIRef(u), None) in made for u in spec['unless_iris']):
             continue
         if func is not None:
-            keys = [k for k in func(vals) if k in index][:1]
+            keys = [k for k in func(vals) if k in index]
+            if spec['separator'] is None:
+                keys = keys[:1]
             if matched is not None and keys:
-                for t in index[keys[0]]:
-                    matched[(s, t)] = (vals, keys[0])
+                for k in keys:
+                    for t in index[k]:
+                        matched[(s, t)] = (vals, k)
         elif any(v == '' and c not in spec['match_empty'] for c, v in zip(spec['columns'], vals)):
             continue
         elif spec['separator'] is not None:
@@ -547,10 +548,25 @@ def _model_name_fragment(g):
     return keys
 
 
+INSTRUMENT_CODELISTS = ('C100129', 'C115304', 'C118971')  # QSCAT, FTCAT, CCCAT
+
+
+def _instrument_test_codes(g):
+    """The CDISC Submission Value of the test-code codelist of an instrument term: a CDISC synonym
+    of the term followed by "TC"."""
+    def keys(vals):
+        codelist, synonyms = vals
+        if codelist not in INSTRUMENT_CODELISTS:
+            return []
+        return [(x + 'TC',) for x in _tokens(synonyms, ';')]
+    return keys
+
+
 RULE_FUNCTIONS = {
     'sdtmig-model-variable': _sdtmig_model_variable,
     'cosmos-model-variable': _cosmos_model_variable,
     'cosmos-nsv': _cosmos_nsv,
     'cd-short-version': _cd_short_version,
     'model-name-fragment': _model_name_fragment,
+    'instrument-test-codes': _instrument_test_codes,
 }

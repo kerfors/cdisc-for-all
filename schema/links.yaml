@@ -336,6 +336,25 @@ slots:
       names: '["ASSESSES", "CLASSIFIES", "DECODES", "DESCRIBES", "GROUPS", "GROUPS_BY", "IDENTIFIES", "IDENTIFIES_OBSERVATION", "IDENTIFIES_PRODUCT_IN", "IDENTIFIES_TUMOR_IN", "INDICATES", "IS_ATTRIBUTE_FOR", "IS_DECODED_BY", "IS_DERIVED_FROM", "IS_EPOCH_OF", "IS_GROUPED_BY", "IS_INDICATOR_FOR", "IS_ORIGINAL_TEXT_FOR", "IS_POSITION_FOR", "IS_REASON_FOR", "IS_RESULT_OF", "IS_SPECIMEN_TESTED_IN", "IS_SUBJECT_STATE_FOR", "IS_TIMING_FOR", "IS_UNIT_FOR", "PERFORMED", "PERFORMS", "QUALIFIES", "SPECIFIES", "IS_VALUE_OF", "IS_REFERENCE_TERMINOLOGY_FOR", "IS_REFERENCE_VALUE_FOR", "IS_DEVICE_FOR"]'
       named_by_rule: "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row."
 
+  # --- Instruments (questionnaires, functional tests, clinical classifications)
+
+  "sdtm-ct instrument term to test codes":
+    description: A term row of codelist QSCAT, FTCAT or CCCAT to the codelist row of the test codes named after its CDISC synonym.
+    slot_uri: https://kerfors.github.io/cdisc-for-all/rule/sdtm-ct/SDTM%20Terminology#CDISC%20Synonym%28s%29/sdtm-ct/SDTM%20Terminology
+    domain: "SDTM Terminology"
+    range: "SDTM Terminology"
+    multivalued: true
+    annotations:
+      link: by rule
+      columns: '["Codelist Code", "CDISC Synonym(s)"]'
+      target: '["CDISC Submission Value"]'
+      target_empty: '["Codelist Code"]'
+      separator: ";"
+      rule_function: instrument-test-codes
+      rule: "Only for a term of codelist QSCAT (C100129), FTCAT (C115304) or CCCAT (C118971). A CDISC synonym of the term (CDISC Synonym(s) split at \";\") followed by \"TC\" equals the CDISC Submission Value of a codelist row."
+      unmatched: not reported
+      unmatched_rule: "The rule matches names; it does not resolve a published reference. A term without a codelist of that name has no test codes in SDTM CT under this naming."
+
   # --- SDTMIG Appendix D, variable-naming fragments (sign-in; Kerstin, 2026-11-28)
 
   "sdtmig CD variable to variable without CD":
