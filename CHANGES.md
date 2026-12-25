@@ -562,3 +562,7 @@ The NSV Registry refers to an SDTM CT codelist and to the variable that a non-st
 **Code.** Three links by rule in `schema/links.yaml`, with rule functions in `cfa.link`: "nsv to codelist", "nsv qualified variable to nsv", and, where that gives no link, "nsv qualified variable to model variable" (sign-in, local). The registry comes first because it has its own rows for names such as HLGT, for another class than the Model has them.
 
 **Content.** The links by rule, Link_Check, the vocabulary and link shapes, the catalogue and llms.txt, the link map and the Link_Check page rebuilt. Every link that was there before is still there. Link_Check also lists the codelist references without a C-code and the qualified names with more than one registry row. The README says which of the links to the registry depend on the sign-in sources.
+
+## The README says what is linked, and what stays as text (2026-12-25)
+
+"Fully linked" was too strong. Some published cells refer to something and have no link, and a few rules that match names do not report a name without a match. The README now says how each kind of reference is treated, and lists what stays as text, with the reason. No code and no content changed.

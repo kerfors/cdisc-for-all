@@ -1,12 +1,12 @@
 # cdisc-for-all
 
-CDISC and NCIt content as published, fully linked, as RDF graphs — for AI and for humans.
+CDISC and NCIt content as published, linked, as RDF graphs — for AI and for humans.
 
 **Not a CDISC or NCI product**, and not a normative CDISC artifact: an independent project that reads what CDISC and NCI EVS publish. The content stays under the terms of its publishers ([Content and licences](#content-and-licences)).
 
 The CDISC standards and the NCI Thesaurus are published as separate files, in different formats, linked by codes and names. This repository reads them as they are, keeps every published value unchanged, and makes the links between them explicit and checkable. Nothing of ours is added: no classification, no interpretation, no counts.
 
-Fully linked wherever the published content resolves; every place it does not is listed in Link_Check. Within the scope below; links to and from the sign-in sources (SDTMIG, SDTMIG Appendix D, SDTM Model) are built locally, not published.
+Every published key from one table to another is a link where it resolves, and is listed in Link_Check where it does not. A reference that a source gives only as a name is a link where a stated rule finds its row; a name without a row is listed in Link_Check too, unless the rule states why it is not. What is not linked is under [What stays as text](#what-stays-as-text). Within the scope below; links to and from the sign-in sources (SDTMIG, SDTMIG Appendix D, SDTM Model) are built locally, not published.
 
 **Status (2026-12-13):** the base graphs of all eight sources are built (SDTMIG, SDTMIG Appendix D and SDTM Model locally only); the linked layer has the published-key links, the links by rule (the general-name ones also as an SSSOM mapping set, with one neutral predicate), the COSMoS model graph and Link_Check. Links are named by their ends and their key or rule, not by a meaning (see [The rules](#the-rules)). `examples/` has the test concept pages of 18 tests (lab tests, Weight, and tests from the IS, EG, RE, MB and GF domains), the link map, the Link_Check page, the SPARQL cookbook and review queries, a getting-started notebook, and `mcp/` a server for AI assistants. Changes are logged in [CHANGES.md](CHANGES.md); planned items are under [Planned](#planned), two of them in detail in [PLANNED.md](PLANNED.md).
 
@@ -70,6 +70,16 @@ Every pin is in [`Reference_Versions.json`](Reference_Versions.json): version, f
 **Scope.** SDTM CT is carried in full: every codelist row and every term row of the file. NCIt is not carried in full: it is carried for the concepts of the SDTM CT codelists and terms, the COSMoS concepts and the SDTM Model variable concepts, with all their ancestors. COSMoS is carried as its latest export only (the `_latest` files of `export/`), not the archived packages.
 
 **What depends on the sign-in sources.** Three published files are shaped by the SDTMIG or SDTM Model graphs: the scope of `ncit-flat.ttl` (it includes the SDTM Model variable concepts); the links by rule from COSMoS to the NSV Registry in `by-rule.ttl` (made only where a row has no SDTMIG or SDTM Model link); and, through those links, which results `link-check.ttl` (and its view `Link_Check.xlsx`) lists for them. Without a cdisc.org sign-in these files cannot be rebuilt exactly; the published files are as built, with their inputs and hashes in Provenance.
+
+## What stays as text
+
+Every published value is in the base graphs, also when nothing links from it. The main cells that refer to something and have no link:
+
+- **No table here to link to.** LOINC codes (COSMoS `code`, and the assigned values of LBLOINC), and names of external dictionaries and standards, such as MedDRA and ISO 8601. COSMoS `subset_codelist` names a subset that the export has no table for; its values are in `value_list`, which is linked.
+- **No codelist published.** COSMoS `data_type` of a Data Element Concept (see [PLANNED.md](PLANNED.md)).
+- **Written as running text.** `Limited to Domain(s)` and `Used in Domain(s)` of the NSV Registry, such as "QS (Questionnaires)", and the instrument names in COSMoS `bc_categories` (an instrument is reached by its codes, see the [cookbook](examples/cookbook/README.md)).
+- **The same fact is already linked by code.** `concept in subset` of NCIt names the codelists of a term; SDTM CT gives them as codes. It also names subsets outside the scope.
+- **About submission, not used here.** COSMoS `origin_type` and `origin_source`.
 
 ## Identifiers
 
