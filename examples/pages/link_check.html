@@ -11,13 +11,14 @@ p.rule { font-size: 0.9em; color: #444; } .muted { color: #666; }
 h3 { font-size: 1em; margin: 1.5em 0 0.2em; } p.where { font-size: 0.9em; margin: 0.2em 0; }
 </style></head><body>
 <h1>Link_Check</h1>
-<p>Every place where a stated link does not resolve, as published in <code>linked/link-check.ttl</code> (a SHACL validation report): 385 results. A result reports what was looked for and not found; it states no cause and repairs nothing. Per link the results are grouped by Value; a row is named by its key (its IRI after the table). Links that start from or end at a sign-in source are not shown.</p>
+<p>Every place where a stated link does not resolve, as published in <code>linked/link-check.ttl</code> (a SHACL validation report): 389 results. A result reports what was looked for and not found; it states no cause and repairs nothing. Per link the results are grouped by Value; a row is named by its key (its IRI after the table). Links that start from or end at a sign-in source are not shown.</p>
 <table><tr><th>Link</th><th>Kind</th><th>Result</th><th class="n">Rows</th><th class="n">Values</th></tr>
 <tr><td><a href="#cosmos dataset specialization to codelist">cosmos dataset specialization to codelist</a></td><td>published key</td><td>no link</td><td class="n">2</td><td class="n">2</td></tr>
 <tr><td><a href="#cosmos dataset specialization to assigned term">cosmos dataset specialization to assigned term</a></td><td>published key</td><td>no link</td><td class="n">55</td><td class="n">27</td></tr>
 <tr><td><a href="#cosmos dataset specialization to biomedical concept">cosmos dataset specialization to biomedical concept</a></td><td>published key</td><td>target bc_short_name ends in [RETIRED]</td><td class="n">60</td><td class="n">12</td></tr>
 <tr><td><a href="#cosmos dataset specialization to data element concept">cosmos dataset specialization to data element concept</a></td><td>published key</td><td>no link</td><td class="n">60</td><td class="n">5</td></tr>
 <tr><td><a href="#cosmos biomedical concept to NCIt">cosmos biomedical concept to NCIt</a></td><td>published key</td><td>no link</td><td class="n">45</td><td class="n">4</td></tr>
+<tr><td><a href="#cosmos hierarchy to NCIt">cosmos hierarchy to NCIt</a></td><td>published key</td><td>no link</td><td class="n">4</td><td class="n">4</td></tr>
 <tr><td><a href="#cosmos dataset specialization to nsv">cosmos dataset specialization to nsv</a></td><td>by rule</td><td>more target rows than keys</td><td class="n">2</td><td class="n">2</td></tr>
 <tr><td><a href="#cosmos dataset specialization to nsv">cosmos dataset specialization to nsv</a></td><td>by rule</td><td>no link</td><td class="n">88</td><td class="n">25</td></tr>
 <tr><td><a href="#cosmos value list to term">cosmos value list to term</a></td><td>by rule</td><td>no link</td><td class="n">5</td><td class="n">4</td></tr>
@@ -374,6 +375,30 @@ h3 { font-size: 1em; margin: 1.5em 0 0.2em; } p.where { font-size: 0.9em; margin
 <p class="where">No row of Thesaurus (26.09d) has code "C229124".</p>
 <table><tr><th>Result</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
 <tr><td>no link</td><td>2026-11-02</td><td>C229124 (8): <span title="Number of Sentinel Lymph Nodes Positive">C171435</span>, <span title="Number of Sentinel Lymph Nodes Positive">C25185</span>, <span title="Number of Sentinel Lymph Nodes Positive">C25372</span>, <span title="Number of Sentinel Lymph Nodes Positive">C51824</span>, <span title="Number of Sentinel Lymph Nodes Positive">C70713</span>, <span title="Number of Sentinel Lymph Nodes Positive">C70714</span>, <span title="Number of Sentinel Lymph Nodes Positive">C70856</span>, <span title="Number of Sentinel Lymph Nodes Positive">C82515</span></td></tr>
+</table>
+<h2 id="cosmos hierarchy to NCIt">cosmos hierarchy to NCIt <span class="muted">(published key, 4)</span></h2>
+<p>A BC hierarchy row to the NCIt concept of its ncit_code.</p>
+<p class="rule">From cdisc_biomedical_concepts_hierarchy_latest [ncit_code] to Thesaurus [code].</p>
+<p>Grouped by Value: 4 values. Under each: the rows of Thesaurus (26.09d) that have the Value as code, then one line per result, with the rows that give the Value.</p>
+<h3 id="cosmos hierarchy to NCIt:C229123">C229123 <span class="muted">(1)</span></h3>
+<p class="where">No row of Thesaurus (26.09d) has code "C229123".</p>
+<table><tr><th>Result</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C229123</td></tr>
+</table>
+<h3 id="cosmos hierarchy to NCIt:C229124">C229124 <span class="muted">(1)</span></h3>
+<p class="where">No row of Thesaurus (26.09d) has code "C229124".</p>
+<table><tr><th>Result</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C229124</td></tr>
+</table>
+<h3 id="cosmos hierarchy to NCIt:C229125">C229125 <span class="muted">(1)</span></h3>
+<p class="where">No row of Thesaurus (26.09d) has code "C229125".</p>
+<table><tr><th>Result</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C229125</td></tr>
+</table>
+<h3 id="cosmos hierarchy to NCIt:C229427">C229427 <span class="muted">(1)</span></h3>
+<p class="where">No row of Thesaurus (26.09d) has code "C229427".</p>
+<table><tr><th>Result</th><th>Rows (key after the table, by its first part)</th></tr>
+<tr><td>no link</td><td>C229427</td></tr>
 </table>
 <h2 id="cosmos dataset specialization to nsv">cosmos dataset specialization to nsv <span class="muted">(by rule, 90)</span></h2>
 <p>A Dataset Specialization variable row that has no link to an SDTMIG or an SDTM Model variable row, to the NSV Registry rows of its name without the domain prefix, or of its name as it is if it does not start with the domain.</p>

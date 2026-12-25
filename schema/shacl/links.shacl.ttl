@@ -7,6 +7,13 @@ PREFIX sh: <http://www.w3.org/ns/shacl#>
     sh:target <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20NCIt-target> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20hierarchy>
+    a sh:NodeShape ;
+    sh:severity sh:Info ;
+    sh:sparql <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20hierarchy-sparql> ;
+    sh:target <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20hierarchy-target> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20parent>
     a sh:NodeShape ;
     sh:severity sh:Info ;
@@ -82,6 +89,13 @@ PREFIX sh: <http://www.w3.org/ns/shacl#>
     sh:severity sh:Info ;
     sh:sparql <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20sdtmig%20variable-sparql> ;
     sh:target <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20sdtmig%20variable-target> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20NCIt>
+    a sh:NodeShape ;
+    sh:severity sh:Info ;
+    sh:sparql <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20NCIt-sparql> ;
+    sh:target <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20NCIt-target> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20parent>
@@ -207,6 +221,17 @@ PREFIX sh: <http://www.w3.org/ns/shacl#>
     sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/cosmos#cdisc_biomedical_concepts_latest> . ?this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#ncit_code> ?value . FILTER NOT EXISTS { ?this <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_latest#ncit_code> ?t } }" ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20hierarchy-sparql>
+    a sh:SPARQLConstraint ;
+    sh:message "cosmos biomedical concept to hierarchy: no published key link for the value" ;
+    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#bc_id> ?value . FILTER NOT EXISTS { $this <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_latest#bc_id> ?t } }" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20hierarchy-target>
+    a sh:SPARQLTarget ;
+    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/cosmos#cdisc_biomedical_concepts_latest> . ?this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#bc_id> ?value . FILTER NOT EXISTS { ?this <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_latest#bc_id> ?t } }" ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20biomedical%20concept%20to%20parent-sparql>
     a sh:SPARQLConstraint ;
     sh:message "cosmos biomedical concept to parent: no published key link for the value" ;
@@ -326,6 +351,17 @@ PREFIX sh: <http://www.w3.org/ns/shacl#>
 <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20sdtmig%20variable-target>
     a sh:SPARQLTarget ;
     sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/cosmos#cdisc_sdtm_dataset_specializations_latest> . ?this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable> ?value . FILTER NOT EXISTS { ?this <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable/sdtmig/SDTMIG> ?t } }" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20NCIt-sparql>
+    a sh:SPARQLConstraint ;
+    sh:message "cosmos hierarchy to NCIt: no published key link for the value" ;
+    sh:select "SELECT $this ?value WHERE { $this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#ncit_code> ?value . FILTER NOT EXISTS { $this <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_hierarchy_latest#ncit_code> ?t } }" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20NCIt-target>
+    a sh:SPARQLTarget ;
+    sh:select "SELECT ?this ?value WHERE { ?this a <https://kerfors.github.io/cdisc-for-all/def/cosmos#cdisc_biomedical_concepts_hierarchy_latest> . ?this <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#ncit_code> ?value . FILTER NOT EXISTS { ?this <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_hierarchy_latest#ncit_code> ?t } }" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20parent-sparql>

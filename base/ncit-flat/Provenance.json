@@ -48,7 +48,7 @@
   "rule": "The concepts of the SDTM CT rows in scope (sdtm-ct graph, column Code, codelist and term rows), the COSMoS Biomedical Concepts (cosmos graph, column ncit_code of cdisc_biomedical_concepts_latest), the COSMoS data element concepts (column ncit_dec_code of the same table) and the SDTM v2.0 Model variable C-codes (sdtm-model graph, column Variable C-Code), with all their ancestors by the column parents (codes separated by \"|\"). A concept of the scope without a row in this file is listed, not an error; a parent without a row stops the reader.",
   "graphs_read": {
    "sdtm-ct": "6604bb2877c03cacfb11d9d3e9b48e73919564bc6dcdf187c8020b532404813c",
-   "cosmos": "6596a48f9eda7249b6a6e5467178ac2ef7d0c3f6e11532b89e08efed367b9582",
+   "cosmos": "7a2f3d8a81b219a61d6e4e98d468c8ff527660b3cff0fe399f5c5a66b8b86613",
    "sdtm-model": "9ab685c419ab17ed9d4be0a3af972b5a2c8abb3015ec292c7915a55478984fd9"
   },
   "without_row": {

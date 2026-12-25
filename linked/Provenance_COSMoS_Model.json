@@ -2,15 +2,15 @@
  "layer": "linked",
  "graph": "https://kerfors.github.io/cdisc-for-all/graph/cosmos-model",
  "inputs": {
-  "base/cosmos/cosmos.ttl": "c6d021ee20935c65a9a956feccd1ccf92aea6494763224490346619b7216cb6c"
+  "base/cosmos/cosmos.ttl": "b630886959e5e8ed46ec9ccdb1834943939f7f7edb56e79c3d9032bf1be75ded"
  },
  "rule_documents": {
-  "https://github.com/cdisc-org/COSMoS/blob/153668c560a9f85d9a2f1a2ec72584ebfa06c2b5/model/cosmos_bc_model.yaml": "77e4d4ea525de369b3051e2277974327cd2d3797b76a95f85a7c6f566b319eee",
-  "https://github.com/cdisc-org/COSMoS/blob/153668c560a9f85d9a2f1a2ec72584ebfa06c2b5/model/cosmos_sdtm_model.yaml": "0f845febaf952e29d1dc62a0165962e92439b8125b1769bc3bfae8ef933235cc"
+  "https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_bc_model.yaml": "77e4d4ea525de369b3051e2277974327cd2d3797b76a95f85a7c6f566b319eee",
+  "https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml": "0f845febaf952e29d1dc62a0165962e92439b8125b1769bc3bfae8ef933235cc"
  },
  "schema": {
   "schema/cosmos_model.yaml": "fa353dabe84a68ff57244903571496fe4027ba8f438219ac72f1baf29c05c28f",
-  "schema/cosmos.yaml": "cb7ee96855e6a72914a244b3c4f7f870528176ebbb51565aad29cd33cf6a5933"
+  "schema/cosmos.yaml": "4fe09ceb4a374439a5f0bf266129e456456e4f1377ddd85667f1598f05988ed4"
  },
  "file": "cosmos-model.ttl",
  "triples": 414551,

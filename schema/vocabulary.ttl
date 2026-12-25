@@ -188,17 +188,6 @@ def_cosmos_cdisc_biomedical_concepts_latest:bc_categories
     rdfs:seeAlso <https://www.cdisc.org/cosmos/biomedical_concept_v1.0categories> ;
 .
 
-def_cosmos_cdisc_biomedical_concepts_latest:bc_id
-    a rdf:Property ;
-    rdfs:label "bc_id" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
-    rdfs:comment "A unique identifier for a Biomedical Concept which will be assigned as the NCIt code if it exists or a placeholder identifier if the concept is not yet available in NCIt" ;
-    rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
-    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
-    rdfs:range xsd:string ;
-    rdfs:seeAlso <https://www.cdisc.org/cosmos/biomedical_concept_v1.0conceptId> ;
-.
-
 def_cosmos_cdisc_biomedical_concepts_latest:code
     a rdf:Property ;
     rdfs:label "code" ;
@@ -483,17 +472,6 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:package_date
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
     rdfs:range xsd:string ;
     rdfs:seeAlso <https://www.cdisc.org/cosmos/sdtm_v1.0/packageDate> ;
-.
-
-def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term
-    a rdf:Property ;
-    rdfs:label "predicate_term" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
-    rdfs:comment "Short variable relationship linking phrase for programming purposes" ;
-    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
-    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
-    rdfs:range xsd:string ;
-    rdfs:seeAlso <https://www.cdisc.org/cosmos/sdtm_v1.0/predicateTerm> ;
 .
 
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:role
@@ -1235,6 +1213,17 @@ def_sdtmig_SDTMIG:Version
     rdfs:range xsd:string ;
 .
 
+link_cosmos_cdisc_biomedical_concepts_hierarchy_latest:ncit_code
+    a rdf:Property ;
+    rdfs:label "cosmos hierarchy to NCIt" ;
+    dcterms:type "published key" ;
+    rdfs:comment "A BC hierarchy row to the NCIt concept of its ncit_code." ;
+    rdfs:domain def_cosmos:cdisc_biomedical_concepts_hierarchy_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_ncit_flat:Thesaurus ;
+    rdfs:seeAlso def_cosmos_cdisc_biomedical_concepts_hierarchy_latest:ncit_code ;
+.
+
 link_cosmos_cdisc_biomedical_concepts_hierarchy_latest:parent_bc_id
     a rdf:Property ;
     rdfs:label "cosmos hierarchy to parent" ;
@@ -1244,6 +1233,17 @@ link_cosmos_cdisc_biomedical_concepts_hierarchy_latest:parent_bc_id
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
     rdfs:range def_cosmos:cdisc_biomedical_concepts_hierarchy_latest ;
     rdfs:seeAlso def_cosmos_cdisc_biomedical_concepts_hierarchy_latest:parent_bc_id ;
+.
+
+link_cosmos_cdisc_biomedical_concepts_latest:bc_id
+    a rdf:Property ;
+    rdfs:label "cosmos biomedical concept to hierarchy" ;
+    dcterms:type "published key" ;
+    rdfs:comment "A BC row to the row of its BC in the BC hierarchy table (one row per BC)." ;
+    rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_biomedical_concepts_hierarchy_latest ;
+    rdfs:seeAlso def_cosmos_cdisc_biomedical_concepts_latest:bc_id ;
 .
 
 link_cosmos_cdisc_biomedical_concepts_latest:ncit_code
@@ -1391,18 +1391,466 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:seeAlso def_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29 ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest>
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/ASSESSES>
     a rdf:Property ;
-    rdfs:label "cosmos relationship object" ;
+    rdfs:label "ASSESSES" ;
     dcterms:type "by rule" ;
-    rdfs:comment
-        "A Dataset Specialization variable row to the variable row named in its object, in the same Dataset Specialization." ,
-        "A row without this link whose object begins with other two characters than its subject (another domain) is reported with its own result; the target row would be in a Dataset Specialization of another domain, which the row does not name." ,
-        "Rule: object equals the sdtm_variable of a row with the same domain and vlm_group_id." ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
     rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
     rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
-    rdfs:seeAlso def_cosmos_cdisc_sdtm_dataset_specializations_latest:object ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#ASSESSES> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/CLASSIFIES>
+    a rdf:Property ;
+    rdfs:label "CLASSIFIES" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#CLASSIFIES> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/DECODES>
+    a rdf:Property ;
+    rdfs:label "DECODES" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#DECODES> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/DESCRIBES>
+    a rdf:Property ;
+    rdfs:label "DESCRIBES" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#DESCRIBES> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/GROUPS>
+    a rdf:Property ;
+    rdfs:label "GROUPS" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#GROUPS> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/GROUPS_BY>
+    a rdf:Property ;
+    rdfs:label "GROUPS_BY" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#GROUPS_BY> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IDENTIFIES>
+    a rdf:Property ;
+    rdfs:label "IDENTIFIES" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IDENTIFIES> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IDENTIFIES_OBSERVATION>
+    a rdf:Property ;
+    rdfs:label "IDENTIFIES_OBSERVATION" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IDENTIFIES_OBSERVATION> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IDENTIFIES_PRODUCT_IN>
+    a rdf:Property ;
+    rdfs:label "IDENTIFIES_PRODUCT_IN" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IDENTIFIES_PRODUCT_IN> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IDENTIFIES_TUMOR_IN>
+    a rdf:Property ;
+    rdfs:label "IDENTIFIES_TUMOR_IN" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IDENTIFIES_TUMOR_IN> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/INDICATES>
+    a rdf:Property ;
+    rdfs:label "INDICATES" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#INDICATES> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_ATTRIBUTE_FOR>
+    a rdf:Property ;
+    rdfs:label "IS_ATTRIBUTE_FOR" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_ATTRIBUTE_FOR> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_DECODED_BY>
+    a rdf:Property ;
+    rdfs:label "IS_DECODED_BY" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_DECODED_BY> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_DERIVED_FROM>
+    a rdf:Property ;
+    rdfs:label "IS_DERIVED_FROM" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_DERIVED_FROM> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_DEVICE_FOR>
+    a rdf:Property ;
+    rdfs:label "IS_DEVICE_FOR" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_DEVICE_FOR> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_EPOCH_OF>
+    a rdf:Property ;
+    rdfs:label "IS_EPOCH_OF" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_EPOCH_OF> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_GROUPED_BY>
+    a rdf:Property ;
+    rdfs:label "IS_GROUPED_BY" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_GROUPED_BY> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_INDICATOR_FOR>
+    a rdf:Property ;
+    rdfs:label "IS_INDICATOR_FOR" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_INDICATOR_FOR> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_ORIGINAL_TEXT_FOR>
+    a rdf:Property ;
+    rdfs:label "IS_ORIGINAL_TEXT_FOR" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_ORIGINAL_TEXT_FOR> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_POSITION_FOR>
+    a rdf:Property ;
+    rdfs:label "IS_POSITION_FOR" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_POSITION_FOR> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_REASON_FOR>
+    a rdf:Property ;
+    rdfs:label "IS_REASON_FOR" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_REASON_FOR> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_REFERENCE_TERMINOLOGY_FOR>
+    a rdf:Property ;
+    rdfs:label "IS_REFERENCE_TERMINOLOGY_FOR" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_REFERENCE_TERMINOLOGY_FOR> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_REFERENCE_VALUE_FOR>
+    a rdf:Property ;
+    rdfs:label "IS_REFERENCE_VALUE_FOR" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_REFERENCE_VALUE_FOR> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_RESULT_OF>
+    a rdf:Property ;
+    rdfs:label "IS_RESULT_OF" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_RESULT_OF> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_SPECIMEN_TESTED_IN>
+    a rdf:Property ;
+    rdfs:label "IS_SPECIMEN_TESTED_IN" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_SPECIMEN_TESTED_IN> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_SUBJECT_STATE_FOR>
+    a rdf:Property ;
+    rdfs:label "IS_SUBJECT_STATE_FOR" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_SUBJECT_STATE_FOR> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_TIMING_FOR>
+    a rdf:Property ;
+    rdfs:label "IS_TIMING_FOR" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_TIMING_FOR> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_UNIT_FOR>
+    a rdf:Property ;
+    rdfs:label "IS_UNIT_FOR" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_UNIT_FOR> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_VALUE_OF>
+    a rdf:Property ;
+    rdfs:label "IS_VALUE_OF" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#IS_VALUE_OF> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/PERFORMED>
+    a rdf:Property ;
+    rdfs:label "PERFORMED" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#PERFORMED> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/PERFORMS>
+    a rdf:Property ;
+    rdfs:label "PERFORMS" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#PERFORMS> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/QUALIFIES>
+    a rdf:Property ;
+    rdfs:label "QUALIFIES" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#QUALIFIES> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/SPECIFIES>
+    a rdf:Property ;
+    rdfs:label "SPECIFIES" ;
+    dcterms:type "by rule" ;
+    rdfs:comment "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso
+        def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term ,
+        <https://www.cdisc.org/cosmos/sdtm_v1.0/PredicateTermEnum#SPECIFIES> ;
+    rdfs:subPropertyOf <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable/nsv-registry/Approved%20NSVs-alpha>
@@ -1536,12 +1984,31 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:seeAlso def_sdtmig_SDTMIG:Variable%20Name ;
 .
 
+def_cosmos_cdisc_biomedical_concepts_hierarchy_latest:ncit_code
+    a rdf:Property ;
+    rdfs:label "ncit_code" ;
+    rdfs:domain def_cosmos:cdisc_biomedical_concepts_hierarchy_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
+    rdfs:range xsd:string ;
+.
+
 def_cosmos_cdisc_biomedical_concepts_hierarchy_latest:parent_bc_id
     a rdf:Property ;
     rdfs:label "parent_bc_id" ;
     rdfs:domain def_cosmos:cdisc_biomedical_concepts_hierarchy_latest ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
     rdfs:range xsd:string ;
+.
+
+def_cosmos_cdisc_biomedical_concepts_latest:bc_id
+    a rdf:Property ;
+    rdfs:label "bc_id" ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_bc_model.yaml> ;
+    rdfs:comment "A unique identifier for a Biomedical Concept which will be assigned as the NCIt code if it exists or a placeholder identifier if the concept is not yet available in NCIt" ;
+    rdfs:domain def_cosmos:cdisc_biomedical_concepts_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://www.cdisc.org/cosmos/biomedical_concept_v1.0conceptId> ;
 .
 
 def_cosmos_cdisc_biomedical_concepts_latest:ncit_code
@@ -1741,4 +2208,29 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:sdtm_variable
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
     rdfs:range xsd:string ;
     rdfs:seeAlso <https://www.cdisc.org/cosmos/sdtm_v1.0/name> ;
+.
+
+def_cosmos_cdisc_sdtm_dataset_specializations_latest:predicate_term
+    a rdf:Property ;
+    rdfs:label "predicate_term" ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/41fdf29f50cfb6e233861bbcbc8e3b339dcea3b4/model/cosmos_sdtm_model.yaml> ;
+    rdfs:comment "Short variable relationship linking phrase for programming purposes" ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://www.cdisc.org/cosmos/sdtm_v1.0/predicateTerm> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest>
+    a rdf:Property ;
+    rdfs:label "cosmos relationship object" ;
+    dcterms:type "by rule" ;
+    rdfs:comment
+        "A Dataset Specialization variable row to the variable row named in its object, in the same Dataset Specialization." ,
+        "A row without this link whose object begins with other two characters than its subject (another domain) is reported with its own result; the target row would be in a Dataset Specialization of another domain, which the row does not name." ,
+        "Rule: object equals the sdtm_variable of a row with the same domain and vlm_group_id." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso def_cosmos_cdisc_sdtm_dataset_specializations_latest:object ;
 .

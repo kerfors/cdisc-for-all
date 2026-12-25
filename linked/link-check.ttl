@@ -318,6 +318,10 @@ check:link-check
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRCMLDOS> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRTRTINT> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20dataset%20specialization%20to%20nsv/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADTHERAPHYBREASTCANCER/PRTRTINT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20hierarchy%20to%20NCIt/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229123> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20hierarchy%20to%20NCIt/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229124> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20hierarchy%20to%20NCIt/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20hierarchy%20to%20NCIt/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229427> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/BESTRESP/RSLNKGRP> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP/RSLNKGRP> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/OVRLRESP_LUGANO/RSLNKGRP> ,
@@ -4759,6 +4763,62 @@ check:link-check
     sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
     sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20dataset%20specialization%20to%20nsv> ;
     sh:value "PRTRTINT" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20hierarchy%20to%20NCIt/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229123>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229123> ;
+    sh:resultMessage
+        "No row of Thesaurus has code \"C229123\"." ,
+        "cosmos hierarchy to NCIt: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#ncit_code> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20NCIt-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20NCIt> ;
+    sh:value "C229123" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20hierarchy%20to%20NCIt/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229124>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229124> ;
+    sh:resultMessage
+        "No row of Thesaurus has code \"C229124\"." ,
+        "cosmos hierarchy to NCIt: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#ncit_code> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20NCIt-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20NCIt> ;
+    sh:value "C229124" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20hierarchy%20to%20NCIt/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    sh:resultMessage
+        "No row of Thesaurus has code \"C229125\"." ,
+        "cosmos hierarchy to NCIt: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#ncit_code> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20NCIt-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20NCIt> ;
+    sh:value "C229125" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20hierarchy%20to%20NCIt/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229427>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229427> ;
+    sh:resultMessage
+        "No row of Thesaurus has code \"C229427\"." ,
+        "cosmos hierarchy to NCIt: no published key link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#ncit_code> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20NCIt-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20hierarchy%20to%20NCIt> ;
+    sh:value "C229427" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/check/cosmos%20relationship%20object-other-domain/cosmos/cdisc_sdtm_dataset_specializations_latest/RS/BESTRESP/RSLNKGRP>

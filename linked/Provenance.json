@@ -2,7 +2,7 @@
  "layer": "linked",
  "inputs": {
   "base/nsv-registry/nsv-registry.ttl": "9f2d99fa6af2fe9c8d2c1f03d4565cf12ed6428f0a902329b806a17f8386a5f0",
-  "base/cosmos/cosmos.ttl": "c6d021ee20935c65a9a956feccd1ccf92aea6494763224490346619b7216cb6c",
+  "base/cosmos/cosmos.ttl": "b630886959e5e8ed46ec9ccdb1834943939f7f7edb56e79c3d9032bf1be75ded",
   "base/sdtmig/sdtmig.ttl": "5bf04b0be7632bf7facb05c1fda2d7bbf912671f5697deee9efe05beb7fdfc85",
   "base/sdtmig-fragments/sdtmig-fragments.ttl": "bfff090c32096a4eb4a1c59c6132536cec50b77acc90944e6061b23806649048",
   "base/sdtm-model/sdtm-model.ttl": "2581f22c21e5e770f3499c0d6109de4b0a2b2e3e1ac4b752591ccb0d8483585f",
@@ -11,21 +11,21 @@
   "base/nci-code-cui-map/nci-code-cui-map.ttl": "bd4d613c82d9f2237c2f30af9bb26660e9f434d6428ecaf250cd84c8bd3a3859"
  },
  "schema": {
-  "schema/links.yaml": "54afeea3d681218f99ffa894556767fd4e74e9ec9967a7c09fafafd6d10ba868",
-  "schema/shacl/links.shacl.ttl": "3aa11b7f52b9a359a5003684d82f4810f45ffd512224618637738c6d923e6b6a"
+  "schema/links.yaml": "06376bccd3b236b56db9d8bb1b6435c8550e3b9dfabc031b918caff7ec8fac8c",
+  "schema/shacl/links.shacl.ttl": "87535b6b902d96bceb5f51d47857892c2037f3d648861391278bdf23871c853f"
  },
  "link_graphs": {
   "links": {
    "file": "links.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/graph/links",
-   "triples": 219066,
-   "graph_sha256": "c0454d28546c524ef113f9bdee389dd629c45e282744dca3b1da25f75e114225"
+   "triples": 227785,
+   "graph_sha256": "177222fa2b8774bc8d79bc9c44c1787a23ffc0cc6e1dae2507dc021c757b3ebb"
   },
   "by-rule": {
    "file": "by-rule.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/graph/by-rule",
-   "triples": 37749,
-   "graph_sha256": "50e2dd8854445abd8b3379b7d01bcb7b83fceffc3990b08a3c55e5403bc734e8"
+   "triples": 52886,
+   "graph_sha256": "020cf452626d6e6bd11df7fdfe2183c6a5803aac3e33bb471ff91c69a0ea5161"
   },
   "links-signin": {
    "file": "links-signin.ttl",
@@ -56,9 +56,9 @@
   "link-check": {
    "file": "link-check.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/check/link-check",
-   "results": 385,
-   "triples": 4237,
-   "graph_sha256": "93faa952f63f9387e7819b4cfd7906c605346e5ad4ad6e08c9192b0600d7d174"
+   "results": 389,
+   "triples": 4281,
+   "graph_sha256": "e4a533e3f30760f6b53cd83d44404ce6117c0c7c97284dee469a7d818301f2fc"
   },
   "link-check-signin": {
    "file": "link-check-signin.ttl",
@@ -69,7 +69,7 @@
   }
  },
  "graph_sha256_method": "SHA-256 of the canonical N-Triples (RDFC-1.0; no blank nodes)",
- "link_check_text_sha256": "0faf32851cd49295c5e4984acd00b62abd3e7564411025384b974de077bf26d9",
+ "link_check_text_sha256": "89afb24706f03ac9de9ddc4f52d080dad9d121373c9d7c3409197c42c52f8e05",
  "link_check_signin_text_sha256": "3ef05a0bd0b47cdc892d309f519fb19a53e8b7d4ea42fcd02f91cabf6f70f2c9",
  "text_sha256_method": "SHA-256 (UTF-8) of the JSON array [header, row, ...], each an array of strings (empty cell \"\"), rows sorted by the key columns in code point order, json.dumps(ensure_ascii=False, separators=(\",\", \":\")).",
  "tools": {

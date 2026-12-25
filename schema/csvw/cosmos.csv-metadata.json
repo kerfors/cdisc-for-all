@@ -124,6 +124,11 @@
       "propertyUrl": "https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#bc_id"
      },
      {
+      "titles": "ncit_code",
+      "name": "ncit_code",
+      "propertyUrl": "https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#ncit_code"
+     },
+     {
       "titles": "bc_short_name_id",
       "name": "bc_short_name_id",
       "propertyUrl": "https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#bc_short_name_id"

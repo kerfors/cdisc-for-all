@@ -37,7 +37,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "ff93f61b1e3475dc64d1be24f509fdcdc72cf2cddb895b8199ef8a69b7827b18"^^xsd:hexBinary ;
+            spdx:checksumValue "9bb66ad821f5cfa8a5805e76cf6b1ccea3af4c474072c71bee976441253fba85"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/cosmos/cdisc_biomedical_concepts_hierarchy_latest.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -49,7 +49,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "440425f234028d1f2d506f5a2d892c782dbaab365fb63be46a5cea10647f6e0b"^^xsd:hexBinary ;
+            spdx:checksumValue "f704097df156306bc5e4b6023f79166a4796aaa7f24892681cb18b502f79f5ea"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/cosmos/cdisc_biomedical_concepts_latest.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -61,7 +61,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "df601fa6039afdfa653658ea27d5354ac6cf1ea84a3a2eaf9d0c58c4081b1d87"^^xsd:hexBinary ;
+            spdx:checksumValue "6f4819d8bb9503cb255166b0abc83f481145d930cd30484e9aa3670730479916"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/cosmos/cdisc_sdtm_dataset_specializations_latest.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -73,7 +73,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "c6d021ee20935c65a9a956feccd1ccf92aea6494763224490346619b7216cb6c"^^xsd:hexBinary ;
+            spdx:checksumValue "b630886959e5e8ed46ec9ccdb1834943939f7f7edb56e79c3d9032bf1be75ded"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/cosmos/cosmos.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -109,7 +109,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "22c3a7f6633e79df8f0336d56ffbe4efce2e01a41410c71e43c242b5b02abe16"^^xsd:hexBinary ;
+            spdx:checksumValue "6b1aec63c91d0ab548f7a43c23b52c0a81b0b7de1d9d1bb29ba361acbe03f010"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/base/ncit-flat/Thesaurus.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -181,7 +181,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "c4739e94b84f71348098814904e507750559e22a7e2272824614171401f4cd2a"^^xsd:hexBinary ;
+            spdx:checksumValue "a50439268ea55a85a161e23efb11d5a67b72f1598d6b7635874b0dfeb79bf7bf"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/Link_Check.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -205,7 +205,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "667c49277083b4d0c40c90e05c4d0186219b1b6760dd9654a780c5854ed5658e"^^xsd:hexBinary ;
+            spdx:checksumValue "6ab182fbf30e8d8617e1997f671d5416794353724353d0c5f20539d2feeac2a9"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/by-rule.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -229,7 +229,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "aaa5c304c5c7cb9de3e25f1b66c94a5da808b734d2efe7c641228d04abddd2cb"^^xsd:hexBinary ;
+            spdx:checksumValue "3647f1171df81cb57f6abffaf6aa99c58c992ac1bd326d221abf40ab5385a7e1"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/link-check.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -241,7 +241,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "4ed46354c40590720662248badb105177610177382d6cb66e906d8aa3213a306"^^xsd:hexBinary ;
+            spdx:checksumValue "a15306f0afffead8ba894c3f7b3ecbfaa4cecfa4f8a06638cb307560a4b48199"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/links.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -253,7 +253,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "a4b47c50e3549ccb11265344efc721f30fa1fa6fee3b319a7c00cd3d3e4dc459"^^xsd:hexBinary ;
+            spdx:checksumValue "9b2ddd75925ead1d01042f22c002058b0882ec9428cac9ce7592b3661b0d1f7f"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/schema/vocabulary.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -266,6 +266,16 @@ cat:catalog
     dcterms:type "published key" ;
     void:linkPredicate <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_latest#ncit_code> ;
     void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/ncit-flat> ;
+    void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/cosmos> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_biomedical_concept_to_hierarchy>
+    a void:Linkset ;
+    dcterms:description "A BC row to the row of its BC in the BC hierarchy table (one row per BC)." ;
+    dcterms:title "cosmos biomedical concept to hierarchy" ;
+    dcterms:type "published key" ;
+    void:linkPredicate <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_latest#bc_id> ;
+    void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/cosmos> ;
     void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/cosmos> ;
 .
 
@@ -364,6 +374,16 @@ cat:catalog
     rdfs:comment "Rule: domain equals the SDTMIG Dataset Name and sdtm_variable equals the SDTMIG Variable Name." ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_hierarchy_to_NCIt>
+    a void:Linkset ;
+    dcterms:description "A BC hierarchy row to the NCIt concept of its ncit_code." ;
+    dcterms:title "cosmos hierarchy to NCIt" ;
+    dcterms:type "published key" ;
+    void:linkPredicate <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_hierarchy_latest#ncit_code> ;
+    void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/ncit-flat> ;
+    void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/cosmos> ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_hierarchy_to_parent>
     a void:Linkset ;
     dcterms:description "A BC hierarchy row to the hierarchy row of its parent BC." ;
@@ -379,10 +399,46 @@ cat:catalog
     dcterms:description "A Dataset Specialization variable row to the variable row named in its object, in the same Dataset Specialization." ;
     dcterms:title "cosmos relationship object" ;
     dcterms:type "by rule" ;
-    void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+    void:linkPredicate
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#object/cosmos/cdisc_sdtm_dataset_specializations_latest> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/ASSESSES> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/CLASSIFIES> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/DECODES> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/DESCRIBES> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/GROUPS> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/GROUPS_BY> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IDENTIFIES> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IDENTIFIES_OBSERVATION> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IDENTIFIES_PRODUCT_IN> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IDENTIFIES_TUMOR_IN> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/INDICATES> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_ATTRIBUTE_FOR> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_DECODED_BY> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_DERIVED_FROM> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_DEVICE_FOR> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_EPOCH_OF> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_GROUPED_BY> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_INDICATOR_FOR> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_ORIGINAL_TEXT_FOR> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_POSITION_FOR> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_REASON_FOR> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_REFERENCE_TERMINOLOGY_FOR> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_REFERENCE_VALUE_FOR> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_RESULT_OF> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_SPECIMEN_TESTED_IN> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_SUBJECT_STATE_FOR> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_TIMING_FOR> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_UNIT_FOR> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/IS_VALUE_OF> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/PERFORMED> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/PERFORMS> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/QUALIFIES> ,
+        <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#predicate_term/SPECIFIES> ;
     void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/cosmos> ;
     void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/cosmos> ;
-    rdfs:comment "Rule: object equals the sdtm_variable of a row with the same domain and vlm_group_id." ;
+    rdfs:comment
+        "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row." ,
+        "Rule: object equals the sdtm_variable of a row with the same domain and vlm_group_id." ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_relationship_subject>
@@ -543,7 +599,7 @@ cat:sssom
     dcterms:license <https://opensource.org/licenses/MIT> ;
     dcterms:title "Link_Check: every reference in the published content that does not resolve, and every link to a row that carries a marker its source publishes, such as COSMoS \"[RETIRED]\"" ;
     void:dataDump <https://kerfors.github.io/cdisc-for-all/linked/link-check.ttl> ;
-    void:triples 4237 ;
+    void:triples 4281 ;
     rdfs:comment "The results of the links that start from or end at a row of a sign-in source are in link-check-signin.ttl and its view Link_Check-signin.xlsx, built locally and not published." ;
     dcat:distribution
         <https://kerfors.github.io/cdisc-for-all/catalog#file/linked/Link_Check.xlsx> ,
@@ -569,7 +625,7 @@ cat:sssom
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-model_variables_qualified> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_CD_variable_to_variable_without_CD> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_variable_to_model_variable> ;
-    void:triples 37749 ;
+    void:triples 52886 ;
     rdfs:comment "The links to and from the sign-in sources are in a -signin file, built locally and not published." ;
     dcat:distribution <https://kerfors.github.io/cdisc-for-all/catalog#file/linked/by-rule.ttl> ;
 .
@@ -594,12 +650,14 @@ cat:sssom
     void:dataDump <https://kerfors.github.io/cdisc-for-all/linked/links.ttl> ;
     void:subset
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_biomedical_concept_to_NCIt> ,
+        <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_biomedical_concept_to_hierarchy> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_biomedical_concept_to_parent> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_data_element_concept_to_NCIt> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_dataset_specialization_to_assigned_term> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_dataset_specialization_to_biomedical_concept> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_dataset_specialization_to_codelist> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_dataset_specialization_to_data_element_concept> ,
+        <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_hierarchy_to_NCIt> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_hierarchy_to_parent> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/nci_code-cui_map_to_NCIt> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/ncit_concept_to_parent> ,
@@ -607,7 +665,7 @@ cat:sssom
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-ct_to_NCIt> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-model_variable_to_NCIt> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_variable_to_codelist> ;
-    void:triples 219066 ;
+    void:triples 227785 ;
     rdfs:comment "The links to and from the sign-in sources are in a -signin file, built locally and not published." ;
     dcat:distribution <https://kerfors.github.io/cdisc-for-all/catalog#file/linked/links.ttl> ;
 .
@@ -678,6 +736,22 @@ cat:sssom
     dcat:version "3.4" ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/graph/sdtm-ct>
+    a
+        void:Dataset ,
+        dcat:Dataset ;
+    dcterms:publisher "CDISC, distributed by NCI EVS" ;
+    dcterms:rights "The terms of CDISC and NCI EVS." ;
+    dcterms:source <https://evs.nci.nih.gov/ftp1/CDISC/SDTM/SDTM%20Terminology.txt> ;
+    dcterms:title "SDTM Controlled Terminology (base graph)" ;
+    void:dataDump <https://kerfors.github.io/cdisc-for-all/base/sdtm-ct/sdtm-ct.ttl> ;
+    void:triples 372833 ;
+    dcat:distribution
+        <https://kerfors.github.io/cdisc-for-all/catalog#file/base/sdtm-ct/SDTM_Terminology.xlsx> ,
+        <https://kerfors.github.io/cdisc-for-all/catalog#file/base/sdtm-ct/sdtm-ct.ttl> ;
+    dcat:version "2026-09-25" ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/graph/ncit-flat>
     a
         void:Dataset ,
@@ -693,22 +767,6 @@ cat:sssom
         <https://kerfors.github.io/cdisc-for-all/catalog#file/base/ncit-flat/Thesaurus.xlsx> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#file/base/ncit-flat/ncit-flat.ttl> ;
     dcat:version "26.09d" ;
-.
-
-<https://kerfors.github.io/cdisc-for-all/graph/sdtm-ct>
-    a
-        void:Dataset ,
-        dcat:Dataset ;
-    dcterms:publisher "CDISC, distributed by NCI EVS" ;
-    dcterms:rights "The terms of CDISC and NCI EVS." ;
-    dcterms:source <https://evs.nci.nih.gov/ftp1/CDISC/SDTM/SDTM%20Terminology.txt> ;
-    dcterms:title "SDTM Controlled Terminology (base graph)" ;
-    void:dataDump <https://kerfors.github.io/cdisc-for-all/base/sdtm-ct/sdtm-ct.ttl> ;
-    void:triples 372833 ;
-    dcat:distribution
-        <https://kerfors.github.io/cdisc-for-all/catalog#file/base/sdtm-ct/SDTM_Terminology.xlsx> ,
-        <https://kerfors.github.io/cdisc-for-all/catalog#file/base/sdtm-ct/sdtm-ct.ttl> ;
-    dcat:version "2026-09-25" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/graph/sdtm-model>
@@ -732,7 +790,7 @@ cat:sssom
     dcterms:source <https://github.com/cdisc-org/COSMoS> ;
     dcterms:title "COSMoS Biomedical Concepts and SDTM Dataset Specializations (public export) (base graph)" ;
     void:dataDump <https://kerfors.github.io/cdisc-for-all/base/cosmos/cosmos.ttl> ;
-    void:triples 478659 ;
+    void:triples 480246 ;
     dcat:distribution
         <https://kerfors.github.io/cdisc-for-all/catalog#file/base/cosmos/cdisc_biomedical_concepts_hierarchy_latest.xlsx> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#file/base/cosmos/cdisc_biomedical_concepts_latest.xlsx> ,
