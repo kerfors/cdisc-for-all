@@ -965,16 +965,6 @@ def_sdtm_ct_SDTM_Terminology:CDISC%20Submission%20Value
     rdfs:range xsd:string ;
 .
 
-def_sdtm_ct_SDTM_Terminology:CDISC%20Synonym%28s%29
-    a rdf:Property ;
-    rdfs:label "CDISC Synonym(s)" ;
-    dcterms:source <https://evs.nci.nih.gov/ftp1/CDISC/SDTM/SDTM%20Terminology.xls> ;
-    rdfs:comment "This identifies the applicable synonyms for the CDISC Submission Value in Column E. These terms should not be submitted, but are included for collection and mapping purposes.**NOTE - this is especially important in instances where a Test name or Parameter Test name contains a corresponding Test Code or Parameter Test Code." ;
-    rdfs:domain def_sdtm_ct:SDTM%20Terminology ;
-    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct> ;
-    rdfs:range xsd:string ;
-.
-
 def_sdtm_ct_SDTM_Terminology:Codelist%20Extensible%20%28Yes%2FNo%29
     a rdf:Property ;
     rdfs:label "Codelist Extensible (Yes/No)" ;
@@ -1918,6 +1908,20 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:seeAlso def_cosmos_cdisc_sdtm_dataset_specializations_latest:value_list ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/rule/sdtm-ct/SDTM%20Terminology#CDISC%20Synonym%28s%29/sdtm-ct/SDTM%20Terminology>
+    a rdf:Property ;
+    rdfs:label "sdtm-ct instrument term to test codes" ;
+    dcterms:type "by rule" ;
+    rdfs:comment
+        "A row without this link is not reported: The rule matches names; it does not resolve a published reference. A term without a codelist of that name has no test codes in SDTM CT under this naming." ,
+        "A term row of codelist QSCAT, FTCAT or CCCAT to the codelist row of the test codes named after its CDISC synonym." ,
+        "Rule: Only for a term of codelist QSCAT (C100129), FTCAT (C115304) or CCCAT (C118971). A CDISC synonym of the term (CDISC Synonym(s) split at \";\") followed by \"TC\" equals the CDISC Submission Value of a codelist row." ;
+    rdfs:domain def_sdtm_ct:SDTM%20Terminology ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_sdtm_ct:SDTM%20Terminology ;
+    rdfs:seeAlso def_sdtm_ct_SDTM_Terminology:CDISC%20Synonym%28s%29 ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/rule/sdtm-model/SDTM#Variable%20Name/sdtm-model/SDTM>
     a rdf:Property ;
     rdfs:label "sdtm-model CD variable to variable without CD" ;
@@ -2136,6 +2140,16 @@ def_ncit_flat_Thesaurus:parents
     rdfs:comment "The \"parents\" field contains the codes of the superconcept(s). For root concepts without \"parents\", this field is empty." ;
     rdfs:domain def_ncit_flat:Thesaurus ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/ncit-flat> ;
+    rdfs:range xsd:string ;
+.
+
+def_sdtm_ct_SDTM_Terminology:CDISC%20Synonym%28s%29
+    a rdf:Property ;
+    rdfs:label "CDISC Synonym(s)" ;
+    dcterms:source <https://evs.nci.nih.gov/ftp1/CDISC/SDTM/SDTM%20Terminology.xls> ;
+    rdfs:comment "This identifies the applicable synonyms for the CDISC Submission Value in Column E. These terms should not be submitted, but are included for collection and mapping purposes.**NOTE - this is especially important in instances where a Test name or Parameter Test name contains a corresponding Test Code or Parameter Test Code." ;
+    rdfs:domain def_sdtm_ct:SDTM%20Terminology ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct> ;
     rdfs:range xsd:string ;
 .
 

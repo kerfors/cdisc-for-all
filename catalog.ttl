@@ -181,7 +181,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "a50439268ea55a85a161e23efb11d5a67b72f1598d6b7635874b0dfeb79bf7bf"^^xsd:hexBinary ;
+            spdx:checksumValue "88591a10a88536cdb37ac275acd1ca9bd451e8385a8a7f47d5f901b7228f1900"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/Link_Check.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -205,7 +205,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "6ab182fbf30e8d8617e1997f671d5416794353724353d0c5f20539d2feeac2a9"^^xsd:hexBinary ;
+            spdx:checksumValue "e2c15707e599c6df61eaf1fa8d134678c3cd0cb003c8f6b5fef935b00bf576fe"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/by-rule.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -253,7 +253,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "9b2ddd75925ead1d01042f22c002058b0882ec9428cac9ce7592b3661b0d1f7f"^^xsd:hexBinary ;
+            spdx:checksumValue "1d652715740a113094da16bc10adf9090bc54f999f9b7cf84466b1854ae8b621"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/schema/vocabulary.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -483,6 +483,17 @@ cat:catalog
     void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/ncit-flat> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-ct_instrument_term_to_test_codes>
+    a void:Linkset ;
+    dcterms:description "A term row of codelist QSCAT, FTCAT or CCCAT to the codelist row of the test codes named after its CDISC synonym." ;
+    dcterms:title "sdtm-ct instrument term to test codes" ;
+    dcterms:type "by rule" ;
+    void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/sdtm-ct/SDTM%20Terminology#CDISC%20Synonym%28s%29/sdtm-ct/SDTM%20Terminology> ;
+    void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/sdtm-ct> ;
+    void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/sdtm-ct> ;
+    rdfs:comment "Rule: Only for a term of codelist QSCAT (C100129), FTCAT (C115304) or CCCAT (C118971). A CDISC synonym of the term (CDISC Synonym(s) split at \";\") followed by \"TC\" equals the CDISC Submission Value of a codelist row." ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-ct_term_to_codelist>
     a void:Linkset ;
     dcterms:description "A term row of SDTM CT to the codelist row of its codelist." ;
@@ -620,12 +631,13 @@ cat:sssom
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_relationship_object> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_relationship_subject> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_value_list_to_term> ,
+        <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-ct_instrument_term_to_test_codes> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-model_CD_variable_to_variable_without_CD> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-model_variable_name_as_fragment> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtm-model_variables_qualified> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_CD_variable_to_variable_without_CD> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_variable_to_model_variable> ;
-    void:triples 52886 ;
+    void:triples 53248 ;
     rdfs:comment "The links to and from the sign-in sources are in a -signin file, built locally and not published." ;
     dcat:distribution <https://kerfors.github.io/cdisc-for-all/catalog#file/linked/by-rule.ttl> ;
 .
@@ -736,22 +748,6 @@ cat:sssom
     dcat:version "3.4" ;
 .
 
-<https://kerfors.github.io/cdisc-for-all/graph/sdtm-ct>
-    a
-        void:Dataset ,
-        dcat:Dataset ;
-    dcterms:publisher "CDISC, distributed by NCI EVS" ;
-    dcterms:rights "The terms of CDISC and NCI EVS." ;
-    dcterms:source <https://evs.nci.nih.gov/ftp1/CDISC/SDTM/SDTM%20Terminology.txt> ;
-    dcterms:title "SDTM Controlled Terminology (base graph)" ;
-    void:dataDump <https://kerfors.github.io/cdisc-for-all/base/sdtm-ct/sdtm-ct.ttl> ;
-    void:triples 372833 ;
-    dcat:distribution
-        <https://kerfors.github.io/cdisc-for-all/catalog#file/base/sdtm-ct/SDTM_Terminology.xlsx> ,
-        <https://kerfors.github.io/cdisc-for-all/catalog#file/base/sdtm-ct/sdtm-ct.ttl> ;
-    dcat:version "2026-09-25" ;
-.
-
 <https://kerfors.github.io/cdisc-for-all/graph/ncit-flat>
     a
         void:Dataset ,
@@ -778,6 +774,22 @@ cat:sssom
     dcterms:rights "cdisc.org sign-in: the graph, its view and its links are built locally and not published." ;
     dcterms:title "SDTM v2.0 variable table (base graph)" ;
     dcat:version "2.0" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/graph/sdtm-ct>
+    a
+        void:Dataset ,
+        dcat:Dataset ;
+    dcterms:publisher "CDISC, distributed by NCI EVS" ;
+    dcterms:rights "The terms of CDISC and NCI EVS." ;
+    dcterms:source <https://evs.nci.nih.gov/ftp1/CDISC/SDTM/SDTM%20Terminology.txt> ;
+    dcterms:title "SDTM Controlled Terminology (base graph)" ;
+    void:dataDump <https://kerfors.github.io/cdisc-for-all/base/sdtm-ct/sdtm-ct.ttl> ;
+    void:triples 372833 ;
+    dcat:distribution
+        <https://kerfors.github.io/cdisc-for-all/catalog#file/base/sdtm-ct/SDTM_Terminology.xlsx> ,
+        <https://kerfors.github.io/cdisc-for-all/catalog#file/base/sdtm-ct/sdtm-ct.ttl> ;
+    dcat:version "2026-09-25" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/graph/cosmos>

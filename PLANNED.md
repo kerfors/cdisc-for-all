@@ -59,5 +59,5 @@ Which questionnaire, functional test or clinical classification an item belongs 
 **Possible next steps**
 
 1. Done 2026-12-15: SDTM CT is carried in full, and the NCIt scope followed (the concepts of the SDTM CT rows with their ancestors).
-2. A link by rule from the instrument term to its test-code codelist, with that rule stated. Each test code term's membership then follows from its published Codelist Code.
+2. Done 2026-12-25: a link by rule from the instrument term to its test-code codelist, with that rule stated. Each test code term's membership then follows from its published Codelist Code, and the item's BC from the NCIt code they share (cookbook recipe 16). The names in `bc_categories` are not used: tested against the same content, they reach fewer item BCs than the codes do. A published key would replace the rule.
 3. Membership only. The kind of item is not published, so it is not added (see BCD-91).

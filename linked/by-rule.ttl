@@ -3,6 +3,7 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_object_cosmos: <htt
 PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_sdtm_variable_nsv-registry: <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable/nsv-registry/>
 PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_subject_cosmos: <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#subject/cosmos/>
 PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct: <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#value_list/sdtm-ct/>
+PREFIX rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct: <https://kerfors.github.io/cdisc-for-all/rule/sdtm-ct/SDTM%20Terminology#CDISC%20Synonym%28s%29/sdtm-ct/>
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/AE/AE/AEENRF>
     rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:SDTM%20Terminology
@@ -1261,6 +1262,1454 @@ PREFIX rule_cosmos_cdisc_sdtm_dataset_specializations_latest_value_list_sdtm-ct:
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66728/C25629> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66728/C38008> ,
         <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C66728/C53279> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C100759>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100162> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C100760>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100164> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C100764>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100158> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C100765>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100168> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C100766>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100154> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C100769>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100140> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C100771>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100152> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C100772>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100144> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C100774>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100166> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C100775>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100174> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C100776>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100156> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C100777>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100160> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C100779>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100176> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C102115>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C101813> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C102117>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C101817> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C102120>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C101823> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C102121>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C101884> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C102122>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C101826> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C102123>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C101828> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C103516>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C103461> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C103517>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C103463> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C103518>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C103465> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C103519>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C103467> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C103520>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C103469> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C103521>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C103471> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C103522>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C103473> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C103523>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C103475> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C103524>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C103477> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C103525>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C103479> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C103526>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C103481> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C103527>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C103483> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C103528>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C103485> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C103530>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C103489> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C103850>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C166184> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C105164>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C105132> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C105165>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C105130> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C105166>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C105140> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C105167>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C105134> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C105168>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C105136> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C106621>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C113850> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C106695>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C106659> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C106696>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C106661> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C106697>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C106663> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C106698>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C106665> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C106699>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C106667> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C106700>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C106669> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C106888>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C106651> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C106889>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C106653> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C106890>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C106671> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C111377>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C111336> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C111378>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C111338> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C111379>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C111340> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C111380>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C111342> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C111384>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C111350> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C112518>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C112435> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C112521>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C112441> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C112523>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C112445> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C112524>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C112447> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C112525>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C112449> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C112526>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C112451> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C112527>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C112453> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C112528>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C112455> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C113446>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C183547> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C113872>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C113846> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C113873>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C113848> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C113874>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C113852> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C113875>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C113854> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C113876>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C113856> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C113877>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C113858> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C113878>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C113860> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C113879>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C113862> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C115797>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C115404> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C115798>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C115406> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C115799>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C115408> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C117995>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C117987> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C117996>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C117989> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C118498>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138223> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C119097>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C119060> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C119098>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C119062> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C119099>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C119064> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C119100>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C119066> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C119101>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C119068> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C119102>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C119070> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C119103>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C119072> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C121002>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C120979> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C121003>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C120981> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C121853>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C147542> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C122694>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C219729> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C123285>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C166186> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C123386>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C157727> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C123666>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C123653> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C125719>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C228409> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C125757>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C125741> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C125758>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C125743> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C125759>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C125745> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C125760>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C125747> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C125761>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C125749> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C127367>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C127350> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C127368>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C127352> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C127369>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C127354> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C127370>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C127356> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C127371>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C127358> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C127372>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C127360> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C129105>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C129088> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C129106>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C129090> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C129107>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C129092> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C129108>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C129094> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C129109>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C129096> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C129110>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C129098> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C130311>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130253> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C130312>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130255> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C130313>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130257> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C130314>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130259> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C130315>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130261> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C130316>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130263> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C130317>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130265> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C130318>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130267> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C130319>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130269> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C130320>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130271> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C130321>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130273> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C130322>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130275> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C130323>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130277> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C130324>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130279> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C130325>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130281> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C132532>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C132519> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C132533>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C132521> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C132534>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C132523> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C132535>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C132525> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C135735>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C135680> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C135736>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C135682> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C135739>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C135688> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C135740>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C135690> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C135741>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C135692> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C135742>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C135694> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C135743>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C135696> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C135744>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C135698> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C135745>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C135700> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138333>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138215> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138336>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138221> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138338>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138225> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138339>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138227> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138340>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138229> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138341>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138231> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138342>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138233> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138343>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138235> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138344>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138237> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138345>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138239> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138346>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138241> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138347>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138243> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138348>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138245> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138349>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138247> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138350>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138249> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138351>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138251> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138352>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138253> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138353>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138255> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138354>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138257> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138355>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138259> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C138356>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138261> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C141690>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C141665> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C141691>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C141667> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C141692>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C141669> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C141693>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C141671> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C141694>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C141673> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C147583>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C147540> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C147585>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C147544> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C147586>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C147546> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C147587>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C147548> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C147588>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C147550> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C150912>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C150774> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C150913>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C150776> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C150914>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C150778> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C150915>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C150780> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C150916>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C150782> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C150917>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C150784> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C150918>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C150786> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C150919>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C150788> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C150920>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C150790> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C150921>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C150792> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C155325>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C154451> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C155326>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C154453> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C155327>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C154455> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C155328>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C154457> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C161653>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C161617> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C161654>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C161619> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C161655>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C161621> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C163811>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C163385> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C163812>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C163387> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C163813>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C163389> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C163814>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C163391> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C163815>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C163393> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C163816>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C163395> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C163817>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C163397> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C168555>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C172400> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C170644>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C170525> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C174062>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C177708> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C174063>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C177706> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C174064>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C177712> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C174065>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C177710> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C174066>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C177716> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C174067>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C177714> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C174068>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C177720> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C174069>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C177718> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C174070>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C174052> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C176059>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C176049> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C179973>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C179938> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C179974>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C179940> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C179975>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C179942> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C183575>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C183549> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C183576>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C183551> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C183577>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C219717> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C183582>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C219727> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C183587>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C219725> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C183588>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C219733> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C183589>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C219735> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C183592>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C219715> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C183594>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C219731> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C183595>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C219721> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C183596>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C219713> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C185761>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C185740> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C185762>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C185742> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C187511>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C187454> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C191043>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C190940> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C193324>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C193274> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C193325>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C193276> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C199517>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C199493> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C199518>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C199495> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C199519>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C199497> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C200920>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C200915> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C202501>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C202142> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C202502>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C202144> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C202503>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C202146> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C204317>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C204220> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C204318>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C204222> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C208538>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C208370> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C208539>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C208372> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C208540>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C208374> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C208541>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C208376> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C208542>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C208378> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C208543>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C208380> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C214244>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C213932> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C214246>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C213934> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C220248>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C219719> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C220249>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C219723> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C220251>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C228411> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C225099>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C225047> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C225100>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C225049> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C225101>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C225051> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C225102>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C225053> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C225103>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C225055> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C228435>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C228405> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C66957>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100136> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C100129/C92446>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C190942> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C100762>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100132> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C102112>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C101807> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C114144>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C150766> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C115789>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C115388> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C115790>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C115390> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C115791>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C115392> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C115792>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C115394> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C115793>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C115396> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C115794>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C115398> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C115795>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C115400> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C121004>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C120983> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C123668>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C123655> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C138334>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138217> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C138335>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138219> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C141686>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C141657> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C141687>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C141659> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C141688>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C141661> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C141689>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C141663> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C150909>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C150768> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C150910>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C150770> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C150911>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C150772> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C166278>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C166188> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C166279>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C166190> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C170646>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C170527> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C214447>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C213938> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C74982>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100142> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C115304/C92205>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C124688> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C100761>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100134> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C100767>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100138> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C100768>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100170> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C100778>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C100148> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C102111>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C101805> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C102113>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C101809> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C102114>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C101811> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C102116>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C101815> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C102118>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C101819> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C102119>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C101821> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C103515>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C103459> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C105169>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C105138> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C106693>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C106655> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C106694>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C106657> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C111381>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C111344> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C111382>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C111346> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C111383>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C111348> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C112519>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C112437> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C112520>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C112439> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C112522>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C112443> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C115796>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C115402> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C117997>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C117991> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C119104>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C119074> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C119105>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C119076> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C119107>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C119080> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C121005>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C120985> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C121006>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C120987> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C121007>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C120989> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C121008>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C120991> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C121009>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C120993> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C124703>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C124662> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C124704>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C124664> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C124705>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C124666> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C124706>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C124668> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C124707>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C124670> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C124708>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C124672> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C124709>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C124680> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C124710>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C124682> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C124711>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C124684> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C124712>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C124686> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C124713>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C124674> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C124714>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C124676> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C124715>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C124678> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C125755>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C141655> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C130304>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130239> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C130305>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130241> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C130306>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130243> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C130307>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130245> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C130308>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130247> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C130309>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130249> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C130310>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C130251> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C132531>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C132517> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C135738>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C135686> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C138332>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C138213> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C141685>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C141653> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C147589>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C147538> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C155323>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C154447> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C155324>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C154449> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C156675>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C156673> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C161656>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C161623> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C161657>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C161625> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C161658>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C161627> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C170643>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C170523> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C170645>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C170529> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C171357>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C171355> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C171417>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C171409> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C171418>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C171413> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C176057>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C176047> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C176060>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C176051> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C179972>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C179936> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C187509>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C187452> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C191036>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C190926> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C191037>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C190928> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C191038>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C190930> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C191039>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C190932> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C191040>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C190934> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C191041>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C190936> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C191042>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C190938> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C199520>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C199499> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C199521>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C199501> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C204319>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C204224> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C214243>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C213936> ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology/C118971/C228421>
+    rule_sdtm-ct_SDTM_Terminology_CDISC_Synonym_s__sdtm-ct:SDTM%20Terminology <https://kerfors.github.io/cdisc-for-all/id/sdtm-ct/SDTM%20Terminology//C228403> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/AE/AE/AEACN>

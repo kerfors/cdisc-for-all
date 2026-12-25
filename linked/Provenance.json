@@ -11,7 +11,7 @@
   "base/nci-code-cui-map/nci-code-cui-map.ttl": "bd4d613c82d9f2237c2f30af9bb26660e9f434d6428ecaf250cd84c8bd3a3859"
  },
  "schema": {
-  "schema/links.yaml": "06376bccd3b236b56db9d8bb1b6435c8550e3b9dfabc031b918caff7ec8fac8c",
+  "schema/links.yaml": "d22c3c2b6c969291a8d0eb41384854c7476530b0d780c2fbe49e7cb2c4da6669",
   "schema/shacl/links.shacl.ttl": "87535b6b902d96bceb5f51d47857892c2037f3d648861391278bdf23871c853f"
  },
  "link_graphs": {
@@ -24,8 +24,8 @@
   "by-rule": {
    "file": "by-rule.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/graph/by-rule",
-   "triples": 52886,
-   "graph_sha256": "020cf452626d6e6bd11df7fdfe2183c6a5803aac3e33bb471ff91c69a0ea5161"
+   "triples": 53248,
+   "graph_sha256": "7733c585ab06abd552fe63dc414070eedfb22301a3f6d4a170c7d7d2b2d64bda"
   },
   "links-signin": {
    "file": "links-signin.ttl",
