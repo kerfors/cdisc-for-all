@@ -574,3 +574,7 @@ A check of what was still text found two things within the purpose of this repos
 ## The README says what is linked, and what stays as text (2026-12-25)
 
 "Fully linked" was too strong. Some published cells refer to something and have no link, and a few rules that match names do not report a name without a match. The README now says how each kind of reference is treated, and lists what stays as text, with the reason. No code and no content changed.
+
+## The Link_Check comparison page stays at COSMoS Package 20 (2026-12-25)
+
+The page that compares Link_Check from release to release keeps showing the last release before COSMoS Package 20 and the first with it, as that is a change by the publisher. The README, the pages README and the start page say so instead of "the two latest". Any other two releases can be compared with `examples/link_check_diff.py`.
