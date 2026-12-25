@@ -578,3 +578,7 @@ A check of what was still text found two things within the purpose of this repos
 ## The Link_Check comparison page stays at COSMoS Package 20 (2026-12-25)
 
 The page that compares Link_Check from release to release keeps showing the last release before COSMoS Package 20 and the first with it, as that is a change by the publisher. The README, the pages README and the start page say so instead of "the two latest". Any other two releases can be compared with `examples/link_check_diff.py`.
+
+## The documentation read against the repository (2026-12-25)
+
+README, PLANNED.md, IDEAS.md, the start page and the cookbook README are corrected where they were older than what is built: the status date, the number of MCP tools, the two planned items that now have links by rule, the pins that the ideas rest on, the start page's text on the test MBAB, and the start page's planned list, which still named the cookbook. No code and no content changed.

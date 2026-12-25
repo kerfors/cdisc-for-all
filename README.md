@@ -8,16 +8,16 @@ The CDISC standards and the NCI Thesaurus are published as separate files, in di
 
 Every published key from one table to another is a link where it resolves, and is listed in Link_Check where it does not. A reference that a source gives only as a name is a link where a stated rule finds its row; a name without a row is listed in Link_Check too, unless the rule states why it is not. What is not linked is under [What stays as text](#what-stays-as-text). Within the scope below; links to and from the sign-in sources (SDTMIG, SDTMIG Appendix D, SDTM Model) are built locally, not published.
 
-**Status (2026-12-13):** the base graphs of all eight sources are built (SDTMIG, SDTMIG Appendix D and SDTM Model locally only); the linked layer has the published-key links, the links by rule (the general-name ones also as an SSSOM mapping set, with one neutral predicate), the COSMoS model graph and Link_Check. Links are named by their ends and their key or rule, not by a meaning (see [The rules](#the-rules)). `examples/` has the test concept pages of 18 tests (lab tests, Weight, and tests from the IS, EG, RE, MB and GF domains), the link map, the Link_Check page, the SPARQL cookbook and review queries, a getting-started notebook, and `mcp/` a server for AI assistants. Changes are logged in [CHANGES.md](CHANGES.md); planned items are under [Planned](#planned), two of them in detail in [PLANNED.md](PLANNED.md).
+**Status (2026-12-25):** the base graphs of all eight sources are built (SDTMIG, SDTMIG Appendix D and SDTM Model locally only); the linked layer has the published-key links, the links by rule (the general-name ones also as an SSSOM mapping set, with one neutral predicate), the COSMoS model graph and Link_Check. Links are named by their ends and their key or rule, not by a meaning; the one exception is a name that COSMoS itself gives (see [The rules](#the-rules)). `examples/` has the test concept pages of 18 tests (lab tests, Weight, and tests from the IS, EG, RE, MB and GF domains), the link map, the Link_Check page, the SPARQL cookbook and review queries, a getting-started notebook, and `mcp/` a server for AI assistants. Changes are logged in [CHANGES.md](CHANGES.md); planned items are under [Planned](#planned), two of them in detail in [PLANNED.md](PLANNED.md).
 
 ## Where to start
 
 | You are | Start here | What you get |
 |---|---|---|
-| Study designer, clinical scientist | [Start page](https://kerfors.github.io/cdisc-for-all/) | One page per lab test: the test, its NCIt concept, the COSMoS BC, its DECs, the Specializations and the CT terms they bind |
+| Study designer, clinical scientist | [Start page](https://kerfors.github.io/cdisc-for-all/) | One page per example test: the test, its NCIt concept, the COSMoS BC, its DECs, the Specializations and the CT terms they bind |
 | Standards or metadata specialist | [Link map](https://kerfors.github.io/cdisc-for-all/examples/pages/link_map.html) | Every link between the source tables as stated, with its Link_Check rows |
 | Developer | [`examples/Getting_Started.ipynb`](examples/Getting_Started.ipynb) | The published graphs in Oxigraph, no clone, and Glucose one hop at a time |
-| AI assistant (MCP) | [`mcp/cdisc_for_all_mcp.py`](mcp/cdisc_for_all_mcp.py) | The published graphs behind five tools: find a test, its test concept graph, its Dataset Specializations with the values they set, describe an IRI, read-only SPARQL |
+| AI assistant (MCP) | [`mcp/cdisc_for_all_mcp.py`](mcp/cdisc_for_all_mcp.py) | The published graphs behind six tools: find a test, search for a text, its test concept graph, its Dataset Specializations with the values they set, describe an IRI, read-only SPARQL |
 | AI agent | [`llms.txt`](llms.txt), [`catalog.ttl`](catalog.ttl), [`schema/vocabulary.ttl`](schema/vocabulary.ttl) | What is here and the rules to keep; DCAT + VoID with every file, licence, checksum and linkset; what each class and property means |
 | Anyone who wants every published graph in one file | [GitHub releases](https://github.com/kerfors/cdisc-for-all/releases) | One .tar.gz per release tag: the published graphs, `catalog.ttl` with the SHA-256 of each, `LICENSE` |
 | Anyone rebuilding | [Layout](#layout) and the notebooks in `base/` and `linked/` | The build, source by source |
@@ -50,7 +50,7 @@ Content and shape are different things. A view that shows the same published fac
 - A base graph is lossless when its Excel view, sorted by key, has the same text hash as the source table read as text.
 - Each base graph is cross-checked against rdf-tabular, the reference CSVW implementation, converting the published files: the same graph.
 - `checks/release_check.py` compares each pin in `Reference_Versions.json` with what its publisher publishes now (COSMoS main branch, the EVS files and ReadMe, the NSV Registry page), and each pinned publisher document (the EVS SDTM Terminology.xls and NCIt ReadMe.txt that the descriptions are read from), and reports per source and document: current, newer release, or check by hand (the cdisc.org sign-in sources). It reports only; a pin is moved by a decision and a rebuild.
-- CI (`.github/workflows/ci.yml`, on every push and pull request) checks the published files only, since the sign-in graphs are not in the repository: `checks/ci_check.py` (every file in `catalog.ttl` has its SHA-256; each published base graph conforms to its structural SHACL; the link shapes over the published graphs give the results `link-check.ttl` publishes, except for the links to the NSV Registry, which depend on the sign-in links) and `examples/cookbook/run.py`.
+- CI (`.github/workflows/ci.yml`, on every push and pull request) checks the published files only, since the sign-in graphs are not in the repository: `checks/ci_check.py` (every file in `catalog.ttl` has its SHA-256; each published base graph conforms to its structural SHACL; the link shapes over the published graphs give the results `link-check.ttl` publishes, except for the links from COSMoS to the NSV Registry, which depend on the sign-in links) and `examples/cookbook/run.py`.
 
 ## Sources
 
@@ -124,12 +124,12 @@ linked/          Make_Links, Make_COSMoS_Model and Make_Catalog notebooks, the l
 llms.txt, catalog.ttl   the entry point for AI agents and the DCAT + VoID catalogue (written by Make_Catalog)
 checks/          the schema check, the CSVW cross-check (rdf-tabular), the release check, the CI check (run by .github/workflows/ci.yml) and the builder of the release download
 mcp/             the MCP server for AI assistants (one script)
-examples/        a SPARQL CONSTRUCT query over the graphs (the test concept graph), test_concept.py to run it per test C-code, review queries (SPARQL SELECT), the SPARQL cookbook (cookbook/), an example notebook, a getting-started notebook for developers (published graphs, no clone), example pages for nine lab tests, Weight, and seven tests from the IS, EG, RE, MB and GF domains (pages/)
+examples/        a SPARQL CONSTRUCT query over the graphs (the test concept graph), test_concept.py to run it per test C-code, review queries (SPARQL SELECT), the SPARQL cookbook (cookbook/), an example notebook, a getting-started notebook for developers (published graphs, no clone), example pages for ten lab tests, Weight, and seven tests from the IS, EG, RE, MB and GF domains (pages/)
 ```
 
 ## Planned
 
-Not built yet, in no fixed order. The last two are described in detail in [PLANNED.md](PLANNED.md).
+In no fixed order. The last two are built as links by rule; what is still open is that CDISC publishes the codes and the key. They are described in detail in [PLANNED.md](PLANNED.md).
 
 - **Dereferenceable IRIs**: today `def/`, `id/`, `link/` and `rule/` are identifiers only. Options: w3id redirects to generated pages, or the vocabulary graph served at `def/`.
 - **SSSOM** for the other links by rule.

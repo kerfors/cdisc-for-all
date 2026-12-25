@@ -6,7 +6,7 @@ The graphs: the base graphs (`base/<source>/<source>.ttl`), the link graphs (`li
 
 ## Recipes
 
-Each recipe has one parameter set in its `VALUES` line, with the example given here.
+A recipe with a parameter has it in its `VALUES` line, with the example given here.
 
 | | Question | Example | Links followed |
 |---|---|---|---|
@@ -36,7 +36,7 @@ The links are described in [`schema/links.yaml`](../../schema/links.yaml) and dr
 
 ## Patterns
 
-**Prefixes.** Every recipe opens with the same block:
+**Prefixes.** Every recipe opens with the same block (recipe 16 adds one prefix):
 
 ```sparql
 PREFIX ct:    <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#>
@@ -65,7 +65,7 @@ PREFIX csdtm: <https://www.cdisc.org/cosmos/sdtm_v1.0/>
 
 **Row IRIs.** A row's IRI is made by rule from the table and its key (README, Identifiers). To start from a row, build its IRI with `BIND(IRI(CONCAT(...)))` (recipe 10: a codelist row, whose empty Codelist Code gives an empty segment, `...SDTM%20Terminology//C78734`), or find it by a column value (most recipes).
 
-**Parameters.** One `VALUES` line per recipe; a pair of parameters is `VALUES (?a ?b) { ("x" "y") }` (recipe 07).
+**Parameters.** One `VALUES` line per recipe that has a parameter; a pair of parameters is `VALUES (?a ?b) { ("x" "y") }` (recipe 07).
 
 **Values as published.** A multi-value cell is one literal (`value_list` "mg/dL;g/L;mmol/L"); the COSMoS model graph has one triple per part (`csdtm:valueList`). Empty cells have no triple, so optional columns are in `OPTIONAL`.
 

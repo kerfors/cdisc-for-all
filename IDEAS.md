@@ -2,7 +2,7 @@
 
 Ideas that are further out than the [planned](README.md#planned) items. Nothing here is built or scheduled, and nothing in the base or linked layer changes because of them. Each would have to follow [the rules](README.md#the-rules) before it could be built.
 
-Facts below are from the pins in [`Reference_Versions.json`](Reference_Versions.json) (COSMoS Package 19, commit 41fdf29; SDTM CT 2026-09-25; NCIt 26.09d).
+Facts below are from the pins of release `ct-2026-09-25_cosmos-r19.4` (COSMoS Package 19, commit 41fdf29; SDTM CT 2026-09-25; NCIt 26.09d). They are not recounted for later COSMoS packages.
 
 ## A QUDT unit layer
 

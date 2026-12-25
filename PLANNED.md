@@ -18,7 +18,7 @@ Facts below are from the pins in [`Reference_Versions.json`](Reference_Versions.
 **In cdisc-for-all today**
 
 - Both columns are cell text in the COSMoS base graph, and their values are in the COSMoS model graph as published. Result Scale has a link by rule to C177910; Result Data Type has no link: no published key and no codelist.
-- C177910 is in the SDTM CT graph, since SDTMIG v3.4 binds it.
+- C177910 is in the SDTM CT graph, which carries SDTM CT in full.
 
 **Asked of CDISC:** [BCD-98](https://jira.cdisc.org/browse/BCD-98) (2026-11-29). A codelist reference and an NCIt code per value for both pick-lists, as Origin Type and Origin Source have. Result Scale: refer to C177910, and decide on Temporal (add it to C177910, where NCIt C73990 exists, or move it to Result Data Type). Result Data Type: a new codelist that reuses the NCIt data-type concepts. In Package 20, CDISC moved the Temporal BCs to Quantitative; the codelist reference and the codes are not in the model yet.
 
@@ -55,6 +55,7 @@ Which questionnaire, functional test or clinical classification an item belongs 
 **In cdisc-for-all today**
 
 - SDTM CT is carried in full (since 2026-12-15), so the three category codelists and all four test-code codelists (APCH1TC, ADCTC, ADC1TC, CSS01TC) are in the graphs.
+- An instrument term has a link by rule to its test-code codelist (since 2026-12-25).
 
 **Possible next steps**
 
