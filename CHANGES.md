@@ -592,3 +592,9 @@ The README had grown to hold the design, the checks and the instructions for eve
 **Code.** `cfa/catalog.py`: the section "Using it" of llms.txt points to the cookbook, the review queries and the MCP server instead of describing each query again. The list of links with their rules is unchanged.
 
 **Content.** llms.txt rebuilt; the catalogue is the same graph. PLANNED.md no longer lists steps that are done. The cookbook README points to the examples README for the review queries.
+
+## Cookbook recipe 18: the state of the subject (2026-12-27)
+
+**Code.** Recipe 18 asks which Dataset Specializations can record a state of the subject, such as fasting or position. It follows the relationship link by the name COSMoS gives it in predicate_term, IS_SUBJECT_STATE_FOR, from the Dataset Specialization in the COSMoS model graph. mandatory_variable is shown as published. `cfa/catalog.py`: llms.txt counts eighteen recipes.
+
+**Content.** The result of recipe 18 for the current pins; the cookbook README lists it; llms.txt rebuilt.

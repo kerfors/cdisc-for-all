@@ -1,0 +1,42 @@
+# 18. Which Dataset Specializations can record a state of the subject, such as fasting or position?
+#
+# COSMoS names the relation of these variables to the test or treatment IS_SUBJECT_STATE_FOR
+# (predicate_term). mandatory_variable is as published: N means that the variable may be left out,
+# so a row says that the state can be recorded, not that the test requires it.
+#
+# Parameter: none.
+# Links followed: cosmos relationship object, by the name COSMoS gives it (by rule), and the
+# variables of a Dataset Specialization in the COSMoS SDTM model.
+
+PREFIX ct:    <https://kerfors.github.io/cdisc-for-all/def/sdtm-ct/SDTM%20Terminology#>
+PREFIX ctl:   <https://kerfors.github.io/cdisc-for-all/link/sdtm-ct/SDTM%20Terminology#>
+PREFIX nci:   <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#>
+PREFIX ncil:  <https://kerfors.github.io/cdisc-for-all/link/ncit-flat/Thesaurus#>
+PREFIX bc:    <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_latest#>
+PREFIX bcl:   <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_latest#>
+PREFIX bch:   <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_biomedical_concepts_hierarchy_latest#>
+PREFIX bchl:  <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_biomedical_concepts_hierarchy_latest#>
+PREFIX ds:    <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#>
+PREFIX dsl:   <https://kerfors.github.io/cdisc-for-all/link/cosmos/cdisc_sdtm_dataset_specializations_latest#>
+PREFIX dsr:   <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#>
+PREFIX cui:   <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map/nci_code_cui_map#>
+PREFIX cuil:  <https://kerfors.github.io/cdisc-for-all/link/nci-code-cui-map/nci_code_cui_map#>
+PREFIX nsv:   <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved%20NSVs-alpha#>
+PREFIX cbc:   <https://www.cdisc.org/cosmos/biomedical_concept_v1.0>
+PREFIX csdtm: <https://www.cdisc.org/cosmos/sdtm_v1.0/>
+
+SELECT ?domain ?vlm_group_id ?short_name ?bc_id ?sdtm_variable ?linking_phrase ?object ?value_list ?mandatory_variable
+WHERE {
+    ?dss csdtm:datasetSpecializationId ?vlm_group_id ;
+         csdtm:variables ?state .
+    ?state dsr:predicate_term\/IS_SUBJECT_STATE_FOR ?target ;
+           ds:domain ?domain ;
+           ds:short_name ?short_name ;
+           ds:bc_id ?bc_id ;
+           ds:sdtm_variable ?sdtm_variable .
+    ?target ds:sdtm_variable ?object .
+    OPTIONAL { ?state ds:linking_phrase ?linking_phrase }
+    OPTIONAL { ?state ds:value_list ?value_list }
+    OPTIONAL { ?state ds:mandatory_variable ?mandatory_variable }
+}
+ORDER BY ?domain ?sdtm_variable ?vlm_group_id
