@@ -29,6 +29,7 @@ RIGHTS = {'sdtm-ct': 'The terms of CDISC and NCI EVS.', 'nsv-registry': 'The ter
           'sdtm-model': 'cdisc.org sign-in: the graph, its view and its links are built locally and not published.'}
 MEDIA = {'.ttl': 'text/turtle', '.xlsx': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
          '.tsv': 'text/tab-separated-values', '.json': 'application/json', '.html': 'text/html'}
+LINK_HEADINGS = {'published key': 'On a published key', 'by rule': 'By a stated rule'}
 NOT_A_PRODUCT = ('Not a CDISC or NCI product, and not a normative CDISC artifact: an independent project that reads what '
                  'CDISC and NCI EVS publish. The content stays under the terms of its publishers.')
 PREFIXES = {'dcat': DCAT, 'dcterms': DCTERMS, 'void': VOID, 'spdx': SPDX, 'cat': CAT, 'rdfs': RDFS}
@@ -197,7 +198,7 @@ def llms_txt(root, specs, g):
            'every table as a class, every column as a property labelled with its published column name, every link with its description and rule; '
            'where a publisher describes a table or column, its text verbatim as rdfs:comment, with the document as dcterms:source).', '',
            f'Machine-readable description of all of this: [catalog.ttl]({SITE}catalog.ttl) (DCAT + VoID: files, licences, checksums, linksets).', '',
-           f'Pin set (dcat:version of the catalogue): {pin_set(pins)}. A release is a git tag of this pin set; the IRIs are stable only within it. '
+           f'Pin set (dcat:version of the catalogue): {pin_set(pins)}. A release is a git tag of this pin set. '
            f'Each release has one download, the published graphs of its tag with catalog.ttl as one .tar.gz, on [GitHub releases]({REPO}/releases).', '',
            '## Which graph and vocabulary for which task', '',
            f'The COSMoS export is there in two shapes, with the same facts. [cosmos.ttl]({SITE}base/cosmos/cosmos.ttl), the base graph: one property per published column '
@@ -209,8 +210,7 @@ def llms_txt(root, specs, g):
            '`cbc:dataElementConcepts`, `cbc:coding`), a multi-value cell one triple per part (`csdtm:valueList`).', '',
            'Use the base properties to select or return cells as published (specimen, category, method, units, LOINC code, value lists); use the COSMoS model terms for the structure '
            '(a Dataset Specialization and its variables, a BC and its Data Element Concepts). Do not query both for the same fact: each fact then comes back twice, and a SELECT soon '
-           'reaches the 500-row limit of the MCP server. SDTM CT (`ct:`) and NCIt (`nci:`) have one shape, the base graph. Every column property is in vocabulary.ttl with its '
-           'published column name as rdfs:label.', '',
+           'reaches the 500-row limit of the MCP server. SDTM CT (`ct:`) and NCIt (`nci:`) have one shape, the base graph.', '',
            f'Prefixes: the block at the top of the [cookbook README]({REPO}/tree/main/examples/cookbook). The two queries below use `ds:`; `csdtm:` is the COSMoS SDTM model:', '',
            '```sparql',
            'PREFIX ds:    <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#>',
@@ -246,7 +246,7 @@ def llms_txt(root, specs, g):
         if pin['access'] == 'public' and ttl.exists():
             out.append(f"- [{src}.ttl]({SITE}base/{src}/{src}.ttl): {pin['title']}, {pin['version']} ({pin['publisher']}). {RIGHTS[src]}")
         else:
-            out.append(f"- {src}: {pin['title']}, {pin['version']} ({pin['publisher']}). Not published: {RIGHTS[src]}")
+            out.append(f"- {src}: {pin['title']}, {pin['version']} ({pin['publisher']}). {RIGHTS[src]}")
     out += ['', '## Linked layer', '',
             f'- [links.ttl]({SITE}linked/links.ttl): links on published keys.',
             f'- [by-rule.ttl]({SITE}linked/by-rule.ttl): links by a stated rule.',
@@ -255,7 +255,11 @@ def llms_txt(root, specs, g):
             f'- [link-check.ttl]({SITE}linked/link-check.ttl): Link_Check, the SHACL validation report of the link shapes: every reference that does not resolve, and every link to a row with a published marker such as "[RETIRED]"; one sh:ValidationResult per row (sh:focusNode the row, sh:resultPath the column, sh:value the cell as published, sh:sourceShape the link, the reason as a second sh:resultMessage). [Link_Check.xlsx]({SITE}linked/Link_Check.xlsx) is its view, for reading. The results of the links that touch a sign-in source are in a local link-check-signin.ttl, not published.',
             f'- [links.yaml]({REPO}/blob/main/schema/links.yaml): every link as stated (key columns, target columns, rule).', '',
             '## The links (predicate: from table -> to table)', '']
+    kind = None
     for s in specs:
+        if s['kind'] != kind:
+            out += ([''] if kind else []) + [f"### {LINK_HEADINGS[s['kind']]}", '']
+            kind = s['kind']
         note = ' Built locally (sign-in source).' if {s['domain_source'], s['range_source']} & {'sdtmig', 'sdtm-model', 'sdtmig-fragments'} else ''
         rule = f" Rule: {s['rule']}" if s['rule'] else ''
         if s['unmatched_rule']:
@@ -265,11 +269,10 @@ def llms_txt(root, specs, g):
         if s['named_by_rule']:
             base = next(iter(s['names'].values())).rsplit('/', 1)[0]
             rule += f" {s['named_by_rule']} Predicate: `{base}/<name>`, with <name> one of {', '.join(s['names'])}."
-        out.append(f"- `{s['iri']}` ({s['kind']}): {s['domain']} -> {s['range']}. {s['description']}{rule}{note}")
+        out.append(f"- `{s['iri']}`: {s['domain']} -> {s['range']}. {s['description']}{rule}{note}")
     out += ['', '## Using it', '',
             f'- [Start page]({SITE}) and [example pages]({SITE}examples/pages/): the test concept graph of ten lab tests, Weight, and seven tests from the IS, EG, RE, MB and GF domains; [link map]({SITE}examples/pages/link_map.html); [Link_Check page]({SITE}examples/pages/link_check.html); [Link_Check from release to release]({SITE}examples/pages/link_check_diff.html); [review queries page]({SITE}examples/pages/review_queries.html).',
-            f'- [test_concept_graph.rq]({REPO}/blob/main/examples/test_concept_graph.rq): a SPARQL CONSTRUCT from an SDTM CT test C-code to its NCIt concept, the COSMoS BC (with that concept, or of a Dataset Specialization whose --TESTCD row assigns the test), its Data Element Concepts, the bound CT terms and the Specializations. Load the base graphs, links.ttl, by-rule.ttl and cosmos-model.ttl into one store (the examples use Oxigraph).',
-            f'- [test_concept.py]({REPO}/blob/main/examples/test_concept.py): runs it per C-code: `python examples/test_concept.py C105585` (needs the full requirements.txt).',
+            f'- [test_concept_graph.rq]({REPO}/blob/main/examples/test_concept_graph.rq): a SPARQL CONSTRUCT from an SDTM CT test C-code to its NCIt concept, the COSMoS BC (with that concept, or of a Dataset Specialization whose --TESTCD row assigns the test), its Data Element Concepts, the bound CT terms and the Specializations. Load the base graphs, links.ttl, by-rule.ttl and cosmos-model.ttl into one store (the examples use Oxigraph). [test_concept.py]({REPO}/blob/main/examples/test_concept.py) runs it per C-code: `python examples/test_concept.py C105585` (needs the full requirements.txt).',
             f'- [MCP server]({REPO}/blob/main/mcp/README.md): a local server (stdio) over the published graphs: find_test, search, test_concept, dss_summary, describe, sparql (read-only); run with `uv run {SITE}mcp/cdisc_for_all_mcp.py`.',
             f'- [Getting_Started.ipynb]({REPO}/blob/main/examples/Getting_Started.ipynb): reads catalog.ttl, loads the published graphs into Oxigraph (one named graph each, SHA-256 checked) and follows one test hop by hop, naming each link.',
             f'- [Review queries]({REPO}/blob/main/examples/README.md#review-queries): SPARQL SELECTs that test the published content against a published rule, such as the valid values of the COSMoS curation guidelines. Their answers are not published content: a row is a place to look, not a finding of this repository.',

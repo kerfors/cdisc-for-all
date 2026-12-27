@@ -598,3 +598,9 @@ The README had grown to hold the design, the checks and the instructions for eve
 **Code.** Recipe 18 asks which Dataset Specializations can record a state of the subject, such as fasting or position. It follows the relationship link by the name COSMoS gives it in predicate_term, IS_SUBJECT_STATE_FOR, from the Dataset Specialization in the COSMoS model graph. mandatory_variable is shown as published. `cfa/catalog.py`: llms.txt counts eighteen recipes.
 
 **Content.** The result of recipe 18 for the current pins; the cookbook README lists it; llms.txt rebuilt.
+
+## llms.txt without repeated texts (2026-12-27)
+
+**Code.** `cfa/catalog.py`: llms.txt says once that the IRIs are stable only within a pin and where the column labels are; the sign-in sources say "not published" once; the links are listed under two headings, on a published key and by a stated rule, instead of the kind on each line; the test concept query and its script are one item. The rule text of each link is unchanged.
+
+**Content.** llms.txt rebuilt; the catalogue is the same graph.
