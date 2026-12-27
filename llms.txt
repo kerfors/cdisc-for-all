@@ -121,7 +121,7 @@ SELECT ?sdtm_variable ?assigned_value ?value_list WHERE {
 - [MCP server](https://github.com/kerfors/cdisc-for-all/blob/main/mcp/README.md): a local server (stdio) over the published graphs: find_test, search, test_concept, dss_summary, describe, sparql (read-only); run with `uv run https://kerfors.github.io/cdisc-for-all/mcp/cdisc_for_all_mcp.py`.
 - [Getting_Started.ipynb](https://github.com/kerfors/cdisc-for-all/blob/main/examples/Getting_Started.ipynb): reads catalog.ttl, loads the published graphs into Oxigraph (one named graph each, SHA-256 checked) and follows one test hop by hop, naming each link.
 - [Review queries](https://github.com/kerfors/cdisc-for-all/blob/main/examples/README.md#review-queries): SPARQL SELECTs that test the published content against a published rule, such as the valid values of the COSMoS curation guidelines. Their answers are not published content: a row is a place to look, not a finding of this repository.
-- [SPARQL cookbook](https://github.com/kerfors/cdisc-for-all/tree/main/examples/cookbook): seventeen SPARQL SELECTs, one question each, from a test to its BC, Dataset Specializations, codelists and NCIt concept. Its README lists them, with the prefix block and the patterns for the percent-encoded IRIs. Each names the links it follows and has its result in results/.
+- [SPARQL cookbook](https://github.com/kerfors/cdisc-for-all/tree/main/examples/cookbook): eighteen SPARQL SELECTs, one question each, from a test to its BC, Dataset Specializations, codelists and NCIt concept. Its README lists them, with the prefix block and the patterns for the percent-encoded IRIs. Each names the links it follows and has its result in results/.
 
 ## Optional
 

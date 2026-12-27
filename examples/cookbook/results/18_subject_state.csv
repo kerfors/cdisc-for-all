@@ -1,0 +1,189 @@
+domain,vlm_group_id,short_name,bc_id,sdtm_variable,linking_phrase,object,value_list,mandatory_variable
+EG,AVCOND,Atrioventricular Conduction ECG Assessment,C111131,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,AXISVOLT,Axis and Voltage ECG Assessment,C111132,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,CHYPTENL,Chamber Hypertrophy or Enlargement ECG Assessment,C111155,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,EGHRMN,Mean Heart Rate by Electrocardiogram,C119259,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,IVTIACD,Intraventricular and Intraatrial Conduction ECG Assessment,C111238,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,MI,Myocardial Infarction ECG Assessment,C111280,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,PACEMAKR,Pacemaker ECG Assessment,C111285,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,PPSM,"PP Interval, Single Measurement",C117772,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,PRAG,PR Interval Aggregate,C117773,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,PRSB,"PR Interval, Single Beat",C117774,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,PWDURSB,"P Wave Duration, Single Beat",C117776,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,QRSAG,QRS Duration Aggregate,C117779,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,QRSSB,"QRS Duration, Single Beat",C117780,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,QRS_AXIS,QRS Axis,C118165,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,QTAG,QT Interval Aggregate,C117783,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,QTCBAG,QTCB Interval Aggregate,C117784,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,QTCBSB,"QTcB Interval, Single Beat",C117785,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,QTCFAG,QTCF Interval Aggregate,C117786,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,QTCFSB,"QTcF Interval, Single Beat",C117787,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,QTCUNSAG,QTC Aggregate Method Unspecified,C174285,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,QTCUNSSB,"QTc Corr Method Unspecified, Single Beat",C174286,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,QTSB,"QT Interval, Single Beat",C117788,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,RHYNOS,Rhythm Not Otherwise Specified ECG Assessment,C111307,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,RRAG,RR Interval Aggregate,C117791,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,RRSM,"RR Interval, Single Measurement",C117792,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,SNRARRY,Sinus Node Rhythm and Arrhythmia ECG Assessment,C111312,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,SPRARRY,Supraventricular Arrhythmia ECG Assessment,C111320,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,SPRTARRY,Supraventricular Tachyarrhythmia ECG Assessment,C111321,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,STSTWUW,"ST Segment, T wave, and U wave ECG Assessment",C111363,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,VTARRY,Ventricular Arrhythmia ECG Assessment,C111330,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EG,VTTARRY,Ventricular Tachyarrhythmia ECG Assessment,C111331,EGPOS,was the subject position during performance of the test in,EGTESTCD,,N
+EX,EXPOSUREUNBLIND,Exposure Unblinded,C177924,EXFAST,is the subject's fasting status during the performance of the test in,EXTRT,N;Y,N
+LB,AG15SERPL,"1,5-Anhydroglucitol Measurement in Serum or Plasma",C124334,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,ALBCREATURIN,Albumin/Creatinine in Urine,C74761,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,ALBPROTURIN,Albumin/Total Protein in Urine,C103453,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,ALBSERPL,Albumin Concentration in Serum or Plasma,C64431,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,ALBURIN,Albumin Concentration in Urine,C64431,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,ALBURINPRES,Albumin Presence in Urine,C64431,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,ALPSERPL,Alkaline Phosphatase Concentration in Serum or Plasma,C64432,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,ALTSERPL,Alanine Aminotransferase Concentration in Serum or Plasma,C64433,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,AMYLASESERPL,Amylase Measurement in Serum or Plasma,C64434,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,ANGLBINDSERPLPRES,Indirect Antiglobulin Presence in Serum or Plasma,C91372,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,ANGLOBDRRBCPRES,Direct Angioglobulin Presence in Red Blood Cells,C81974,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,ANISOBLD,Anisocytes in Blood,C74797,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,ASTSERPL,Aspartate Aminotransferase in Serum or Plasma,C64467,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,BASOBLD,Basophil Count in Blood,C64470,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,BICARBBLD,Bicarbonate Concentration in Blood,C74667,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,BILDIRSERPL,Direct Bilirubin Concentration in Serum or Plasma,C64481,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,BILISERPL,Bilirubin Concentration in Serum or Plasma,C38037,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,BILIURIN,Bilirubin Concentration in Urine,C38037,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,BILIURINPRES,Bilirubin Presence in Urine,C38037,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,BLYCEBLD,B-Lymphocytes in Blood,C174314,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CABLD,Calcium Concentration in Blood,C64488,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CASERPL,Calcium Concentration in Serum or Plasma,C64488,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CHOLSERPL,Cholesterol in Serum or Plasma,C105586,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CKBLD,Creatine Kinase Concentration in Blood,C64489,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CKSERPL,Creatine Kinase Concentration in Serum or Plasma,C64489,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CLBLD,Chloride Concentration in Blood,C64495,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CLSERPL,Chloride Concentration in Serum or Plasma,C64495,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CO2BLD,Carbon Dioxide Concentration in Blood,C64545,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CO2SERPL,Carbon Dioxide Concentration in Serum or Plasma,C64545,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CPEPTIDESERPL,C-peptide Measurement in Serum or Plasma,C74736,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CPEPTIDESERPLMT,C-peptide Measurement in Serum or Plasma Meal Tolerance Test,C74736,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CPEPTIDEURIN,C-peptide Measurement in Urine,C74736,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CREATCLRSERPL,Creatinine Clearance in Serum or Plasma,C25747,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CREATSERPL,Creatinine Concentration in Serum or Plasma,C64547,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CREATURIN,Creatinine Concentration in Urine,C64547,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CRPSERPL,C Reactive Protein in Serum or Plasma,C64548,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CYSTATCSERPL,Cystatin C Measurement in Serum or Plasma,C92290,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,CYSTATCURIN,Cystatin C Measurement in Urine,C92290,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,DDIMERPPP,D-Dimer in Platelet Poor Plasma,C82621,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,EOSBLD,Eosinophil Count in Blood,C64550,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,FERRITINSERPL,Ferritin in Serum or Plasma,C74737,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GFRBSASERPL,Glomerular Filtration Rate Adj for BSA in Serum or Plasma,C98734,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GFRBSCCCSERPL,GFR from Cystatin C and Creat Adj BSA in Serum or Plasma,C127614,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GFRBSCRTSERPL,GFR from Creatinine Adjusted for BSA in Serum or Plasma,C98735,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GFRBSCYCSERPL,GFR from Cystatin C Adjusted for BSA in Serum or Plasma,C98736,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GFRESERPL,Estimated Glomerular Filtration Rate in Serum or Plasma,C110935,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GFRSERPL,Glomerular Filtration Rate in Serum or Plasma,C90505,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GGTSERPL,Gamma Glutamyl Transpeptidase Concentration in Serum or Plasma,C64847,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GIPISERPL,Intact Glucose-dependent Insulinotropic Peptide Measurement in Serum or Plasma,C106537,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GLUCAGONSERPL,Glucagon Measurement in Serum or Plasma,C74859,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GLUCBLD,Glucose Concentration in Blood,C105585,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GLUCPE,Plasma Equivalent Glucose,C105585,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GLUCPL,Glucose Concentration in Plasma,C105585,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GLUCSER,Glucose Concentration in Serum,C105585,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GLUCSERPL,Glucose Concentration in Serum or Plasma,C105585,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GLUCSERPLMT,Glucose Concentration in Serum or Plasma Meal Tolerance Test,C105585,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GLUCUA,Glucose Presence in Urine by Test Strip,C105585,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GLUCURIN,Glucose Concentration in Urine,C105585,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,GLUCURINPRES,Glucose Presence in Urine,C105585,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,HBA1CBLD,Hemoglobin A1C Concentration in Blood,C64849,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,HBA1CHGBBLD,Hemoglobin A1C to Hemoglobin Ratio Measurement,C111207,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,HCTBLD,Hematocrit of Blood,C64796,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,HDLSERPL,HDL Cholesterol in Serum or Plasma,C105587,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,HGBBLD,Hemoglobin Concentration in Blood,C64848,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,HGBBLDDIP,Hemoglobin in Blood by Dipstick,C64848,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,HGBBLDPRES,Hemoglobin Presence in Blood,C64848,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,INSULINSERPL,Insulin Measurement  in Serum or Plasma,C74788,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,INSULINSERPLMT,Insulin Measurement  in Serum or Plasma Meal Tolerance Test,C74788,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,KBLD,Potassium Concentration in Blood,C64853,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,KETONESURIN,Ketone Concentration in Urine,C64854,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,KETONESURINPRES,Ketone Presence in Urine,C64854,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,KSERPL,Potassium Concentration in Serum or Plasma,C64853,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,KURIN,Potassium Concentration in Urine,C64853,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,LDHSERPL,Lactate Dehydrogenase Concentration in Serum or Plasma,C64855,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,LDLSERPL,LDL Cholesterol in Serum or Plasma,C105588,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,LIPASETSERPL,Lipase Measurement in Serum or Plasma,C117748,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,LYMPHBLD,Lymphocyte Count in Blood,C51949,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,MACROBLURINPRES,Macroscopic Blood Presence in Urine,C147390,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,MACROCYBLD,Macrocytes in Blood,C64821,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,MACROCYURNSED,Macrocytes in Urine Sediment,C64821,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,MCH,Erythrocyte Mean Corpuscular Hemoglobin,C64797,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,MCHC,Erythrocyte Mean Corpuscular Hemoglobin Concentration,C64798,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,MCV,Erythrocyte Mean Corpuscular Volume,C64799,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,MGSERPL,Magnesium in Serum or Plasma,C64840,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,MICROCYBLD,Microcytes in Blood,C64822,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,MICROCYRBC,Microcyte to Erythrocyte Ratio in Blood,C201227,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,MICROCYURN,Microcytes in Urine,C64822,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,MICROCYURNSED,Microcytes in Urine Sediment,C64822,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,MONOBLD,Monocyte Count in Blood,C64823,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,NACLRSERPL,Sodium Clearance in Serum or Plasma,C106568,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,NEUTBBLD,Neutrophils Band Form in Blood,C64830,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,NEUTBLD,Neutrophils in Blood,C63321,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,NEUTBLEBLD,Neutrophils Band Form/Leukocytes in Blood,C64831,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,NEUTLEBLD,Neutrophils/Leukocytes in Blood,C64827,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,NEUTSGBLD,Segmented Neutrophils in Blood,C81997,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,NEUTSGLEBLD,"Neutrophils, Segmented/Leukocytes in Blood",C82045,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,NITRITEURIN,Nitrite Concentration in Urine,C64810,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,NITRITEURINPRES,Nitrite Presence in Urine,C64810,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,OCCBLDSTOOL,Occult Blood Presence in Stool,C74686,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,OCCBLDURINPRES,Occult Blood Presence in Urine,C74686,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,PHOSSERPL,Phosphate Concentration in Serum or Plasma,C64857,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,PHURIN,pH concentration in Urine,C45997,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,PLATBLD,Platelet Count in Blood,C51951,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,PLSMCECEBM,Mature Plasma Cells/Total Cells in Bone Marrow,C98869,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,POIKILOBLD,Poikilocytes in Blood,C79602,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,POLYCHRBLD,Polychromasia in Blood,C64803,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,PROINSULSERPL,Proinsulin Measurement  in Serum or Plasma,C81967,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,PROTCRTURIN,Protein/Creatinine in Urine,C79463,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,PROTSERPL,Protein Concentration in Serum or Plasma,C64858,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,PROTURIN,Protein Concentration in Urine,C64858,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,PROTURINPRES,Protein Presence in Urine,C64858,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,PTBLD,Prothrombin Time in Blood,C62656,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,PTPPP,Prothrombin Time in Platelet Poor Plasma,C62656,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,RBCBLD,Erythrocyte Count in Blood,C51946,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,RBCURIN,Erythrocyte Concentration in Urine,C51946,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,RBCURINDIP,Erythrocyte Concentration in Urine by Dipstick,C51946,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,RBCURINPRES,Erythrocyte Presence in Urine,C51946,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,RBCURINSEDPRES,Erythrocyte Presence in Urine Sediment,C51946,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,SODEXRURIN,Sodium Excretion Rate in Urine,C150823,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,SODIUMBLD,Sodium Concentration in Blood,C64809,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,SODIUMSERPL,Sodium Concentration in Serum or Plasma,C64809,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,SODIUMURIN,Sodium Concentration in Urine,C64809,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,SPGRAVURIN,Specific Gravity in Urine,C64832,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,T3SERPL,Triiodothyronine in Serum or Plasma,C74747,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,T3UPSERPL,Triiodothyronine Uptake in Serum or Plasma,C74748,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,T4FRIDXSERPL,"Thyroxine, Free Index in Serum or Plasma",C170598,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,T4FRSERPL,"Thyroxine, Free in Serum or Plasma",C74786,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,TLYCEBLD,T-Lymphocytes in Blood,C122157,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,TRIGSERPL,Triglycerides in Serum or Plasma,C64812,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,TROPONIBLD,Troponin I in Blood,C74749,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,TROPONISERPL,Troponin I in Serum or Plasma,C74749,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,TSHBLD,Thyrotropin in Blood,C64813,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,TSHSERPL,Thyrotropin in Serum or Plasma,C64813,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,URATESERPL,Urate Concentration in Serum or Plasma,C64814,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,UREANSERPL,Urea Nitrogen in Serum or Plasma,C125949,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,UROBILURIN,Urobilinogen Concentration in Urine,C64816,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,UROBILURINPRES,Urobilinogen Presence in Urine,C64810,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,VITB12BLD,Vitamin B12 Concentration in Blood,C64817,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,VITB12SERPL,Vitamin B12 Concentration in Serum or Plasma,C64817,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,VITB9BLD,Vitamin B9 Concentration in Blood,C74676,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,VITB9SERPL,Vitamin B9 Concentration in Serum or Plasma,C74676,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,VLDLSERPL,VLDL Cholesterol in Serum or Plasma,C105589,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,WBCBLD,Leukocyte Count in Blood,C51948,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,WBCURIN,Leukocyte Concentration in Urine,C51948,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,WBCURINDIP,Leukocyte Concentration in Urine by Dipstick,C51948,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,WBCURINPRES,Leukocyte Presence in Urine,C51948,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+LB,WBCURINSEDPRES,Leukocyte Presence in Urine Sediment,C51948,LBFAST,is the subject's fasting status during the performance of the test in,LBTESTCD,N;Y,N
+VS,DIABP,Diastolic Blood Pressure,C25299,VSPOS,is the subject position during performance of the test in,VSTESTCD,PRONE;SEMI-RECUMBENT;SITTING;STANDING;SUPINE,N
+VS,DIABP_EXT,Diastolic Blood Pressure Extended,C25299,VSPOS,is the subject position during performance of the test in,VSTESTCD,"DECUBITUS;FOWLERS;LATERAL DECUBITUS;LEFT LATERAL DECUBITUS;PRONE;REVERSE TRENDELENBURG;RIGHT LATERAL DECUBITUS;SEMI-FOWLERS;SEMI-RECUMBENT;SITTING;SITTING, LEGS DEPENDENT;SLING;STANDING;STANDING, BENT FORWARD;SUPINE;TRENDELENBURG;UNCONSTRAINED",N
+VS,HR,Heart Rate,C49677,VSPOS,is the subject position during performance of the test in,VSTESTCD,PRONE;SEMI-RECUMBENT;SITTING;STANDING;SUPINE,N
+VS,HR_EXT,Heart Rate Extended,C49677,VSPOS,is the subject position during performance of the test in,VSTESTCD,"DECUBITUS;FOWLERS;LATERAL DECUBITUS;LEFT LATERAL DECUBITUS;PRONE;REVERSE TRENDELENBURG;RIGHT LATERAL DECUBITUS;SEMI-FOWLERS;SEMI-RECUMBENT;SITTING;SITTING, LEGS DEPENDENT;SLING;STANDING;STANDING, BENT FORWARD;SUPINE;TRENDELENBURG;UNCONSTRAINED",N
+VS,PULSE,Pulse,C49676,VSPOS,is the subject position during performance of the test in,VSTESTCD,PRONE;SEMI-RECUMBENT;SITTING;STANDING;SUPINE,N
+VS,PULSEPR,Pulse Pressure,C100945,VSPOS,is the subject position during performance of the test in,VSTESTCD,DECUBITUS;FOWLERS;LATERAL DECUBITUS;LEFT LATERAL DECUBITUS;PRONE;REVERSE TRENDELENBURG;RIGHT LATERAL DECUBITUS;SEMI-FOWLERS;SEMI-RECUMBENT;SITTING;SLING;STANDING;SUPINE;TRENDELENBURG;UNCONSTRAINED,N
+VS,PULSE_EXT,Pulse Extended,C49676,VSPOS,is the subject position during performance of the test in,VSTESTCD,DECUBITUS;FOWLERS;LATERAL DECUBITUS;LEFT LATERAL DECUBITUS;PRONE;REVERSE TRENDELENBURG;RIGHT LATERAL DECUBITUS;SEMI-FOWLERS;SEMI-RECUMBENT;SITTING;SLING;STANDING;SUPINE;TRENDELENBURG;UNCONSTRAINED,N
+VS,SYSBP,Systolic Blood Pressure,C25298,VSPOS,is the subject position during performance of the test in,VSTESTCD,PRONE;SEMI-RECUMBENT;SITTING;STANDING;SUPINE,N
+VS,SYSBP_EXT,Systolic Blood Pressure Extended,C25298,VSPOS,is the subject position during performance of the test in,VSTESTCD,"DECUBITUS;FOWLERS;LATERAL DECUBITUS;LEFT LATERAL DECUBITUS;PRONE;REVERSE TRENDELENBURG;RIGHT LATERAL DECUBITUS;SEMI-FOWLERS;SEMI-RECUMBENT;SITTING;SITTING, LEGS DEPENDENT;SLING;STANDING;STANDING, BENT FORWARD;SUPINE;TRENDELENBURG;UNCONSTRAINED",N

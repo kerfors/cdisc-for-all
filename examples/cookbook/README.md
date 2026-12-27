@@ -27,6 +27,7 @@ A recipe with a parameter has it in its `VALUES` line, with the example given he
 | [15](15_search_text.rq) | Is there a CT term, a BC or a Dataset Specialization for this text? | "Borg" | none |
 | [16](16_instrument_items.rq) | What are the test codes of an instrument, and which of them have a BC? | C121005 | sdtm-ct instrument term to test codes (by rule); sdtm-ct term to codelist; sdtm-ct to NCIt; cosmos hierarchy to NCIt |
 | [17](17_loinc_codes.rq) | Which LOINC codes does COSMoS give, on the BC and on its Dataset Specializations? | none | cosmos biomedical concept to hierarchy; cosmos dataset specialization to biomedical concept |
+| [18](18_subject_state.rq) | Which Dataset Specializations can record a state of the subject, such as fasting or position? | none | cosmos relationship object, by the name COSMoS gives it (by rule); (COSMoS SDTM model) |
 
 **Recipe 15 and absence.** An empty result means that no cell of the seven columns it searches contains the text, in the pinned release. It does not cover other columns, or NCIt concepts outside the [scope](../../DESIGN.md#scope). The match is a substring of the text as given, so search a word or an abbreviation alone as well before reading an empty result as absence. The comment in the recipe lists the columns. From a clone: `python examples/search_text.py "Borg CR10"`. In the MCP server: the tool `search`.
 
