@@ -10862,80 +10862,94 @@ PREFIX sdtm-ct_SDTM_Terminology: <https://kerfors.github.io/cdisc-for-all/link/s
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229123/C25372>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229123> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229123 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C25372 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229124/C25372>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229124> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229124 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C25372 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C82520>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C82520 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C83162>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C83162 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C117511>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229427> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229427 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C117511 ;
     cosmos_cdisc_biomedical_concepts_latest:parent_bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C49803> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C117512>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229427> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229427 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C117512 ;
     cosmos_cdisc_biomedical_concepts_latest:parent_bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C49803> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C117529>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229427> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229427 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C117529 ;
     cosmos_cdisc_biomedical_concepts_latest:parent_bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C49803> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C117530>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229427> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229427 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C117530 ;
     cosmos_cdisc_biomedical_concepts_latest:parent_bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C49803> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C127786>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229427> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229427 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C127786 ;
     cosmos_cdisc_biomedical_concepts_latest:parent_bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C49803> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C13717>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229427> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229427 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C13717 ;
     cosmos_cdisc_biomedical_concepts_latest:parent_bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C49803> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C171000>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229427> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229427 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C171000 ;
     cosmos_cdisc_biomedical_concepts_latest:parent_bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C49803> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C25185>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229427> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229427 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C25185 ;
     cosmos_cdisc_biomedical_concepts_latest:parent_bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C49803> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C25372>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229427> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229427 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C25372 ;
     cosmos_cdisc_biomedical_concepts_latest:parent_bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C49803> ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229427/C25692>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229427> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229427 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C25692 ;
     cosmos_cdisc_biomedical_concepts_latest:parent_bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C49803> ;
 .
@@ -124028,6 +124042,10 @@ PREFIX sdtm-ct_SDTM_Terminology: <https://kerfors.github.io/cdisc-for-all/link/s
     nci-code-cui-map_nci_code_cui_map:code ncit:C120401 ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/nci-code-cui-map/nci_code_cui_map/C120457>
+    nci-code-cui-map_nci_code_cui_map:code ncit:C120457 ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/nci-code-cui-map/nci_code_cui_map/C120471>
     nci-code-cui-map_nci_code_cui_map:code ncit:C120471 ;
 .
@@ -200848,6 +200866,10 @@ PREFIX sdtm-ct_SDTM_Terminology: <https://kerfors.github.io/cdisc-for-all/link/s
     nci-code-cui-map_nci_code_cui_map:code ncit:C28133 ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/nci-code-cui-map/nci_code_cui_map/C28154>
+    nci-code-cui-map_nci_code_cui_map:code ncit:C28154 ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/nci-code-cui-map/nci_code_cui_map/C28160>
     nci-code-cui-map_nci_code_cui_map:code ncit:C28160 ;
 .
@@ -214782,6 +214804,10 @@ PREFIX sdtm-ct_SDTM_Terminology: <https://kerfors.github.io/cdisc-for-all/link/s
 
 <https://kerfors.github.io/cdisc-for-all/id/nci-code-cui-map/nci_code_cui_map/C81239>
     nci-code-cui-map_nci_code_cui_map:code ncit:C81239 ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nci-code-cui-map/nci_code_cui_map/C81246>
+    nci-code-cui-map_nci_code_cui_map:code ncit:C81246 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nci-code-cui-map/nci_code_cui_map/C81247>
@@ -462245,146 +462271,175 @@ ncit:C96433
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229123/C171435>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229123> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229123 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C171435 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229123/C25185>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229123> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229123 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C25185 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229123/C51824>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229123> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229123 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C51824 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229123/C70713>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229123> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229123 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C70713 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229123/C70714>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229123> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229123 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C70714 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229123/C82515>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229123> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229123 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C82515 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229124/C171435>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229124> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229124 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C171435 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229124/C25185>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229124> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229124 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C25185 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229124/C51824>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229124> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229124 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C51824 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229124/C70713>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229124> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229124 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C70713 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229124/C70714>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229124> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229124 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C70714 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229124/C82515>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229124> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229124 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C82515 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C127786>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C127786 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C25372>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C25372 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C25692>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C25692 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C82510>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C82510 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C82557>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C82557 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C82558>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C82558 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C82559>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C82559 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C82560>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C82560 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C82574>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C82574 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C82575>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C82575 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C83038>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C83038 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C83041>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C83041 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C83044>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C83044 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C83092>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C83092 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C83416>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C83416 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C83419>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C83419 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229125/C83431>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229125 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C83431 ;
 .
 
@@ -482143,6 +482198,10 @@ ncit:C120322
     ncit-flat_Thesaurus:parents ncit:C12904 ;
 .
 
+ncit:C120457
+    ncit-flat_Thesaurus:parents ncit:C25338 ;
+.
+
 ncit:C120471
     ncit-flat_Thesaurus:parents ncit:C616 ;
 .
@@ -485694,19 +485753,21 @@ ncit:C125984
 .
 
 ncit:C125985
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229119 ;
 .
 
 ncit:C125986
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229119 ;
 .
 
 ncit:C125987
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229119 ;
 .
 
 ncit:C125988
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents
+        ncit:C120457 ,
+        ncit:C217122 ;
 .
 
 ncit:C125989
@@ -490444,7 +490505,7 @@ ncit:C148262
 .
 
 ncit:C148305
-    ncit-flat_Thesaurus:parents ncit:C26199 ;
+    ncit-flat_Thesaurus:parents ncit:C17207 ;
 .
 
 ncit:C148308
@@ -491940,7 +492001,7 @@ ncit:C158253
 .
 
 ncit:C158254
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C217122 ;
 .
 
 ncit:C158262
@@ -493748,7 +493809,9 @@ ncit:C170646
 .
 
 ncit:C17066
-    ncit-flat_Thesaurus:parents ncit:C18239 ;
+    ncit-flat_Thesaurus:parents
+        ncit:C18239 ,
+        ncit:C28154 ;
 .
 
 ncit:C170981
@@ -494360,7 +494423,7 @@ ncit:C174343
 .
 
 ncit:C174344
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C217122 ;
 .
 
 ncit:C174357
@@ -502512,7 +502575,9 @@ ncit:C20369
 .
 
 ncit:C203942
-    ncit-flat_Thesaurus:parents ncit:C19341 ;
+    ncit-flat_Thesaurus:parents
+        ncit:C179019 ,
+        ncit:C19341 ;
 .
 
 ncit:C204219
@@ -503030,7 +503095,7 @@ ncit:C204669
 .
 
 ncit:C204670
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C217122 ;
 .
 
 ncit:C204689
@@ -505974,9 +506039,7 @@ ncit:C228190
 .
 
 ncit:C228191
-    ncit-flat_Thesaurus:parents
-        ncit:C221477 ,
-        ncit:C67208 ;
+    ncit-flat_Thesaurus:parents ncit:C221477 ;
 .
 
 ncit:C228192
@@ -506857,10 +506920,6 @@ ncit:C25378
     ncit-flat_Thesaurus:parents ncit:C27993 ;
 .
 
-ncit:C25386
-    ncit-flat_Thesaurus:parents ncit:C20368 ;
-.
-
 ncit:C25388
     ncit-flat_Thesaurus:parents ncit:C225418 ;
 .
@@ -507169,6 +507228,10 @@ ncit:C28084
 
 ncit:C28102
     ncit-flat_Thesaurus:parents ncit:C27992 ;
+.
+
+ncit:C28154
+    ncit-flat_Thesaurus:parents ncit:C18106 ;
 .
 
 ncit:C28161
@@ -515130,6 +515193,10 @@ ncit:C81170
 
 ncit:C81222
     ncit-flat_Thesaurus:parents ncit:C61410 ;
+.
+
+ncit:C81246
+    ncit-flat_Thesaurus:parents ncit:C18772 ;
 .
 
 ncit:C81253
@@ -567566,7 +567633,7 @@ ncit:C181257
 .
 
 ncit:C181263
-    ncit-flat_Thesaurus:parents ncit:C67208 ;
+    ncit-flat_Thesaurus:parents ncit:C221477 ;
 .
 
 ncit:C181266
@@ -567597,7 +567664,7 @@ ncit:C181272
 
 ncit:C181274
     ncit-flat_Thesaurus:parents
-        ncit:C51948 ,
+        ncit:C181273 ,
         ncit:C67208 ;
 .
 
@@ -568223,7 +568290,6 @@ ncit:C181575
 
 ncit:C181927
     ncit-flat_Thesaurus:parents
-        ncit:C179019 ,
         ncit:C203942 ,
         ncit:C23020 ;
 .
@@ -573144,7 +573210,7 @@ ncit:C187727
 .
 
 ncit:C187728
-    ncit-flat_Thesaurus:parents ncit:C67208 ;
+    ncit-flat_Thesaurus:parents ncit:C221477 ;
 .
 
 ncit:C187729
@@ -575319,7 +575385,7 @@ ncit:C198245
 
 ncit:C198246
     ncit-flat_Thesaurus:parents
-        ncit:C64823 ,
+        ncit:C181281 ,
         ncit:C67208 ;
 .
 
@@ -577643,9 +577709,7 @@ ncit:C204343
 .
 
 ncit:C204579
-    ncit-flat_Thesaurus:parents
-        ncit:C184357 ,
-        ncit:C67208 ;
+    ncit-flat_Thesaurus:parents ncit:C204578 ;
 .
 
 ncit:C204586
@@ -581091,7 +581155,7 @@ ncit:C209559
 .
 
 ncit:C209578
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C217122 ;
 .
 
 ncit:C209579
@@ -582969,7 +583033,7 @@ ncit:C214604
 
 ncit:C214606
     ncit-flat_Thesaurus:parents
-        ncit:C184425 ,
+        ncit:C181281 ,
         ncit:C67208 ;
 .
 
@@ -584683,10 +584747,6 @@ ncit:C221475
     ncit-flat_Thesaurus:parents ncit:C187730 ;
 .
 
-ncit:C221476
-    ncit-flat_Thesaurus:parents ncit:C185965 ;
-.
-
 ncit:C221478
     ncit-flat_Thesaurus:parents ncit:C199654 ;
 .
@@ -585467,6 +585527,10 @@ ncit:C228339
     ncit-flat_Thesaurus:parents ncit:C122008 ;
 .
 
+ncit:C229119
+    ncit-flat_Thesaurus:parents ncit:C217122 ;
+.
+
 ncit:C23020
     ncit-flat_Thesaurus:parents ncit:C23044 ;
 .
@@ -585515,6 +585579,10 @@ ncit:C25346
 
 ncit:C25375
     ncit-flat_Thesaurus:parents ncit:C19498 ;
+.
+
+ncit:C25386
+    ncit-flat_Thesaurus:parents ncit:C20368 ;
 .
 
 ncit:C25407
@@ -585587,6 +585655,10 @@ ncit:C25761
 
 ncit:C25966
     ncit-flat_Thesaurus:parents ncit:C26549 ;
+.
+
+ncit:C26199
+    ncit-flat_Thesaurus:parents ncit:C18466 ;
 .
 
 ncit:C26326
@@ -593223,11 +593295,13 @@ ncit:C99996
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229123/C70856>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229123> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229123 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C70856 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_latest/C229124/C70856>
     cosmos_cdisc_biomedical_concepts_latest:bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229124> ;
+    cosmos_cdisc_biomedical_concepts_latest:ncit_code ncit:C229124 ;
     cosmos_cdisc_biomedical_concepts_latest:ncit_dec_code ncit:C70856 ;
 .
 
@@ -596192,7 +596266,9 @@ ncit:C165772
 .
 
 ncit:C16585
-    ncit-flat_Thesaurus:parents ncit:C74944 ;
+    ncit-flat_Thesaurus:parents
+        ncit:C25386 ,
+        ncit:C74944 ;
 .
 
 ncit:C165960
@@ -596291,10 +596367,6 @@ ncit:C171457
 
 ncit:C17177
     ncit-flat_Thesaurus:parents ncit:C53344 ;
-.
-
-ncit:C17207
-    ncit-flat_Thesaurus:parents ncit:C26199 ;
 .
 
 ncit:C17210
@@ -596995,7 +597067,7 @@ ncit:C190021
 .
 
 ncit:C190808
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C217122 ;
 .
 
 ncit:C190910
@@ -597969,8 +598041,10 @@ ncit:C221446
     ncit-flat_Thesaurus:parents ncit:C221434 ;
 .
 
-ncit:C221477
-    ncit-flat_Thesaurus:parents ncit:C181264 ;
+ncit:C221476
+    ncit-flat_Thesaurus:parents
+        ncit:C184357 ,
+        ncit:C185965 ;
 .
 
 ncit:C221509
@@ -598139,10 +598213,6 @@ ncit:C25741
 
 ncit:C25936
     ncit-flat_Thesaurus:parents ncit:C17089 ;
-.
-
-ncit:C26199
-    ncit-flat_Thesaurus:parents ncit:C18466 ;
 .
 
 ncit:C26835
@@ -602105,6 +602175,10 @@ ncit:C17188
     ncit-flat_Thesaurus:parents ncit:C19442 ;
 .
 
+ncit:C17207
+    ncit-flat_Thesaurus:parents ncit:C26199 ;
+.
+
 ncit:C172459
     ncit-flat_Thesaurus:parents ncit:C64430 ;
 .
@@ -603208,12 +603282,6 @@ ncit:C202433
 
 ncit:C204408
     ncit-flat_Thesaurus:parents ncit:C19044 ;
-.
-
-ncit:C204578
-    ncit-flat_Thesaurus:parents
-        ncit:C184357 ,
-        ncit:C67208 ;
 .
 
 ncit:C204580
@@ -606285,10 +606353,6 @@ ncit:C181270
     ncit-flat_Thesaurus:parents ncit:C181195 ;
 .
 
-ncit:C181273
-    ncit-flat_Thesaurus:parents ncit:C51948 ;
-.
-
 ncit:C181460
     ncit-flat_Thesaurus:parents ncit:C154812 ;
 .
@@ -606378,10 +606442,6 @@ ncit:C184338
 .
 
 ncit:C184346
-    ncit-flat_Thesaurus:parents ncit:C174314 ;
-.
-
-ncit:C184348
     ncit-flat_Thesaurus:parents ncit:C174314 ;
 .
 
@@ -606507,10 +606567,6 @@ ncit:C186269
 
 ncit:C187669
     ncit-flat_Thesaurus:parents ncit:C48470 ;
-.
-
-ncit:C18772
-    ncit-flat_Thesaurus:parents ncit:C54625 ;
 .
 
 ncit:C187863
@@ -606845,6 +606901,10 @@ ncit:C204405
     ncit-flat_Thesaurus:parents ncit:C82509 ;
 .
 
+ncit:C204578
+    ncit-flat_Thesaurus:parents ncit:C221476 ;
+.
+
 ncit:C204605
     ncit-flat_Thesaurus:parents ncit:C122157 ;
 .
@@ -606929,6 +606989,10 @@ ncit:C221428
 
 ncit:C221431
     ncit-flat_Thesaurus:parents ncit:C49237 ;
+.
+
+ncit:C221477
+    ncit-flat_Thesaurus:parents ncit:C181264 ;
 .
 
 ncit:C222548
@@ -609965,16 +610029,16 @@ ncit:C181195
     ncit-flat_Thesaurus:parents ncit:C181185 ;
 .
 
+ncit:C181273
+    ncit-flat_Thesaurus:parents ncit:C51948 ;
+.
+
 ncit:C181278
     ncit-flat_Thesaurus:parents ncit:C64823 ;
 .
 
 ncit:C181280
     ncit-flat_Thesaurus:parents ncit:C67208 ;
-.
-
-ncit:C181281
-    ncit-flat_Thesaurus:parents ncit:C64823 ;
 .
 
 ncit:C181552
@@ -610017,8 +610081,20 @@ ncit:C182608
     ncit-flat_Thesaurus:parents ncit:C227007 ;
 .
 
+ncit:C184348
+    ncit-flat_Thesaurus:parents ncit:C174314 ;
+.
+
+ncit:C184357
+    ncit-flat_Thesaurus:parents ncit:C184348 ;
+.
+
 ncit:C184358
     ncit-flat_Thesaurus:parents ncit:C184348 ;
+.
+
+ncit:C184425
+    ncit-flat_Thesaurus:parents ncit:C51948 ;
 .
 
 ncit:C184426
@@ -610077,6 +610153,10 @@ ncit:C186214
 
 ncit:C187673
     ncit-flat_Thesaurus:parents ncit:C67208 ;
+.
+
+ncit:C18772
+    ncit-flat_Thesaurus:parents ncit:C54625 ;
 .
 
 ncit:C189297
@@ -612115,16 +612195,8 @@ ncit:C184337
     ncit-flat_Thesaurus:parents ncit:C184328 ;
 .
 
-ncit:C184357
-    ncit-flat_Thesaurus:parents ncit:C184348 ;
-.
-
 ncit:C184359
     ncit-flat_Thesaurus:parents ncit:C184348 ;
-.
-
-ncit:C184425
-    ncit-flat_Thesaurus:parents ncit:C51948 ;
 .
 
 ncit:C185905
@@ -612327,10 +612399,6 @@ ncit:C214513
     ncit-flat_Thesaurus:parents
         ncit:C184427 ,
         ncit:C67208 ;
-.
-
-ncit:C217122
-    ncit-flat_Thesaurus:parents ncit:C20993 ;
 .
 
 ncit:C227014
@@ -614374,71 +614442,73 @@ ncit:C135819
 .
 
 ncit:C139217
-    ncit-flat_Thesaurus:parents ncit:C68741 ;
+    ncit-flat_Thesaurus:parents
+        ncit:C217122 ,
+        ncit:C68741 ;
 .
 
 ncit:C139220
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229120 ;
 .
 
 ncit:C139221
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229120 ;
 .
 
 ncit:C139222
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229120 ;
 .
 
 ncit:C139223
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229120 ;
 .
 
 ncit:C139224
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229120 ;
 .
 
 ncit:C139225
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229120 ;
 .
 
 ncit:C139226
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229120 ;
 .
 
 ncit:C139227
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229120 ;
 .
 
 ncit:C139228
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229120 ;
 .
 
 ncit:C139229
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229120 ;
 .
 
 ncit:C139230
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229120 ;
 .
 
 ncit:C139231
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229120 ;
 .
 
 ncit:C139232
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229120 ;
 .
 
 ncit:C139233
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229120 ;
 .
 
 ncit:C139234
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229120 ;
 .
 
 ncit:C139235
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C229120 ;
 .
 
 ncit:C141696
@@ -614478,7 +614548,9 @@ ncit:C147390
 .
 
 ncit:C147473
-    ncit-flat_Thesaurus:parents ncit:C120401 ;
+    ncit-flat_Thesaurus:parents
+        ncit:C120401 ,
+        ncit:C217122 ;
 .
 
 ncit:C147551
@@ -614597,6 +614669,10 @@ ncit:C18058
 
 ncit:C18073
     ncit-flat_Thesaurus:parents ncit:C20027 ;
+.
+
+ncit:C181281
+    ncit-flat_Thesaurus:parents ncit:C64823 ;
 .
 
 ncit:C181498
@@ -614833,6 +614909,14 @@ ncit:C228413
     ncit-flat_Thesaurus:parents ncit:C211913 ;
 .
 
+ncit:C229123
+    ncit-flat_Thesaurus:parents ncit:C124446 ;
+.
+
+ncit:C229124
+    ncit-flat_Thesaurus:parents ncit:C124447 ;
+.
+
 ncit:C25335
     ncit-flat_Thesaurus:parents
         ncit:C25447 ,
@@ -615044,9 +615128,7 @@ ncit:C78139
 .
 
 ncit:C79463
-    ncit-flat_Thesaurus:parents
-        ncit:C61048 ,
-        ncit:C74760 ;
+    ncit-flat_Thesaurus:parents ncit:C64547 ;
 .
 
 ncit:C80185
@@ -616261,15 +616343,15 @@ ncit:C127800
 .
 
 ncit:C128986
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C217122 ;
 .
 
 ncit:C128988
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C217122 ;
 .
 
 ncit:C128989
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C217122 ;
 .
 
 ncit:C132456
@@ -616841,6 +616923,7 @@ ncit:C98746
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229427>
+    cosmos_cdisc_biomedical_concepts_hierarchy_latest:ncit_code ncit:C229427 ;
     cosmos_cdisc_biomedical_concepts_hierarchy_latest:parent_bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C49803> ;
 .
 
@@ -617336,10 +617419,6 @@ ncit:C177950
     ncit-flat_Thesaurus:parents ncit:C171440 ;
 .
 
-ncit:C18106
-    ncit-flat_Thesaurus:parents ncit:C17728 ;
-.
-
 ncit:C181258
     ncit-flat_Thesaurus:parents ncit:C67208 ;
 .
@@ -617446,6 +617525,10 @@ ncit:C209564
 
 ncit:C228414
     ncit-flat_Thesaurus:parents ncit:C211913 ;
+.
+
+ncit:C229427
+    ncit-flat_Thesaurus:parents ncit:C49803 ;
 .
 
 ncit:C25167
@@ -619551,10 +619634,6 @@ ncit:C124444
     ncit-flat_Thesaurus:parents ncit:C19696 ;
 .
 
-ncit:C124446
-    ncit-flat_Thesaurus:parents ncit:C25337 ;
-.
-
 ncit:C124697
     ncit-flat_Thesaurus:parents ncit:C211913 ;
 .
@@ -619564,7 +619643,7 @@ ncit:C126288
 .
 
 ncit:C128987
-    ncit-flat_Thesaurus:parents ncit:C25338 ;
+    ncit-flat_Thesaurus:parents ncit:C217122 ;
 .
 
 ncit:C130045
@@ -619669,6 +619748,10 @@ ncit:C179757
 
 ncit:C179819
     ncit-flat_Thesaurus:parents ncit:C48309 ;
+.
+
+ncit:C18106
+    ncit-flat_Thesaurus:parents ncit:C17728 ;
 .
 
 ncit:C181182
@@ -619821,6 +619904,10 @@ ncit:C25206
 
 ncit:C25298
     ncit-flat_Thesaurus:parents ncit:C54706 ;
+.
+
+ncit:C25338
+    ncit-flat_Thesaurus:parents ncit:C20189 ;
 .
 
 ncit:C25444
@@ -620750,7 +620837,7 @@ ncit:C122196
     ncit-flat_Thesaurus:parents ncit:C96684 ;
 .
 
-ncit:C124447
+ncit:C124446
     ncit-flat_Thesaurus:parents ncit:C25337 ;
 .
 
@@ -620875,6 +620962,10 @@ ncit:C209443
 
 ncit:C209446
     ncit-flat_Thesaurus:parents ncit:C25180 ;
+.
+
+ncit:C20993
+    ncit-flat_Thesaurus:parents ncit:C18742 ;
 .
 
 ncit:C225437
@@ -621645,6 +621736,10 @@ ncit:C123443
     ncit-flat_Thesaurus:parents ncit:C176708 ;
 .
 
+ncit:C124447
+    ncit-flat_Thesaurus:parents ncit:C25337 ;
+.
+
 ncit:C126400
     ncit-flat_Thesaurus:parents ncit:C49236 ;
 .
@@ -621732,7 +621827,9 @@ ncit:C184427
 .
 
 ncit:C185965
-    ncit-flat_Thesaurus:parents ncit:C67208 ;
+    ncit-flat_Thesaurus:parents
+        ncit:C184348 ,
+        ncit:C67208 ;
 .
 
 ncit:C189437
@@ -621749,10 +621846,6 @@ ncit:C199506
 
 ncit:C20368
     ncit-flat_Thesaurus:parents ncit:C16847 ;
-.
-
-ncit:C20993
-    ncit-flat_Thesaurus:parents ncit:C18742 ;
 .
 
 ncit:C213867
@@ -621831,10 +621924,6 @@ ncit:C51900
 
 ncit:C64434
     ncit-flat_Thesaurus:parents ncit:C64430 ;
-.
-
-ncit:C64547
-    ncit-flat_Thesaurus:parents ncit:C49237 ;
 .
 
 ncit:C70962
@@ -622194,8 +622283,8 @@ ncit:C49658
     ncit-flat_Thesaurus:parents ncit:C15320 ;
 .
 
-ncit:C49803
-    ncit-flat_Thesaurus:parents ncit:C49163 ;
+ncit:C64547
+    ncit-flat_Thesaurus:parents ncit:C49237 ;
 .
 
 ncit:C64550
@@ -622801,6 +622890,10 @@ ncit:C225078
     ncit-flat_Thesaurus:parents ncit:C211913 ;
 .
 
+ncit:C229120
+    ncit-flat_Thesaurus:parents ncit:C217122 ;
+.
+
 ncit:C25488
     ncit-flat_Thesaurus:parents ncit:C20189 ;
 .
@@ -622815,6 +622908,10 @@ ncit:C34237
 
 ncit:C43246
     ncit-flat_Thesaurus:parents ncit:C158424 ;
+.
+
+ncit:C49803
+    ncit-flat_Thesaurus:parents ncit:C49163 ;
 .
 
 ncit:C60832
@@ -624461,6 +624558,14 @@ ncit:C81869
     cosmos_cdisc_biomedical_concepts_hierarchy_latest:parent_bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C38081> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229123>
+    cosmos_cdisc_biomedical_concepts_hierarchy_latest:ncit_code ncit:C229123 ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229124>
+    cosmos_cdisc_biomedical_concepts_hierarchy_latest:ncit_code ncit:C229124 ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C25164>
     cosmos_cdisc_biomedical_concepts_hierarchy_latest:ncit_code ncit:C25164 ;
 .
@@ -624638,6 +624743,10 @@ ncit:C201990
 
 ncit:C228417
     ncit-flat_Thesaurus:parents ncit:C211913 ;
+.
+
+ncit:C229125
+    ncit-flat_Thesaurus:parents ncit:C81246 ;
 .
 
 ncit:C25244
@@ -625218,6 +625327,10 @@ ncit:C19770
     ncit-flat_Thesaurus:parents ncit:C25294 ;
 .
 
+ncit:C217122
+    ncit-flat_Thesaurus:parents ncit:C25338 ;
+.
+
 ncit:C219737
     ncit-flat_Thesaurus:parents ncit:C211913 ;
 .
@@ -625697,6 +625810,10 @@ ncit:C48572
     ncit-flat_Thesaurus:parents ncit:C42568 ;
 .
 
+ncit:C64823
+    ncit-flat_Thesaurus:parents ncit:C51948 ;
+.
+
 ncit:C70766
     ncit-flat_Thesaurus:parents ncit:C20189 ;
 .
@@ -625805,10 +625922,6 @@ ncit:C28133
 
 ncit:C38101
     ncit-flat_Thesaurus:parents ncit:C16502 ;
-.
-
-ncit:C64823
-    ncit-flat_Thesaurus:parents ncit:C51948 ;
 .
 
 ncit:C74803
@@ -627362,6 +627475,10 @@ ncit:C67391
     cosmos_cdisc_biomedical_concepts_hierarchy_latest:parent_bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C211913> ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C229125>
+    cosmos_cdisc_biomedical_concepts_hierarchy_latest:ncit_code ncit:C229125 ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C64547>
     cosmos_cdisc_biomedical_concepts_hierarchy_latest:ncit_code ncit:C64547 ;
     cosmos_cdisc_biomedical_concepts_hierarchy_latest:parent_bc_id <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C49237> ;
@@ -627606,10 +627723,6 @@ ncit:C106673
 
 ncit:C150800
     ncit-flat_Thesaurus:parents ncit:C211913 ;
-.
-
-ncit:C25338
-    ncit-flat_Thesaurus:parents ncit:C20189 ;
 .
 
 ncit:C49236
@@ -627953,6 +628066,10 @@ ncit:C34076
     ncit-flat_Thesaurus:parents ncit:C25769 ;
 .
 
+ncit:C51948
+    ncit-flat_Thesaurus:parents ncit:C28133 ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C74720>
     cosmos_cdisc_biomedical_concepts_hierarchy_latest:ncit_code ncit:C74720 ;
 .
@@ -627993,8 +628110,10 @@ ncit:C19332
     ncit-flat_Thesaurus:parents ncit:C171087 ;
 .
 
-ncit:C51948
-    ncit-flat_Thesaurus:parents ncit:C28133 ;
+ncit:C74760
+    ncit-flat_Thesaurus:parents
+        ncit:C61044 ,
+        ncit:C64430 ;
 .
 
 ncit:C75385
@@ -628088,12 +628207,6 @@ ncit:C161629
 
 ncit:C74697
     ncit-flat_Thesaurus:parents ncit:C75341 ;
-.
-
-ncit:C74760
-    ncit-flat_Thesaurus:parents
-        ncit:C61044 ,
-        ncit:C64430 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C17204>
@@ -628344,6 +628457,13 @@ ncit:C225079
     ncit-flat_Thesaurus:parents ncit:C211913 ;
 .
 
+ncit:C61048
+    ncit-flat_Thesaurus:parents
+        ncit:C61044 ,
+        ncit:C64547 ,
+        ncit:C74972 ;
+.
+
 ncit:C62164
     ncit-flat_Thesaurus:parents ncit:C45788 ;
 .
@@ -628435,13 +628555,6 @@ ncit:C62164
 
 ncit:C171435
     ncit-flat_Thesaurus:parents ncit:C13717 ;
-.
-
-ncit:C61048
-    ncit-flat_Thesaurus:parents
-        ncit:C61044 ,
-        ncit:C64547 ,
-        ncit:C74972 ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_biomedical_concepts_hierarchy_latest/C112460>

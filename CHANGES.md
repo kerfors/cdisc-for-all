@@ -616,3 +616,9 @@ The README had grown to hold the design, the checks and the instructions for eve
 **Code.** `schema/links.yaml`: a new link by rule, "cosmos vlm source". COSMoS's `vlm_source` names the topic variable of a Dataset Specialization as domain.variable; each variable row is linked to the row of that variable in the same Dataset Specialization. A `vlm_source` that does not resolve, or is not written with ".", is listed in Link_Check. `cfa/link.py`: the rule function `vlm-source`.
 
 **Content.** Links by rule, link shapes, vocabulary, Link_Check (graph and view), Provenance, catalogue, llms.txt, the link map and the Link_Check page rebuilt with the topic variable links. The other links are unchanged.
+
+## NCIt 26.11e (2026-12-29)
+
+**Code.** `schema/ncit_flat.yaml` and `schema/nci_code_cui_map.yaml` cite the ReadMe of NCIt 26.11e for the column names; its text for them is unchanged.
+
+**Content.** The NCIt pin moves from 26.09d to 26.11e, the newest release on NCI EVS; SDTM CT stays 2026-09-25 and the NCI code–CUI map is unchanged. Links between the two rest on codes only. The NCIt and code–CUI map base graphs, the links, Link_Check, vocabulary, Provenance, catalogue, llms.txt, the link map, the Link_Check page and the test concept pages rebuilt; README and PLANNED name the release. The concepts of the four BCs new in COSMoS Package 20 are in this release, so their links to NCIt are made and Link_Check no longer lists them. The cookbook results are unchanged.

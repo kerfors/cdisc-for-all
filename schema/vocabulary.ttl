@@ -56,7 +56,7 @@ def_nci_code_cui_map:nci_code_cui_map
 def_ncit_flat:Thesaurus
     a rdfs:Class ;
     rdfs:label "Thesaurus" ;
-    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.09d_Release/ReadMe.txt> ;
+    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.11e_Release/ReadMe.txt> ;
     rdfs:comment "The Thesaurus.txt flat file is in tab-delimited format. Included in this format are all the terms associated with NCI Thesaurus concepts (names and synonyms), a text definition of the concept (if one is present), and stated parent-child relations, sufficient to reconstruct the hierarchy. If a field contains multiple entries, these are pipe-delimited." ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/ncit-flat> ;
 .
@@ -546,7 +546,7 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:vlm_target
 def_nci_code_cui_map_nci_code_cui_map:CUI
     a rdf:Property ;
     rdfs:label "CUI" ;
-    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.09d_Release/ReadMe.txt> ;
+    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.11e_Release/ReadMe.txt> ;
     rdfs:comment "The CUIs are either derived from the UMLS Metathesaurus (CUIs that begin with \"C-digit\") or specific to the NCI Metathesaurus (CUIs that begin with \"CL\")." ;
     rdfs:domain def_nci_code_cui_map:nci_code_cui_map ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map> ;
@@ -596,7 +596,7 @@ def_ncit_flat_Thesaurus:concept%20IRI
 def_ncit_flat_Thesaurus:concept%20in%20subset
     a rdf:Property ;
     rdfs:label "concept in subset" ;
-    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.09d_Release/ReadMe.txt> ;
+    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.11e_Release/ReadMe.txt> ;
     rdfs:comment "A \"display_name\", \"concept status\" or \"concept in subset\" may contain zero values." ;
     rdfs:domain def_ncit_flat:Thesaurus ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/ncit-flat> ;
@@ -606,7 +606,7 @@ def_ncit_flat_Thesaurus:concept%20in%20subset
 def_ncit_flat_Thesaurus:concept%20status
     a rdf:Property ;
     rdfs:label "concept status" ;
-    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.09d_Release/ReadMe.txt> ;
+    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.11e_Release/ReadMe.txt> ;
     rdfs:comment "A \"display_name\", \"concept status\" or \"concept in subset\" may contain zero values." ;
     rdfs:domain def_ncit_flat:Thesaurus ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/ncit-flat> ;
@@ -616,7 +616,7 @@ def_ncit_flat_Thesaurus:concept%20status
 def_ncit_flat_Thesaurus:definition
     a rdf:Property ;
     rdfs:label "definition" ;
-    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.09d_Release/ReadMe.txt> ;
+    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.11e_Release/ReadMe.txt> ;
     rdfs:comment "The \"definition\" field contains only one definition if more than one definition is associated with the concept; not all concepts contain definitions." ;
     rdfs:domain def_ncit_flat:Thesaurus ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/ncit-flat> ;
@@ -626,7 +626,7 @@ def_ncit_flat_Thesaurus:definition
 def_ncit_flat_Thesaurus:display%20name
     a rdf:Property ;
     rdfs:label "display name" ;
-    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.09d_Release/ReadMe.txt> ;
+    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.11e_Release/ReadMe.txt> ;
     rdfs:comment "A \"display_name\", \"concept status\" or \"concept in subset\" may contain zero values." ;
     rdfs:domain def_ncit_flat:Thesaurus ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/ncit-flat> ;
@@ -636,7 +636,7 @@ def_ncit_flat_Thesaurus:display%20name
 def_ncit_flat_Thesaurus:semantic%20type
     a rdf:Property ;
     rdfs:label "semantic type" ;
-    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.09d_Release/ReadMe.txt> ;
+    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.11e_Release/ReadMe.txt> ;
     rdfs:comment "The \"semantic type\" field is guaranteed to contain one or more values." ;
     rdfs:domain def_ncit_flat:Thesaurus ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/ncit-flat> ;
@@ -646,7 +646,7 @@ def_ncit_flat_Thesaurus:semantic%20type
 def_ncit_flat_Thesaurus:synonyms
     a rdf:Property ;
     rdfs:label "synonyms" ;
-    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.09d_Release/ReadMe.txt> ;
+    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.11e_Release/ReadMe.txt> ;
     rdfs:comment "The first entry in the \"synonyms\" field is the preferred name of the concept." ;
     rdfs:domain def_ncit_flat:Thesaurus ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/ncit-flat> ;
@@ -2192,7 +2192,7 @@ def_nci_code_cui_map_nci_code_cui_map:code
 def_ncit_flat_Thesaurus:parents
     a rdf:Property ;
     rdfs:label "parents" ;
-    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.09d_Release/ReadMe.txt> ;
+    dcterms:source <https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.11e_Release/ReadMe.txt> ;
     rdfs:comment "The \"parents\" field contains the codes of the superconcept(s). For root concepts without \"parents\", this field is empty." ;
     rdfs:domain def_ncit_flat:Thesaurus ;
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/ncit-flat> ;

@@ -16,15 +16,15 @@
  },
  "inputs": {},
  "schema": {
-  "schema/nci_code_cui_map.yaml": "ff0aad96ef0ab78c24d2c8112e442563df37faee9923027b785a6901ab15c29b",
+  "schema/nci_code_cui_map.yaml": "d218811b365af0381a7aa06ebcef42a026e730686df959d225dc9fed23a24bb8",
   "schema/csvw/nci-code-cui-map.csv-metadata.json": "4d79193cc183b34cac3d951ba75e998e10fc48db4a9c220febdd316bd54d0eea",
   "schema/shacl/nci-code-cui-map.shacl.ttl": "8dbe7324f92b488a4a9d1aea173a23794843ec6fec364f8402899472ea75a1d5"
  },
- "triples": 152140,
- "graph_sha256": "53f93939a03bc2593bb7783aa187c4c3b4d6f950f2668c60343bff5422b76924",
+ "triples": 152155,
+ "graph_sha256": "2fe40cc624e8954728128941005c8aeb20423b1ab3c7af6094120a3501a24d3f",
  "graph_sha256_method": "SHA-256 of the canonical N-Triples (RDFC-1.0; no blank nodes)",
- "source_text_sha256": "e1e0f38d9f359c42bd47eb03640c9a474f225023aa6032c15e772c42bd37b888",
- "view_text_sha256": "e1e0f38d9f359c42bd47eb03640c9a474f225023aa6032c15e772c42bd37b888",
+ "source_text_sha256": "9852de6c7fea1224ae8b44742993e6f92e2d6bf520db43d8e9675b7cf5cf5d93",
+ "view_text_sha256": "9852de6c7fea1224ae8b44742993e6f92e2d6bf520db43d8e9675b7cf5cf5d93",
  "text_sha256_method": "SHA-256 (UTF-8) of the JSON array [header, row, ...], each an array of strings (empty cell \"\"), rows sorted by the key columns in code point order, json.dumps(ensure_ascii=False, separators=(\",\", \":\")).",
  "tools": {
   "rdflib": "7.6.0",
@@ -36,7 +36,7 @@
  "scope": {
   "rule": "The NCIt codes of the ncit-flat graph (its column code).",
   "graphs_read": {
-   "ncit-flat": "28aab034bc3bab22ccfef1d8f0b11f35e136b711156c0b3aa3394216bfc7986b"
+   "ncit-flat": "d483a7735ae374208d5b09c3c7ebb611706f4682983349f04e3b8673d1428e5f"
   },
   "ncit_flat_codes_without_row": [
    "C156629",
@@ -880,6 +880,12 @@
    "C228508",
    "C228509",
    "C228630",
+   "C229119",
+   "C229120",
+   "C229123",
+   "C229124",
+   "C229125",
+   "C229427",
    "C28428",
    "C83485"
   ]

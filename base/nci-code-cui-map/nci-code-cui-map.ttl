@@ -43904,6 +43904,14 @@ PREFIX cui: <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map/nci_co
     cui:field%204 "bone densitometry T score" ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/nci-code-cui-map/nci_code_cui_map/C120457>
+    a <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map#nci_code_cui_map> ;
+    cui:CUI "CL494647" ;
+    cui:code "C120457" ;
+    cui:field%203 "Total Score" ;
+    cui:field%204 "Total Score" ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/nci-code-cui-map/nci_code_cui_map/C120471>
     a <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map#nci_code_cui_map> ;
     cui:CUI "C0038727" ;
@@ -197544,6 +197552,14 @@ PREFIX cui: <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map/nci_co
     cui:field%204 "Blood Cell Count" ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/id/nci-code-cui-map/nci_code_cui_map/C28154>
+    a <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map#nci_code_cui_map> ;
+    cui:CUI "C0019929" ;
+    cui:code "C28154" ;
+    cui:field%203 "Hormone Receptor" ;
+    cui:field%204 "Hormone Receptor" ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/id/nci-code-cui-map/nci_code_cui_map/C28160>
     a <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map#nci_code_cui_map> ;
     cui:CUI "C1533685" ;
@@ -225414,6 +225430,14 @@ PREFIX cui: <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map/nci_co
     cui:code "C81239" ;
     cui:field%203 "Cause of Death" ;
     cui:field%204 "Cause of Death" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/id/nci-code-cui-map/nci_code_cui_map/C81246>
+    a <https://kerfors.github.io/cdisc-for-all/def/nci-code-cui-map#nci_code_cui_map> ;
+    cui:CUI "C2239127" ;
+    cui:code "C81246" ;
+    cui:field%203 "Drug Use History" ;
+    cui:field%204 "Drug use history" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/id/nci-code-cui-map/nci_code_cui_map/C81247>

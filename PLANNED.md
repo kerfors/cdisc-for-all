@@ -9,7 +9,7 @@ In no fixed order. All of it follows [the rules](README.md#the-rules).
 - **Codes for COSMoS Result Scale and Result Data Type** (asked of CDISC as BCD-98). Result Scale has a link by rule until COSMoS publishes the codes; Result Data Type stays text. [Details](#1-cosmos-result-scale-and-result-data-type-words-not-codes).
 - **A published key for instrument membership** (raised with CDISC as BCD-91). Until then it is a link by rule. [Details](#2-instrument-membership).
 
-Facts below are from the pins in [`Reference_Versions.json`](Reference_Versions.json) (COSMoS Package 20, SDTM CT 2026-09-25, NCIt 26.09d), unless another release is named.
+Facts below are from the pins in [`Reference_Versions.json`](Reference_Versions.json) (COSMoS Package 20, SDTM CT 2026-09-25, NCIt 26.11e), unless another release is named.
 
 ## 1. COSMoS Result Scale and Result Data Type: words, not codes
 

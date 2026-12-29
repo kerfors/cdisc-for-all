@@ -100,7 +100,7 @@
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat#Thesaurus> .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#code> "C82515" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20IRI> "<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515>" .
-<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "CDISC Root Variable Terminology" .
+<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "CDISC Root Variable Terminology|Clinical Data Interchange Standards Consortium Terminology" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#definition> "The date or date and time of the specimen or data collection." .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#parents> "C37939" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#semantic%20type> "Temporal Concept" .

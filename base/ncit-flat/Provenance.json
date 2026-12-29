@@ -4,38 +4,38 @@
  "pin": {
   "publisher": "NCI EVS",
   "title": "NCI Thesaurus, FLAT file",
-  "version": "26.09d",
+  "version": "26.11e",
   "access": "public",
-  "url": "https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/Thesaurus_26.09d.FLAT.zip",
+  "url": "https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/Thesaurus_26.11e.FLAT.zip",
   "files": {
-   "Thesaurus_26.09d.FLAT.zip": {
-    "sha256": "3c2743ffb33302226f6f4df3ee683d2812d2c8726f4094237b80a496cf48411b"
+   "Thesaurus_26.11e.FLAT.zip": {
+    "sha256": "46a815e9c219c359a9389f4e3fcd65b8feedd44cce1858a676fbcb3baf035502"
    },
    "Thesaurus.txt": {
-    "sha256": "b27ca135beadd46c343d248135377c5077c5447fe11b93803bfab866b84fcd38",
-    "in": "Thesaurus_26.09d.FLAT.zip"
+    "sha256": "565270c993fd0a4f3e33ee1d6c644ce8bba9d57d7d04b5f8a242a9f99326b2a3",
+    "in": "Thesaurus_26.11e.FLAT.zip"
    }
   },
   "documents": {
    "ReadMe.txt": {
-    "url": "https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.09d_Release/ReadMe.txt",
-    "sha256": "6a51e6ba51c0dc3ed37517065669afae91bcdbd75eb7cea9ded57308c6abe70a",
+    "url": "https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/archive/26.11e_Release/ReadMe.txt",
+    "sha256": "08c27b8d545b34c823df4e6da93f18aab1e0f07132eb4379c1d71c4e5630351f",
     "read_by": "checks/00_Schema (publisher descriptions)"
    }
   },
-  "build_date": "2026-09-29"
+  "build_date": "2026-12-02"
  },
  "inputs": {},
  "schema": {
-  "schema/ncit_flat.yaml": "cabdcdaa544117bf96a4c6ed0f4062fadf4980a75ffd9ad85b5aadd28f349606",
+  "schema/ncit_flat.yaml": "aaafeaa7604263180ac30a0f220dd9e7c7d8ca11129c96179e3bb9a380bee634",
   "schema/csvw/ncit-flat.csv-metadata.json": "95188a88ed0896f3089c86d5202e93bd78a85f294f6fbab650ff258791c5accc",
   "schema/shacl/ncit-flat.shacl.ttl": "fda9f4572f2f9d718fc7b81b557a7b88e40cc0b7842725b87b37b7ef521fdce4"
  },
- "triples": 249091,
- "graph_sha256": "28aab034bc3bab22ccfef1d8f0b11f35e136b711156c0b3aa3394216bfc7986b",
+ "triples": 249217,
+ "graph_sha256": "d483a7735ae374208d5b09c3c7ebb611706f4682983349f04e3b8673d1428e5f",
  "graph_sha256_method": "SHA-256 of the canonical N-Triples (RDFC-1.0; no blank nodes)",
- "source_text_sha256": "65fff2ec114e444178c7875d5ecc724abb7825a1fab4d71600a4bfd3ad005288",
- "view_text_sha256": "65fff2ec114e444178c7875d5ecc724abb7825a1fab4d71600a4bfd3ad005288",
+ "source_text_sha256": "ca26a48df0de1cea80a54f56a3427238510d1202d6d190649cf20ef2f6f48a97",
+ "view_text_sha256": "ca26a48df0de1cea80a54f56a3427238510d1202d6d190649cf20ef2f6f48a97",
  "text_sha256_method": "SHA-256 (UTF-8) of the JSON array [header, row, ...], each an array of strings (empty cell \"\"), rows sorted by the key columns in code point order, json.dumps(ensure_ascii=False, separators=(\",\", \":\")).",
  "tools": {
   "rdflib": "7.6.0",
@@ -53,12 +53,7 @@
   },
   "without_row": {
    "sdtm-ct Code": [],
-   "cosmos ncit_code": [
-    "C229123",
-    "C229124",
-    "C229125",
-    "C229427"
-   ],
+   "cosmos ncit_code": [],
    "cosmos ncit_dec_code": [],
    "sdtm-model Variable C-Code": []
   }

@@ -7,8 +7,8 @@
   "base/sdtmig-fragments/sdtmig-fragments.ttl": "bfff090c32096a4eb4a1c59c6132536cec50b77acc90944e6061b23806649048",
   "base/sdtm-model/sdtm-model.ttl": "2581f22c21e5e770f3499c0d6109de4b0a2b2e3e1ac4b752591ccb0d8483585f",
   "base/sdtm-ct/sdtm-ct.ttl": "5791d4a9aef2495a6f10183c58c4fbe3d99263cc7e4bc33b8de40e23d83ef5bf",
-  "base/ncit-flat/ncit-flat.ttl": "1298077a194941a3ce0384040327004e960a9212b4924422b6a6ddc9d1c45b0c",
-  "base/nci-code-cui-map/nci-code-cui-map.ttl": "bd4d613c82d9f2237c2f30af9bb26660e9f434d6428ecaf250cd84c8bd3a3859"
+  "base/ncit-flat/ncit-flat.ttl": "c9c120f5d5bd388f7e6050c1335e3a603b6330f337cd5d04702012f3feabd4e5",
+  "base/nci-code-cui-map/nci-code-cui-map.ttl": "2c7c96b70e43443b0d3f91283b9f26ab44959a4f474151474e07b660877603fd"
  },
  "schema": {
   "schema/links.yaml": "a965340d3d5190591a32daab6053f93f8ae13543944ab0a24ae78c6af9a62dfa",
@@ -18,8 +18,8 @@
   "links": {
    "file": "links.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/graph/links",
-   "triples": 227785,
-   "graph_sha256": "177222fa2b8774bc8d79bc9c44c1787a23ffc0cc6e1dae2507dc021c757b3ebb"
+   "triples": 227849,
+   "graph_sha256": "2e2b791a2b1f2e9dfb52047de469fd5c42ce2e434a6f183b0196d2b5849d8b90"
   },
   "by-rule": {
    "file": "by-rule.ttl",
@@ -56,9 +56,9 @@
   "link-check": {
    "file": "link-check.ttl",
    "graph": "https://kerfors.github.io/cdisc-for-all/check/link-check",
-   "results": 471,
-   "triples": 5183,
-   "graph_sha256": "8f2e5a49f964d3a99bdf73bab6f8376e8b99cb300978a425ee1f2b004ac596f3"
+   "results": 422,
+   "triples": 4644,
+   "graph_sha256": "ca4deaf99ce021fea76831d69b6f3531fbbfcc0a4d6d4ed960d8b365b59f7a25"
   },
   "link-check-signin": {
    "file": "link-check-signin.ttl",
@@ -69,7 +69,7 @@
   }
  },
  "graph_sha256_method": "SHA-256 of the canonical N-Triples (RDFC-1.0; no blank nodes)",
- "link_check_text_sha256": "2b84e4db4ed45e5db92403529bee7d70712bd9b06e949949bde9c193e2193d05",
+ "link_check_text_sha256": "4012c44af04038653e69ef87830ff9c0dd262315c95539bba76cf32d05780162",
  "link_check_signin_text_sha256": "2ba0f764be8d8264a2ded75a0b0bf64db61fc22eae03629afab0b9cc2c291273",
  "text_sha256_method": "SHA-256 (UTF-8) of the JSON array [header, row, ...], each an array of strings (empty cell \"\"), rows sorted by the key columns in code point order, json.dumps(ensure_ascii=False, separators=(\",\", \":\")).",
  "tools": {

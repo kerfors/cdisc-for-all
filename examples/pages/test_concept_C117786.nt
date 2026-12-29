@@ -52,7 +52,7 @@
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C25372> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat#Thesaurus> .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C25372> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#code> "C25372" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C25372> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20IRI> "<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C25372>" .
-<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C25372> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "CDISC Root Variable Terminology" .
+<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C25372> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "CDISC Root Variable Terminology|Clinical Data Interchange Standards Consortium Terminology" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C25372> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#definition> "A grouping of items based on some commonality or by user defined characteristics." .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C25372> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#parents> "C20181" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C25372> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#semantic%20type> "Classification" .
@@ -310,7 +310,7 @@
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C51824> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat#Thesaurus> .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C51824> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#code> "C51824" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C51824> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20IRI> "<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C51824>" .
-<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C51824> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "BRIDG Class Terminology|BRIDG Terminology|CDISC Root Variable Terminology" .
+<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C51824> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "BRIDG Class Terminology|BRIDG Terminology|CDISC Root Variable Terminology|Clinical Data Interchange Standards Consortium Terminology" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C51824> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#definition> "A person who determines the significance, worth, or condition of something by careful appraisal and study." .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C51824> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#parents> "C17089" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C51824> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#semantic%20type> "Professional or Occupational Group" .
@@ -426,7 +426,7 @@
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat#Thesaurus> .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#code> "C82515" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20IRI> "<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515>" .
-<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "CDISC Root Variable Terminology" .
+<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "CDISC Root Variable Terminology|Clinical Data Interchange Standards Consortium Terminology" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#definition> "The date or date and time of the specimen or data collection." .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#parents> "C37939" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#semantic%20type> "Temporal Concept" .
@@ -495,7 +495,7 @@
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82516> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat#Thesaurus> .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82516> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#code> "C82516" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82516> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20IRI> "<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82516>" .
-<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82516> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "CDISC Root Variable Terminology" .
+<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82516> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "CDISC Root Variable Terminology|Clinical Data Interchange Standards Consortium Terminology" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82516> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#definition> "The end date or date and time of the observation." .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82516> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#parents> "C37939" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82516> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#semantic%20type> "Temporal Concept" .
@@ -551,7 +551,7 @@
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82535> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat#Thesaurus> .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82535> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#code> "C82535" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82535> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20IRI> "<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82535>" .
-<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82535> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "CDISC Root Variable Terminology" .
+<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82535> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "CDISC Root Variable Terminology|Clinical Data Interchange Standards Consortium Terminology" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82535> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#definition> "The technique used to administer a particular examination or assessment." .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82535> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#parents> "C71460" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82535> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#semantic%20type> "Activity" .

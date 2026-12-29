@@ -12,7 +12,7 @@ What each class and property means: [vocabulary.ttl](https://kerfors.github.io/c
 
 Machine-readable description of all of this: [catalog.ttl](https://kerfors.github.io/cdisc-for-all/catalog.ttl) (DCAT + VoID: files, licences, checksums, linksets).
 
-Pin set (dcat:version of the catalogue): cosmos Package 20; sdtm-ct 2026-09-25; ncit-flat 26.09d; nci-code-cui-map 2026-07-11; nsv-registry 2026-04-03; sdtmig 3.4; sdtmig-fragments 3.4; sdtm-model 2.0. A release is a git tag of this pin set. Each release has one download, the published graphs of its tag with catalog.ttl as one .tar.gz, on [GitHub releases](https://github.com/kerfors/cdisc-for-all/releases).
+Pin set (dcat:version of the catalogue): cosmos Package 20; sdtm-ct 2026-09-25; ncit-flat 26.11e; nci-code-cui-map 2026-07-11; nsv-registry 2026-04-03; sdtmig 3.4; sdtmig-fragments 3.4; sdtm-model 2.0. A release is a git tag of this pin set. Each release has one download, the published graphs of its tag with catalog.ttl as one .tar.gz, on [GitHub releases](https://github.com/kerfors/cdisc-for-all/releases).
 
 ## Which graph and vocabulary for which task
 
@@ -58,7 +58,7 @@ SELECT ?sdtm_variable ?assigned_value ?value_list WHERE {
 
 - [cosmos.ttl](https://kerfors.github.io/cdisc-for-all/base/cosmos/cosmos.ttl): COSMoS Biomedical Concepts and SDTM Dataset Specializations (public export), Package 20 (CDISC). MIT licence, Copyright CDISC.
 - [sdtm-ct.ttl](https://kerfors.github.io/cdisc-for-all/base/sdtm-ct/sdtm-ct.ttl): SDTM Controlled Terminology, 2026-09-25 (CDISC, distributed by NCI EVS). The terms of CDISC and NCI EVS.
-- [ncit-flat.ttl](https://kerfors.github.io/cdisc-for-all/base/ncit-flat/ncit-flat.ttl): NCI Thesaurus, FLAT file, 26.09d (NCI EVS). NCI Thesaurus Terms of Use: https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/ThesaurusTermsofUse.htm
+- [ncit-flat.ttl](https://kerfors.github.io/cdisc-for-all/base/ncit-flat/ncit-flat.ttl): NCI Thesaurus, FLAT file, 26.11e (NCI EVS). NCI Thesaurus Terms of Use: https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/ThesaurusTermsofUse.htm
 - [nci-code-cui-map.ttl](https://kerfors.github.io/cdisc-for-all/base/nci-code-cui-map/nci-code-cui-map.ttl): NCIt code to CUI map, 2026-07-11 (NCI EVS). NCI Thesaurus Terms of Use: https://evs.nci.nih.gov/ftp1/NCI_Thesaurus/ThesaurusTermsofUse.htm
 - [nsv-registry.ttl](https://kerfors.github.io/cdisc-for-all/base/nsv-registry/nsv-registry.ttl): Approved Non-Standard Variable Registry, 2026-04-03 (CDISC). The terms of CDISC and NCI EVS.
 - sdtmig: SDTMIG v3.4 variable table, 3.4 (CDISC). cdisc.org sign-in: the graph, its view and its links are built locally and not published.

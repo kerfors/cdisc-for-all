@@ -24,7 +24,7 @@
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C70713> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat#Thesaurus> .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C70713> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#code> "C70713" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C70713> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20IRI> "<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C70713>" .
-<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C70713> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "CDISC Root Variable Terminology|GDC Property Terminology|GDC Terminology|ICDC Property Terminology|ICDC Terminology|SeroNet Biospecimen Metadata|SeroNet Study Descriptors|SeroNet Variables" .
+<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C70713> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "CDISC Root Variable Terminology|Clinical Data Interchange Standards Consortium Terminology|GDC Property Terminology|GDC Terminology|ICDC Property Terminology|ICDC Terminology|SeroNet Biospecimen Metadata|SeroNet Study Descriptors|SeroNet Variables" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C70713> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#definition> "The type of a material sample taken from a biological entity for testing, diagnostic, propagation, treatment or research purposes. This includes particular types of cellular molecules, cells, tissues, organs, body fluids, embryos, and body excretory substances." .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C70713> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#parents> "C210102" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C70713> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#semantic%20type> "Qualitative Concept" .
@@ -99,7 +99,7 @@
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat#Thesaurus> .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#code> "C82515" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20IRI> "<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515>" .
-<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "CDISC Root Variable Terminology" .
+<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "CDISC Root Variable Terminology|Clinical Data Interchange Standards Consortium Terminology" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#definition> "The date or date and time of the specimen or data collection." .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#parents> "C37939" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C82515> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#semantic%20type> "Temporal Concept" .
@@ -181,7 +181,7 @@
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C93566> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat#Thesaurus> .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C93566> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#code> "C93566" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C93566> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20IRI> "<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C93566>" .
-<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C93566> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "BRIDG Attribute Terminology|BRIDG Terminology|CDISC Root Variable Terminology" .
+<http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C93566> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#concept%20in%20subset> "BRIDG Attribute Terminology|BRIDG Terminology|CDISC Root Variable Terminology|Clinical Data Interchange Standards Consortium Terminology" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C93566> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#definition> "Specifies whether the subject has abstained from food and possibly water for the prescribed amount of time." .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C93566> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#parents> "C25180" .
 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C93566> <https://kerfors.github.io/cdisc-for-all/def/ncit-flat/Thesaurus#semantic%20type> "Finding" .
