@@ -610,3 +610,9 @@ The README had grown to hold the design, the checks and the instructions for eve
 **Code.** `schema/links.yaml`: a link by rule may state `applies_if`, the values of a column for which it applies; a row with a value listed as outside is outside the link and not reported, as for `requires`, and a value listed as neither stops the build. The links of a Dataset Specialization row to SDTMIG and to the SDTM Model apply only where its published SDTMIG version range includes 3-4, the pinned SDTMIG. Its link to the NSV Registry applies only where its published `nsv_flag` is Y. `cfa/link.py` reads `applies_if`, applies it to the links and the link shapes, and lists it in the Schema sheet of Link_Check. DESIGN.md says so.
 
 **Content.** Link shapes, vocabulary, Link_Check (graph and view), Provenance, catalogue, llms.txt, the link map and the Link_Check page rebuilt. Link_Check no longer reports the Dataset Specialization rows that COSMoS does not flag as non-standard under the NSV link. The links by rule to the NSV Registry are unchanged. In the local build, rows published only for another SDTMIG version have no SDTMIG or Model link and are not reported.
+
+## The topic variable of a Dataset Specialization as a link by rule (2026-12-29)
+
+**Code.** `schema/links.yaml`: a new link by rule, "cosmos vlm source". COSMoS's `vlm_source` names the topic variable of a Dataset Specialization as domain.variable; each variable row is linked to the row of that variable in the same Dataset Specialization. A `vlm_source` that does not resolve, or is not written with ".", is listed in Link_Check. `cfa/link.py`: the rule function `vlm-source`.
+
+**Content.** Links by rule, link shapes, vocabulary, Link_Check (graph and view), Provenance, catalogue, llms.txt, the link map and the Link_Check page rebuilt with the topic variable links. The other links are unchanged.

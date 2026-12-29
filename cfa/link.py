@@ -619,6 +619,18 @@ def _nsv_qualified_model_variable(g):
     return lambda vals: [k for x in _tokens(vals[-1], ';') for k in ((x,), ('--' + x,))]
 
 
+def _vlm_source(g):
+    """The row named by vlm_source ("LB.LBTESTCD"): split at the first ".", domain and sdtm_variable,
+    with the row's vlm_group_id. No key without a "."."""
+    def keys(vals):
+        group, source = vals
+        if '.' not in source:
+            return []
+        domain, variable = source.split('.', 1)
+        return [(domain, group, variable)]
+    return keys
+
+
 RULE_FUNCTIONS = {
     'sdtmig-model-variable': _sdtmig_model_variable,
     'cosmos-model-variable': _cosmos_model_variable,
@@ -631,4 +643,5 @@ RULE_FUNCTIONS = {
     'nsv-codelist': _nsv_codelist,
     'nsv-domain-term': _nsv_domain_term,
     'nsv-qualified-model-variable': _nsv_qualified_model_variable,
+    'vlm-source': _vlm_source,
 }

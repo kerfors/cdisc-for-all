@@ -342,6 +342,18 @@ slots:
       names: '["ASSESSES", "CLASSIFIES", "DECODES", "DESCRIBES", "GROUPS", "GROUPS_BY", "IDENTIFIES", "IDENTIFIES_OBSERVATION", "IDENTIFIES_PRODUCT_IN", "IDENTIFIES_TUMOR_IN", "INDICATES", "IS_ATTRIBUTE_FOR", "IS_DECODED_BY", "IS_DERIVED_FROM", "IS_EPOCH_OF", "IS_GROUPED_BY", "IS_INDICATOR_FOR", "IS_ORIGINAL_TEXT_FOR", "IS_POSITION_FOR", "IS_REASON_FOR", "IS_RESULT_OF", "IS_SPECIMEN_TESTED_IN", "IS_SUBJECT_STATE_FOR", "IS_TIMING_FOR", "IS_UNIT_FOR", "PERFORMED", "PERFORMS", "QUALIFIES", "SPECIFIES", "IS_VALUE_OF", "IS_REFERENCE_TERMINOLOGY_FOR", "IS_REFERENCE_VALUE_FOR", "IS_DEVICE_FOR"]'
       named_by_rule: "COSMoS names the relation of the row to its object in predicate_term. Each linked row has a second link to the same target row, named by the predicate_term of the row as published. The names are the values of PredicateTermEnum in COSMoS's own model (model/cosmos_sdtm_model.yaml); linking_phrase, which may say more than the predicate term, stays on the row."
 
+  "cosmos vlm source":
+    description: A Dataset Specialization variable row to the variable row named in its vlm_source, in the same Dataset Specialization.
+    slot_uri: https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source/cosmos/cdisc_sdtm_dataset_specializations_latest
+    domain: cdisc_sdtm_dataset_specializations_latest
+    range: cdisc_sdtm_dataset_specializations_latest
+    annotations:
+      link: by rule
+      columns: '["vlm_group_id", "vlm_source"]'
+      target: '["domain", "vlm_group_id", "sdtm_variable"]'
+      rule_function: vlm-source
+      rule: "COSMoS SDTM model, source: \"SDTM VLM Source which categorizes VLM groups by topic variable\", written domain.variable. vlm_source split at the first \".\": the part before it equals the domain, and the part after it the sdtm_variable, of a row with the same vlm_group_id. A vlm_source without \".\" gives no key."
+
   # --- Names that are terms of an SDTM CT codelist the source does not give
 
   "cosmos dataset specialization to domain":
