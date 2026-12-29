@@ -181,7 +181,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "6d04687099879a36573cf4a8137d06d467d75c86b079b572ed24826d8db883fe"^^xsd:hexBinary ;
+            spdx:checksumValue "7691d515515433ec7136792caec581cd8ec3da00b5665dc99b75da05821d5d6e"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/Link_Check.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -229,7 +229,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "73fb9dc574be958a91ff30828b2918f5da3f3cf7dc3f04f4ef5240dbdd7ae3bc"^^xsd:hexBinary ;
+            spdx:checksumValue "4e4f066e12a7129ac4e705f3df9386da3ce47ed9f01877b5ae841aafef2dc7f2"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/link-check.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -253,7 +253,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "8b64b232fb50a64364cc848c863e88378910fcc2d702d4a90af1629e8f8eb913"^^xsd:hexBinary ;
+            spdx:checksumValue "006e211a2801e6fbb23558bd440a623bda99c28271bc7e3239b86b0900c131e8"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/schema/vocabulary.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -359,18 +359,18 @@ cat:catalog
     void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable/sdtm-model/SDTM> ;
     void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/sdtm-model> ;
     void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/cosmos> ;
-    rdfs:comment "Rule: Only where the row has no link to an SDTMIG variable. The class of the domain is the Class the SDTMIG table gives for that Dataset Name; with it, the rule of \"sdtmig variable to model variable\" (domain as Dataset Name, sdtm_variable as Variable Name). A domain that is not an SDTMIG dataset has no class: only Class General Observations is tried." ;
+    rdfs:comment "Rule: Only where the SDTMIG versions the row is published for include 3-4, the pinned SDTMIG v3.4 (sdtmig_start_version 3-4 or earlier, sdtmig_end_version empty or 3-4 or later), and the row has no link to an SDTMIG variable. The class of the domain is the Class the SDTMIG table gives for that Dataset Name; with it, the rule of \"sdtmig variable to model variable\" (domain as Dataset Name, sdtm_variable as Variable Name). A domain that is not an SDTMIG dataset has no class: only Class General Observations is tried." ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_dataset_specialization_to_nsv>
     a void:Linkset ;
-    dcterms:description "A Dataset Specialization variable row that has no link to an SDTMIG or an SDTM Model variable row, to the NSV Registry rows of its name without the domain prefix, or of its name as it is if it does not start with the domain." ;
+    dcterms:description "A Dataset Specialization variable row with nsv_flag Y that has no link to an SDTMIG or an SDTM Model variable row, to the NSV Registry rows of its name without the domain prefix, or of its name as it is if it does not start with the domain." ;
     dcterms:title "cosmos dataset specialization to nsv" ;
     dcterms:type "by rule" ;
     void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable/nsv-registry/Approved%20NSVs-alpha> ;
     void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/nsv-registry> ;
     void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/cosmos> ;
-    rdfs:comment "Rule: Only where the row has no link to an SDTMIG or an SDTM Model variable. sdtm_variable with the domain prefix removed (if it starts with the domain), or sdtm_variable as it is (if it does not), equals the registry Variable Name as published (no trimming). Every matching registry row is linked (the registry key is Variable Name + Source(s))." ;
+    rdfs:comment "Rule: Only where nsv_flag is Y (COSMoS SDTM model, isNonStandard: \"Flag that indicates if the variable is a non-standard variable\") and the row has no link to an SDTMIG or an SDTM Model variable. sdtm_variable with the domain prefix removed (if it starts with the domain), or sdtm_variable as it is (if it does not), equals the registry Variable Name as published (no trimming). Every matching registry row is linked (the registry key is Variable Name + Source(s))." ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_dataset_specialization_to_sdtmig_variable>
@@ -382,7 +382,7 @@ cat:catalog
     void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable/sdtmig/SDTMIG> ;
     void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/sdtmig> ;
     void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/cosmos> ;
-    rdfs:comment "Rule: domain equals the SDTMIG Dataset Name and sdtm_variable equals the SDTMIG Variable Name." ;
+    rdfs:comment "Rule: Only where the SDTMIG versions the row is published for include 3-4, the pinned SDTMIG v3.4 (sdtmig_start_version 3-4 or earlier, sdtmig_end_version empty or 3-4 or later). domain equals the SDTMIG Dataset Name and sdtm_variable equals the SDTMIG Variable Name." ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_hierarchy_to_NCIt>
@@ -700,7 +700,7 @@ cat:sssom
     dcterms:license <https://opensource.org/licenses/MIT> ;
     dcterms:title "Link_Check: every reference in the published content that does not resolve, and every link to a row that carries a marker its source publishes, such as COSMoS \"[RETIRED]\"" ;
     void:dataDump <https://kerfors.github.io/cdisc-for-all/linked/link-check.ttl> ;
-    void:triples 4413 ;
+    void:triples 3533 ;
     rdfs:comment "The results of the links that start from or end at a row of a sign-in source are in link-check-signin.ttl and its view Link_Check-signin.xlsx, built locally and not published." ;
     dcat:distribution
         <https://kerfors.github.io/cdisc-for-all/catalog#file/linked/Link_Check.xlsx> ,

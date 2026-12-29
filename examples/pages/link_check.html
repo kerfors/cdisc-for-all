@@ -11,7 +11,7 @@ p.rule { font-size: 0.9em; color: #444; } .muted { color: #666; }
 h3 { font-size: 1em; margin: 1.5em 0 0.2em; } p.where { font-size: 0.9em; margin: 0.2em 0; }
 </style></head><body>
 <h1>Link_Check</h1>
-<p>Every place where a stated link does not resolve, as published in <code>linked/link-check.ttl</code> (a SHACL validation report): 401 results. A result reports what was looked for and not found; it states no cause and repairs nothing. Per link the results are grouped by Value; a row is named by its key (its IRI after the table). Links that start from or end at a sign-in source are not shown.</p>
+<p>Every place where a stated link does not resolve, as published in <code>linked/link-check.ttl</code> (a SHACL validation report): 321 results. A result reports what was looked for and not found; it states no cause and repairs nothing. Per link the results are grouped by Value; a row is named by its key (its IRI after the table). Links that start from or end at a sign-in source are not shown.</p>
 <table><tr><th>Link</th><th>Kind</th><th>Result</th><th class="n">Rows</th><th class="n">Values</th></tr>
 <tr><td><a href="#cosmos dataset specialization to codelist">cosmos dataset specialization to codelist</a></td><td>published key</td><td>no link</td><td class="n">2</td><td class="n">2</td></tr>
 <tr><td><a href="#cosmos dataset specialization to assigned term">cosmos dataset specialization to assigned term</a></td><td>published key</td><td>no link</td><td class="n">55</td><td class="n">27</td></tr>
@@ -20,7 +20,7 @@ h3 { font-size: 1em; margin: 1.5em 0 0.2em; } p.where { font-size: 0.9em; margin
 <tr><td><a href="#cosmos biomedical concept to NCIt">cosmos biomedical concept to NCIt</a></td><td>published key</td><td>no link</td><td class="n">45</td><td class="n">4</td></tr>
 <tr><td><a href="#cosmos hierarchy to NCIt">cosmos hierarchy to NCIt</a></td><td>published key</td><td>no link</td><td class="n">4</td><td class="n">4</td></tr>
 <tr><td><a href="#cosmos dataset specialization to nsv">cosmos dataset specialization to nsv</a></td><td>by rule</td><td>more target rows than keys</td><td class="n">2</td><td class="n">2</td></tr>
-<tr><td><a href="#cosmos dataset specialization to nsv">cosmos dataset specialization to nsv</a></td><td>by rule</td><td>no link</td><td class="n">88</td><td class="n">25</td></tr>
+<tr><td><a href="#cosmos dataset specialization to nsv">cosmos dataset specialization to nsv</a></td><td>by rule</td><td>no link</td><td class="n">8</td><td class="n">5</td></tr>
 <tr><td><a href="#cosmos value list to term">cosmos value list to term</a></td><td>by rule</td><td>no link</td><td class="n">5</td><td class="n">4</td></tr>
 <tr><td><a href="#cosmos relationship object">cosmos relationship object</a></td><td>by rule</td><td>no link</td><td class="n">43</td><td class="n">7</td></tr>
 <tr><td><a href="#cosmos relationship object">cosmos relationship object</a></td><td>by rule</td><td>object in another domain than subject</td><td class="n">25</td><td class="n">4</td></tr>
@@ -404,110 +404,10 @@ h3 { font-size: 1em; margin: 1.5em 0 0.2em; } p.where { font-size: 0.9em; margin
 <table><tr><th>Result</th><th>Rows (key after the table, by its first part)</th></tr>
 <tr><td>no link</td><td>C229427</td></tr>
 </table>
-<h2 id="cosmos dataset specialization to nsv">cosmos dataset specialization to nsv <span class="muted">(by rule, 90)</span></h2>
-<p>A Dataset Specialization variable row that has no link to an SDTMIG or an SDTM Model variable row, to the NSV Registry rows of its name without the domain prefix, or of its name as it is if it does not start with the domain.</p>
-<p class="rule">From cdisc_sdtm_dataset_specializations_latest [domain, sdtm_variable] to Approved NSVs-alpha [Variable Name]. Rule: Only where the row has no link to an SDTMIG or an SDTM Model variable. sdtm_variable with the domain prefix removed (if it starts with the domain), or sdtm_variable as it is (if it does not), equals the registry Variable Name as published (no trimming). Every matching registry row is linked (the registry key is Variable Name + Source(s)).</p>
-<p>Grouped by Value: 27 values. Under each: the reason the report gives, then one line per result and domain, package_date, with the rows that give the Value.</p>
-<h3 id="cosmos dataset specialization to nsv:GICAT">GICAT <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;CAT&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GICAT</span>, <span title="Length of Liver">LENGTHLIVER/GICAT</span>, <span title="Volume of Liver">VOLLIVER/GICAT</span>, <span title="Width of Liver">WIDTHLIVER/GICAT</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:GILOC">GILOC <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;LOC&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GILOC</span>, <span title="Length of Liver">LENGTHLIVER/GILOC</span>, <span title="Volume of Liver">VOLLIVER/GILOC</span>, <span title="Width of Liver">WIDTHLIVER/GILOC</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:GIMETHOD">GIMETHOD <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;METHOD&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GIMETHOD</span>, <span title="Length of Liver">LENGTHLIVER/GIMETHOD</span>, <span title="Volume of Liver">VOLLIVER/GIMETHOD</span>, <span title="Width of Liver">WIDTHLIVER/GIMETHOD</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:GIORRES">GIORRES <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;ORRES&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GIORRES</span>, <span title="Length of Liver">LENGTHLIVER/GIORRES</span>, <span title="Volume of Liver">VOLLIVER/GIORRES</span>, <span title="Width of Liver">WIDTHLIVER/GIORRES</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:GIORRESU">GIORRESU <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;ORRESU&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GIORRESU</span>, <span title="Length of Liver">LENGTHLIVER/GIORRESU</span>, <span title="Volume of Liver">VOLLIVER/GIORRESU</span>, <span title="Width of Liver">WIDTHLIVER/GIORRESU</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:GISTRESC">GISTRESC <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;STRESC&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GISTRESC</span>, <span title="Length of Liver">LENGTHLIVER/GISTRESC</span>, <span title="Volume of Liver">VOLLIVER/GISTRESC</span>, <span title="Width of Liver">WIDTHLIVER/GISTRESC</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:GISTRESN">GISTRESN <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;STRESN&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GISTRESN</span>, <span title="Length of Liver">LENGTHLIVER/GISTRESN</span>, <span title="Volume of Liver">VOLLIVER/GISTRESN</span>, <span title="Width of Liver">WIDTHLIVER/GISTRESN</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:GISTRESU">GISTRESU <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;STRESU&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GISTRESU</span>, <span title="Length of Liver">LENGTHLIVER/GISTRESU</span>, <span title="Volume of Liver">VOLLIVER/GISTRESU</span>, <span title="Width of Liver">WIDTHLIVER/GISTRESU</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:GITEST">GITEST <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;TEST&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GITEST</span>, <span title="Length of Liver">LENGTHLIVER/GITEST</span>, <span title="Volume of Liver">VOLLIVER/GITEST</span>, <span title="Width of Liver">WIDTHLIVER/GITEST</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:GITESTCD">GITESTCD <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;TESTCD&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>GI</td><td>2026-11-02</td><td>GI (4): <span title="Depth of Liver">DEPTHLIVER/GITESTCD</span>, <span title="Length of Liver">LENGTHLIVER/GITESTCD</span>, <span title="Volume of Liver">VOLLIVER/GITESTCD</span>, <span title="Width of Liver">WIDTHLIVER/GITESTCD</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:HMCAT">HMCAT <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;CAT&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMCAT</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMCAT</span>, <span title="Volume of Spleen">VOLSPLEEN/HMCAT</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMCAT</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:HMLOC">HMLOC <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;LOC&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMLOC</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMLOC</span>, <span title="Volume of Spleen">VOLSPLEEN/HMLOC</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMLOC</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:HMMETHOD">HMMETHOD <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;METHOD&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMMETHOD</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMMETHOD</span>, <span title="Volume of Spleen">VOLSPLEEN/HMMETHOD</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMMETHOD</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:HMORRES">HMORRES <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;ORRES&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMORRES</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMORRES</span>, <span title="Volume of Spleen">VOLSPLEEN/HMORRES</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMORRES</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:HMORRESU">HMORRESU <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;ORRESU&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMORRESU</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMORRESU</span>, <span title="Volume of Spleen">VOLSPLEEN/HMORRESU</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMORRESU</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:HMSTRESC">HMSTRESC <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;STRESC&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMSTRESC</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMSTRESC</span>, <span title="Volume of Spleen">VOLSPLEEN/HMSTRESC</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMSTRESC</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:HMSTRESN">HMSTRESN <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;STRESN&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMSTRESN</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMSTRESN</span>, <span title="Volume of Spleen">VOLSPLEEN/HMSTRESN</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMSTRESN</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:HMSTRESU">HMSTRESU <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;STRESU&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMSTRESU</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMSTRESU</span>, <span title="Volume of Spleen">VOLSPLEEN/HMSTRESU</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMSTRESU</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:HMTEST">HMTEST <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;TEST&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMTEST</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMTEST</span>, <span title="Volume of Spleen">VOLSPLEEN/HMTEST</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMTEST</span></td></tr>
-</table>
-<h3 id="cosmos dataset specialization to nsv:HMTESTCD">HMTESTCD <span class="muted">(4)</span></h3>
-<p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;TESTCD&quot;.</p>
-<table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
-<tr><td>no link</td><td>HM</td><td>2026-11-02</td><td>HM (4): <span title="Depth of Spleen">DEPTHSPLEEN/HMTESTCD</span>, <span title="Length of Spleen">LENGTHSPLEEN/HMTESTCD</span>, <span title="Volume of Spleen">VOLSPLEEN/HMTESTCD</span>, <span title="Width of Spleen">WIDTHSPLEEN/HMTESTCD</span></td></tr>
-</table>
+<h2 id="cosmos dataset specialization to nsv">cosmos dataset specialization to nsv <span class="muted">(by rule, 10)</span></h2>
+<p>A Dataset Specialization variable row with nsv_flag Y that has no link to an SDTMIG or an SDTM Model variable row, to the NSV Registry rows of its name without the domain prefix, or of its name as it is if it does not start with the domain.</p>
+<p class="rule">From cdisc_sdtm_dataset_specializations_latest [domain, sdtm_variable] to Approved NSVs-alpha [Variable Name]. Rule: Only where nsv_flag is Y (COSMoS SDTM model, isNonStandard: &quot;Flag that indicates if the variable is a non-standard variable&quot;) and the row has no link to an SDTMIG or an SDTM Model variable. sdtm_variable with the domain prefix removed (if it starts with the domain), or sdtm_variable as it is (if it does not), equals the registry Variable Name as published (no trimming). Every matching registry row is linked (the registry key is Variable Name + Source(s)).</p>
+<p>Grouped by Value: 7 values. Under each: the reason the report gives, then one line per result and domain, package_date, with the rows that give the Value.</p>
 <h3 id="cosmos dataset specialization to nsv:CMTRTINT">CMTRTINT <span class="muted">(2)</span></h3>
 <p class="where">In Approved NSVs-alpha (2026-04-03): No row of Approved NSVs-alpha has Variable Name &quot;TRTINT&quot;.</p>
 <table><tr><th>Result</th><th>domain</th><th>package_date</th><th>Rows (key after the table, by its first part)</th></tr>
