@@ -181,7 +181,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "7691d515515433ec7136792caec581cd8ec3da00b5665dc99b75da05821d5d6e"^^xsd:hexBinary ;
+            spdx:checksumValue "8deff3a891ae128ab1f689fb43cad85edab188500d165f01994d922c9d9efb02"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/Link_Check.xlsx> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet> ;
@@ -205,7 +205,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "875ab9ac77ac1e78b552cf852cd6a5718ea1037a05750d180726bf2159913bf5"^^xsd:hexBinary ;
+            spdx:checksumValue "bdef6aa77ddc66a1b05bc13da384f98bf89e30596703eb2dd6ead0c5f8c81802"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/by-rule.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -229,7 +229,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "4e4f066e12a7129ac4e705f3df9386da3ce47ed9f01877b5ae841aafef2dc7f2"^^xsd:hexBinary ;
+            spdx:checksumValue "e596764e2c2e2d4aea992c09a81ed043e00004739c0d9542cb3d4f28457ee47c"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/linked/link-check.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -253,7 +253,7 @@ cat:catalog
     spdx:checksum
         [
             spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-            spdx:checksumValue "006e211a2801e6fbb23558bd440a623bda99c28271bc7e3239b86b0900c131e8"^^xsd:hexBinary ;
+            spdx:checksumValue "ba20120ffacfb650a4746a3cd271eb62048ed4bbcf469d32437080ffbc40bcbf"^^xsd:hexBinary ;
         ] ;
     dcat:downloadURL <https://kerfors.github.io/cdisc-for-all/schema/vocabulary.ttl> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ;
@@ -485,6 +485,17 @@ cat:catalog
     rdfs:comment "Rule: Only where the row has a codelist. Each value of value_list (split at \";\") equals the CDISC Submission Value of a term row of that codelist." ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_vlm_source>
+    a void:Linkset ;
+    dcterms:description "A Dataset Specialization variable row to the variable row named in its vlm_source, in the same Dataset Specialization." ;
+    dcterms:title "cosmos vlm source" ;
+    dcterms:type "by rule" ;
+    void:linkPredicate <https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source/cosmos/cdisc_sdtm_dataset_specializations_latest> ;
+    void:objectsTarget <https://kerfors.github.io/cdisc-for-all/graph/cosmos> ;
+    void:subjectsTarget <https://kerfors.github.io/cdisc-for-all/graph/cosmos> ;
+    rdfs:comment "Rule: COSMoS SDTM model, source: \"SDTM VLM Source which categorizes VLM groups by topic variable\", written domain.variable. vlm_source split at the first \".\": the part before it equals the domain, and the part after it the sdtm_variable, of a row with the same vlm_group_id. A vlm_source without \".\" gives no key." ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/catalog#linkset/nci_code-cui_map_to_NCIt>
     a void:Linkset ;
     dcterms:description "A row of the code-CUI map to the NCIt concept of its code." ;
@@ -700,7 +711,7 @@ cat:sssom
     dcterms:license <https://opensource.org/licenses/MIT> ;
     dcterms:title "Link_Check: every reference in the published content that does not resolve, and every link to a row that carries a marker its source publishes, such as COSMoS \"[RETIRED]\"" ;
     void:dataDump <https://kerfors.github.io/cdisc-for-all/linked/link-check.ttl> ;
-    void:triples 3533 ;
+    void:triples 5183 ;
     rdfs:comment "The results of the links that start from or end at a row of a sign-in source are in link-check-signin.ttl and its view Link_Check-signin.xlsx, built locally and not published." ;
     dcat:distribution
         <https://kerfors.github.io/cdisc-for-all/catalog#file/linked/Link_Check.xlsx> ,
@@ -723,6 +734,7 @@ cat:sssom
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_relationship_object> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_relationship_subject> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_value_list_to_term> ,
+        <https://kerfors.github.io/cdisc-for-all/catalog#linkset/cosmos_vlm_source> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/nsv_limited_to_domain> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/nsv_qualified_variable_to_model_variable> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/nsv_qualified_variable_to_nsv> ,
@@ -735,7 +747,7 @@ cat:sssom
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_CD_variable_to_variable_without_CD> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_dataset_to_domain> ,
         <https://kerfors.github.io/cdisc-for-all/catalog#linkset/sdtmig_variable_to_model_variable> ;
-    void:triples 70825 ;
+    void:triples 86585 ;
     rdfs:comment "The links to and from the sign-in sources are in a -signin file, built locally and not published." ;
     dcat:distribution <https://kerfors.github.io/cdisc-for-all/catalog#file/linked/by-rule.ttl> ;
 .

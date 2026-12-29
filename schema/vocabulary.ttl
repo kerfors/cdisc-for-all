@@ -532,17 +532,6 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:vlm_group_id
     rdfs:seeAlso <https://www.cdisc.org/cosmos/sdtm_v1.0/datasetSpecializationId> ;
 .
 
-def_cosmos_cdisc_sdtm_dataset_specializations_latest:vlm_source
-    a rdf:Property ;
-    rdfs:label "vlm_source" ;
-    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
-    rdfs:comment "SDTM VLM Source which categorizes VLM groups by topic variable" ;
-    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
-    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
-    rdfs:range xsd:string ;
-    rdfs:seeAlso <https://www.cdisc.org/cosmos/sdtm_v1.0/source> ;
-.
-
 def_cosmos_cdisc_sdtm_dataset_specializations_latest:vlm_target
     a rdf:Property ;
     rdfs:label "vlm_target" ;
@@ -1852,6 +1841,19 @@ link_sdtmig_SDTMIG:CDISC%20CT%20Codelist%20Code%28s%29
     rdfs:seeAlso def_cosmos_cdisc_sdtm_dataset_specializations_latest:value_list ;
 .
 
+<https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source/cosmos/cdisc_sdtm_dataset_specializations_latest>
+    a rdf:Property ;
+    rdfs:label "cosmos vlm source" ;
+    dcterms:type "by rule" ;
+    rdfs:comment
+        "A Dataset Specialization variable row to the variable row named in its vlm_source, in the same Dataset Specialization." ,
+        "Rule: COSMoS SDTM model, source: \"SDTM VLM Source which categorizes VLM groups by topic variable\", written domain.variable. vlm_source split at the first \".\": the part before it equals the domain, and the part after it the sdtm_variable, of a row with the same vlm_group_id. A vlm_source without \".\" gives no key." ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/links> ;
+    rdfs:range def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:seeAlso def_cosmos_cdisc_sdtm_dataset_specializations_latest:vlm_source ;
+.
+
 <https://kerfors.github.io/cdisc-for-all/rule/nsv-registry/Approved%20NSVs-alpha#Codelist%20Reference/sdtm-ct/SDTM%20Terminology>
     a rdf:Property ;
     rdfs:label "nsv to codelist" ;
@@ -2166,6 +2168,17 @@ def_cosmos_cdisc_sdtm_dataset_specializations_latest:value_list
     rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
     rdfs:range xsd:string ;
     rdfs:seeAlso <https://www.cdisc.org/cosmos/sdtm_v1.0/valueList> ;
+.
+
+def_cosmos_cdisc_sdtm_dataset_specializations_latest:vlm_source
+    a rdf:Property ;
+    rdfs:label "vlm_source" ;
+    dcterms:source <https://github.com/cdisc-org/COSMoS/blob/d40e32fb04ac6fc9c157403e23a65865a7861570/model/cosmos_sdtm_model.yaml> ;
+    rdfs:comment "SDTM VLM Source which categorizes VLM groups by topic variable" ;
+    rdfs:domain def_cosmos:cdisc_sdtm_dataset_specializations_latest ;
+    rdfs:isDefinedBy <https://kerfors.github.io/cdisc-for-all/def/cosmos> ;
+    rdfs:range xsd:string ;
+    rdfs:seeAlso <https://www.cdisc.org/cosmos/sdtm_v1.0/source> ;
 .
 
 def_nci_code_cui_map_nci_code_cui_map:code

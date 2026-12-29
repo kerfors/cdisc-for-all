@@ -315,6 +315,156 @@ check:link-check
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADIATIONCANCER/PRDECOD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/RADTHERAPHYBREASTCANCER/PRDECOD> ,
         <https://kerfors.github.io/cdisc-for-all/check/cosmos%20value%20list%20to%20term/cosmos/cdisc_sdtm_dataset_specializations_latest/PR/SURGBRCAPRESP/PRDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/BE/COLLECTING/BECAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/BE/COLLECTING/BEPARTY> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/BE/COLLECTING/BESPEC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSENT/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSENT/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSENT/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSENT/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSWDRL/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSWDRL/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSWDRL/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSWDRL/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYPARTICIPATION/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYPARTICIPATION/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYPARTICIPATION/DSSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYPARTICIPATION/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYPARTICIPATION/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYTREATMENT/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYTREATMENT/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYTREATMENT/DSSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYTREATMENT/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYTREATMENT/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ELIGMET/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ELIGMET/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ELIGMET/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ELIGMET/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/RAND/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/RAND/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/RAND/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/RAND/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SITETRANSFER/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SITETRANSFER/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SITETRANSFER/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SITETRANSFER/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/UNBLIND/DSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/UNBLIND/DSDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/UNBLIND/DSSTDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/UNBLIND/DSTERM> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBLOINC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBMETHOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBORRES> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBSPEC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBSTRESC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBTEST> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBTESTCD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBTSTDTL> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBLOC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBMETHOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBORRES> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBSPEC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBSTRESC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBSTRESN> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBTEST> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBTESTCD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBTSTDTL> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBLOC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBMETHOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBORRES> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBORRESU> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBSPEC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBSTRESC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBSTRESN> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBSTRESU> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBTEST> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBTESTCD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBTSTDTL> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBDTC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBLOC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBMETHOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBORRES> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBSPEC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBSTRESC> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBTEST> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBTESTCD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBTSTDTL> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHDECOD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHENRF> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHENRTPT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHENTPT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHEVDTYP> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHLLT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHLLTCD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHOCCUR> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHPRESP> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHPTCD> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHSCAT> ,
+        <https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHSTDTC> ,
         <https://kerfors.github.io/cdisc-for-all/check/nsv%20limited%20to%20domain/nsv-registry/Approved%20NSVs-alpha/ASYDTC/TAUG-PanCan%20v1.0> ,
         <https://kerfors.github.io/cdisc-for-all/check/nsv%20qualified%20variable%20to%20nsv-ambiguous/nsv-registry/Approved%20NSVs-alpha/INFRTU/CDASHIG%20v2.3> ,
         <https://kerfors.github.io/cdisc-for-all/check/nsv%20qualified%20variable%20to%20nsv-ambiguous/nsv-registry/Approved%20NSVs-alpha/STNGOT/TAUG-T1D%20-%20P%26D%20v1.0> ,
@@ -4653,6 +4803,2106 @@ check:link-check
     sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
     sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20value%20list%20to%20term> ;
     sh:value "SIMPLE MASTECTOMY;LYMPH NODE DISSECTION;TOTAL MASTECTOMY;MODIFIED RADICAL MASTECTOMY;RADICAL MASTECTOMY;LUMPECTOMY" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/BE/COLLECTING/BECAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/BE/COLLECTING/BECAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"BE\", vlm_group_id \"COLLECTING\" and sdtm_variable \"BETERM\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "BE.BETERM" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/BE/COLLECTING/BEPARTY>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/BE/COLLECTING/BEPARTY> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"BE\", vlm_group_id \"COLLECTING\" and sdtm_variable \"BETERM\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "BE.BETERM" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/BE/COLLECTING/BESPEC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/BE/COLLECTING/BESPEC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"BE\", vlm_group_id \"COLLECTING\" and sdtm_variable \"BETERM\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "BE.BETERM" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"ADVEVENT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"ADVEVENT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"ADVEVENT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"ADVEVENT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ADVEVENT/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"ADVEVENT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSENT/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSENT/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"CONSENT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSENT/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSENT/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"CONSENT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSENT/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSENT/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"CONSENT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSENT/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSENT/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"CONSENT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSWDRL/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSWDRL/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"CONSWDRL\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSWDRL/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSWDRL/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"CONSWDRL\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSWDRL/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSWDRL/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"CONSWDRL\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSWDRL/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/CONSWDRL/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"CONSWDRL\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"DEAD\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"DEAD\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"DEAD\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"DEAD\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DEAD/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"DEAD\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYPARTICIPATION/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYPARTICIPATION/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"DSSTUDYPARTICIPATION\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYPARTICIPATION/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYPARTICIPATION/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"DSSTUDYPARTICIPATION\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYPARTICIPATION/DSSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYPARTICIPATION/DSSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"DSSTUDYPARTICIPATION\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYPARTICIPATION/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYPARTICIPATION/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"DSSTUDYPARTICIPATION\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYPARTICIPATION/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYPARTICIPATION/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"DSSTUDYPARTICIPATION\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYTREATMENT/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYTREATMENT/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"DSSTUDYTREATMENT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYTREATMENT/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYTREATMENT/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"DSSTUDYTREATMENT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYTREATMENT/DSSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYTREATMENT/DSSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"DSSTUDYTREATMENT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYTREATMENT/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYTREATMENT/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"DSSTUDYTREATMENT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYTREATMENT/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/DSSTUDYTREATMENT/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"DSSTUDYTREATMENT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ELIGMET/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ELIGMET/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"ELIGMET\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ELIGMET/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ELIGMET/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"ELIGMET\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ELIGMET/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ELIGMET/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"ELIGMET\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ELIGMET/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/ELIGMET/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"ELIGMET\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"FAILCONT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"FAILCONT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"FAILCONT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"FAILCONT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILCONT/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"FAILCONT\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"FAILRAND\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"FAILRAND\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"FAILRAND\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"FAILRAND\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/FAILRAND/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"FAILRAND\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"LACKEFFICACY\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"LACKEFFICACY\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"LACKEFFICACY\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"LACKEFFICACY\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LACKEFFICACY/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"LACKEFFICACY\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"LTFUP\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"LTFUP\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"LTFUP\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"LTFUP\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/LTFUP/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"LTFUP\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PHYDECISION\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PHYDECISION\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PHYDECISION\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PHYDECISION\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PHYDECISION/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PHYDECISION\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PROGDISEASE\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PROGDISEASE\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PROGDISEASE\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PROGDISEASE\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROGDISEASE/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PROGDISEASE\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PROTCOMP\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PROTCOMP\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PROTCOMP\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PROTCOMP\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTCOMP/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PROTCOMP\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PROTDEV\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PROTDEV\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PROTDEV\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PROTDEV\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/PROTDEV/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"PROTDEV\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/RAND/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/RAND/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"RAND\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/RAND/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/RAND/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"RAND\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/RAND/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/RAND/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"RAND\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/RAND/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/RAND/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"RAND\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SITETRANSFER/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SITETRANSFER/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"SITETRANSFER\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SITETRANSFER/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SITETRANSFER/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"SITETRANSFER\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SITETRANSFER/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SITETRANSFER/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"SITETRANSFER\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SITETRANSFER/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SITETRANSFER/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"SITETRANSFER\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"SUBJPREG\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"SUBJPREG\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"SUBJPREG\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"SUBJPREG\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJPREG/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"SUBJPREG\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"SUBJWITHDRAW\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"SUBJWITHDRAW\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"SUBJWITHDRAW\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"SUBJWITHDRAW\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/SUBJWITHDRAW/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"SUBJWITHDRAW\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/UNBLIND/DSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/UNBLIND/DSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"UNBLIND\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/UNBLIND/DSDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/UNBLIND/DSDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"UNBLIND\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/UNBLIND/DSSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/UNBLIND/DSSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"UNBLIND\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/UNBLIND/DSTERM>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/DS/UNBLIND/DSTERM> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"DS\", vlm_group_id \"UNBLIND\" and sdtm_variable \"DECODE\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "DS.DECODE" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBDTC> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2ABDET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBLOINC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBLOINC> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2ABDET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBMETHOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBMETHOD> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2ABDET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBORRES>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBORRES> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2ABDET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBSPEC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBSPEC> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2ABDET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBSTRESC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBSTRESC> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2ABDET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBTEST>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBTEST> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2ABDET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBTESTCD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBTESTCD> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2ABDET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBTSTDTL>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2ABDET/MBTSTDTL> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2ABDET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBDTC> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAQNTCYC\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBLOC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBLOC> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAQNTCYC\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBMETHOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBMETHOD> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAQNTCYC\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBORRES>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBORRES> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAQNTCYC\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBSPEC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBSPEC> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAQNTCYC\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBSTRESC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBSTRESC> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAQNTCYC\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBSTRESN>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBSTRESN> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAQNTCYC\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBTEST>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBTEST> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAQNTCYC\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBTESTCD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBTESTCD> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAQNTCYC\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBTSTDTL>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAQNTCYC/MBTSTDTL> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAQNTCYC\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBDTC> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAVIRAL\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBLOC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBLOC> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAVIRAL\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBMETHOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBMETHOD> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAVIRAL\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBORRES>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBORRES> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAVIRAL\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBORRESU>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBORRESU> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAVIRAL\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBSPEC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBSPEC> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAVIRAL\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBSTRESC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBSTRESC> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAVIRAL\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBSTRESN>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBSTRESN> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAVIRAL\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBSTRESU>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBSTRESU> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAVIRAL\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBTEST>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBTEST> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAVIRAL\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBTESTCD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBTESTCD> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAVIRAL\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBTSTDTL>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SAR2RNAVIRAL/MBTSTDTL> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SAR2RNAVIRAL\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBDTC> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SARSCOV2DET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBLOC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBLOC> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SARSCOV2DET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBMETHOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBMETHOD> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SARSCOV2DET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBORRES>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBORRES> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SARSCOV2DET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBSPEC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBSPEC> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SARSCOV2DET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBSTRESC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBSTRESC> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SARSCOV2DET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBTEST>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBTEST> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SARSCOV2DET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBTESTCD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBTESTCD> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SARSCOV2DET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBTSTDTL>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MB/SARSCOV2DET/MBTSTDTL> ;
+    sh:resultMessage
+        "The rule gives no key to look for in cdisc_sdtm_dataset_specializations_latest for vlm_group_id \"SARSCOV2DET\" and vlm_source \"MB-MBTESTCD\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MB-MBTESTCD" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"MH\", vlm_group_id \"MHDIABHGHSYDDIAG\" and sdtm_variable \"MHTERM\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MH.MHTERM" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHDECOD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHDECOD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"MH\", vlm_group_id \"MHDIABHGHSYDDIAG\" and sdtm_variable \"MHTERM\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MH.MHTERM" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHENRF>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHENRF> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"MH\", vlm_group_id \"MHDIABHGHSYDDIAG\" and sdtm_variable \"MHTERM\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MH.MHTERM" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHENRTPT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHENRTPT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"MH\", vlm_group_id \"MHDIABHGHSYDDIAG\" and sdtm_variable \"MHTERM\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MH.MHTERM" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHENTPT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHENTPT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"MH\", vlm_group_id \"MHDIABHGHSYDDIAG\" and sdtm_variable \"MHTERM\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MH.MHTERM" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHEVDTYP>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHEVDTYP> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"MH\", vlm_group_id \"MHDIABHGHSYDDIAG\" and sdtm_variable \"MHTERM\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MH.MHTERM" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHLLT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHLLT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"MH\", vlm_group_id \"MHDIABHGHSYDDIAG\" and sdtm_variable \"MHTERM\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MH.MHTERM" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHLLTCD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHLLTCD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"MH\", vlm_group_id \"MHDIABHGHSYDDIAG\" and sdtm_variable \"MHTERM\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MH.MHTERM" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHOCCUR>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHOCCUR> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"MH\", vlm_group_id \"MHDIABHGHSYDDIAG\" and sdtm_variable \"MHTERM\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MH.MHTERM" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHPRESP>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHPRESP> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"MH\", vlm_group_id \"MHDIABHGHSYDDIAG\" and sdtm_variable \"MHTERM\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MH.MHTERM" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHPTCD>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHPTCD> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"MH\", vlm_group_id \"MHDIABHGHSYDDIAG\" and sdtm_variable \"MHTERM\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MH.MHTERM" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHSCAT>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHSCAT> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"MH\", vlm_group_id \"MHDIABHGHSYDDIAG\" and sdtm_variable \"MHTERM\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MH.MHTERM" ;
+.
+
+<https://kerfors.github.io/cdisc-for-all/check/cosmos%20vlm%20source/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHSTDTC>
+    a sh:ValidationResult ;
+    sh:focusNode <https://kerfors.github.io/cdisc-for-all/id/cosmos/cdisc_sdtm_dataset_specializations_latest/MH/MHDIABHGHSYDDIAG/MHSTDTC> ;
+    sh:resultMessage
+        "No row of cdisc_sdtm_dataset_specializations_latest has domain \"MH\", vlm_group_id \"MHDIABHGHSYDDIAG\" and sdtm_variable \"MHTERM\"." ,
+        "cosmos vlm source: no by rule link for the value" ;
+    sh:resultPath <https://kerfors.github.io/cdisc-for-all/def/cosmos/cdisc_sdtm_dataset_specializations_latest#vlm_source> ;
+    sh:resultSeverity sh:Info ;
+    sh:sourceConstraint <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source-sparql> ;
+    sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+    sh:sourceShape <https://kerfors.github.io/cdisc-for-all/shape/cosmos%20vlm%20source> ;
+    sh:value "MH.MHTERM" ;
 .
 
 <https://kerfors.github.io/cdisc-for-all/check/nsv%20limited%20to%20domain/nsv-registry/Approved%20NSVs-alpha/ASYDTC/TAUG-PanCan%20v1.0>
