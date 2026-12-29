@@ -50,13 +50,14 @@ Every published value is in the base graphs, also when nothing links from it. Th
 - **NCIt**: the concepts of the SDTM CT codelists and terms, the COSMoS concepts and the SDTM Model variable concepts, with all their ancestors.
 - **COSMoS**: the `_latest` files of `export/` in [cdisc-org/COSMoS](https://github.com/cdisc-org/COSMoS), not the archived packages.
 - **The NCIt code to CUI map** has no release. It is pinned by date and SHA-256.
+- **SDTMIG versions.** A COSMoS Dataset Specialization row is linked to SDTMIG v3.4 and SDTM v2.0 only where the SDTMIG versions it is published for (`sdtmig_start_version`, `sdtmig_end_version`) include 3-4. A row published only for another version stays unlinked there, and is not reported.
 
 **What depends on the sign-in sources.** Without a cdisc.org sign-in, three published files cannot be rebuilt exactly. They are published as built, with their inputs and hashes in Provenance.
 
 | File | Why |
 |---|---|
 | `ncit-flat.ttl` | its scope includes the SDTM Model variable concepts |
-| `by-rule.ttl` | a COSMoS row is linked to the NSV Registry only where it has no SDTMIG or SDTM Model link |
+| `by-rule.ttl` | a COSMoS row with nsv_flag Y is linked to the NSV Registry only where it has no SDTMIG or SDTM Model link |
 | `link-check.ttl` and `Link_Check.xlsx` | they list the results of those NSV links |
 
 ## Pins and releases

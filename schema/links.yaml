@@ -15,6 +15,9 @@
 # Links by rule only:
 #   requires:      columns that must have a value for the link to apply (a row without them is outside the link)
 #   unless:        earlier links: the link applies only to a row that has none of them
+#   applies_if:    JSON {column: {"in": [values], "out": [values]}}: the link applies only to a row whose value of
+#                  each column is one of "in" ("" = empty); a row with a value in "out" is outside the link (not
+#                  reported, as for requires); a value in neither stops the build. The rule states it
 #   match_empty:   key columns (not the last) whose empty value matches an empty target column
 #   targets:       "all": every matching target row is linked; a row with more targets than keys is reported too
 #   rule_function: the function of cfa.link that implements the stated rule (target keys to try, in order)
@@ -251,7 +254,8 @@ slots:
       link: by rule
       columns: '["domain", "sdtm_variable"]'
       target: '["Dataset Name", "Variable Name"]'
-      rule: "domain equals the SDTMIG Dataset Name and sdtm_variable equals the SDTMIG Variable Name."
+      applies_if: '{"sdtmig_start_version": {"in": ["3-2", "3-3", "3-4"], "out": ["4-0"]}, "sdtmig_end_version": {"in": ["", "3-4"], "out": ["3-3"]}}'
+      rule: "Only where the SDTMIG versions the row is published for include 3-4, the pinned SDTMIG v3.4 (sdtmig_start_version 3-4 or earlier, sdtmig_end_version empty or 3-4 or later). domain equals the SDTMIG Dataset Name and sdtm_variable equals the SDTMIG Variable Name."
 
   "cosmos dataset specialization to model variable":
     description: A Dataset Specialization variable row that has no link to an SDTMIG variable row, to an SDTM Model variable row.
@@ -263,11 +267,12 @@ slots:
       columns: '["domain", "sdtm_variable"]'
       target: '["Class", "Dataset Name", "Variable Name"]'
       unless: '["cosmos dataset specialization to sdtmig variable"]'
+      applies_if: '{"sdtmig_start_version": {"in": ["3-2", "3-3", "3-4"], "out": ["4-0"]}, "sdtmig_end_version": {"in": ["", "3-4"], "out": ["3-3"]}}'
       rule_function: cosmos-model-variable
-      rule: "Only where the row has no link to an SDTMIG variable. The class of the domain is the Class the SDTMIG table gives for that Dataset Name; with it, the rule of \"sdtmig variable to model variable\" (domain as Dataset Name, sdtm_variable as Variable Name). A domain that is not an SDTMIG dataset has no class: only Class General Observations is tried."
+      rule: "Only where the SDTMIG versions the row is published for include 3-4, the pinned SDTMIG v3.4 (sdtmig_start_version 3-4 or earlier, sdtmig_end_version empty or 3-4 or later), and the row has no link to an SDTMIG variable. The class of the domain is the Class the SDTMIG table gives for that Dataset Name; with it, the rule of \"sdtmig variable to model variable\" (domain as Dataset Name, sdtm_variable as Variable Name). A domain that is not an SDTMIG dataset has no class: only Class General Observations is tried."
 
   "cosmos dataset specialization to nsv":
-    description: A Dataset Specialization variable row that has no link to an SDTMIG or an SDTM Model variable row, to the NSV Registry rows of its name without the domain prefix, or of its name as it is if it does not start with the domain.
+    description: A Dataset Specialization variable row with nsv_flag Y that has no link to an SDTMIG or an SDTM Model variable row, to the NSV Registry rows of its name without the domain prefix, or of its name as it is if it does not start with the domain.
     slot_uri: https://kerfors.github.io/cdisc-for-all/rule/cosmos/cdisc_sdtm_dataset_specializations_latest#sdtm_variable/nsv-registry/Approved%20NSVs-alpha
     domain: cdisc_sdtm_dataset_specializations_latest
     range: "Approved NSVs-alpha"
@@ -276,9 +281,10 @@ slots:
       columns: '["domain", "sdtm_variable"]'
       target: '["Variable Name"]'
       unless: '["cosmos dataset specialization to sdtmig variable", "cosmos dataset specialization to model variable"]'
+      applies_if: '{"nsv_flag": {"in": ["Y"], "out": ["N"]}}'
       targets: all
       rule_function: cosmos-nsv
-      rule: "Only where the row has no link to an SDTMIG or an SDTM Model variable. sdtm_variable with the domain prefix removed (if it starts with the domain), or sdtm_variable as it is (if it does not), equals the registry Variable Name as published (no trimming). Every matching registry row is linked (the registry key is Variable Name + Source(s))."
+      rule: "Only where nsv_flag is Y (COSMoS SDTM model, isNonStandard: \"Flag that indicates if the variable is a non-standard variable\") and the row has no link to an SDTMIG or an SDTM Model variable. sdtm_variable with the domain prefix removed (if it starts with the domain), or sdtm_variable as it is (if it does not), equals the registry Variable Name as published (no trimming). Every matching registry row is linked (the registry key is Variable Name + Source(s))."
 
   "cosmos value list to term":
     description: A Dataset Specialization variable row to the SDTM CT term row of each value in its value_list, within its codelist.

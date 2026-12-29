@@ -604,3 +604,9 @@ The README had grown to hold the design, the checks and the instructions for eve
 **Code.** `cfa/catalog.py`: llms.txt says once that the IRIs are stable only within a pin and where the column labels are; the sign-in sources say "not published" once; the links are listed under two headings, on a published key and by a stated rule, instead of the kind on each line; the test concept query and its script are one item. The rule text of each link is unchanged.
 
 **Content.** llms.txt rebuilt; the catalogue is the same graph.
+
+## Links by rule that use COSMoS's version range and NSV flag (2026-12-29)
+
+**Code.** `schema/links.yaml`: a link by rule may state `applies_if`, the values of a column for which it applies; a row with a value listed as outside is outside the link and not reported, as for `requires`, and a value listed as neither stops the build. The links of a Dataset Specialization row to SDTMIG and to the SDTM Model apply only where its published SDTMIG version range includes 3-4, the pinned SDTMIG. Its link to the NSV Registry applies only where its published `nsv_flag` is Y. `cfa/link.py` reads `applies_if`, applies it to the links and the link shapes, and lists it in the Schema sheet of Link_Check. DESIGN.md says so.
+
+**Content.** Link shapes, vocabulary, Link_Check (graph and view), Provenance, catalogue, llms.txt, the link map and the Link_Check page rebuilt. Link_Check no longer reports the Dataset Specialization rows that COSMoS does not flag as non-standard under the NSV link. The links by rule to the NSV Registry are unchanged. In the local build, rows published only for another SDTMIG version have no SDTMIG or Model link and are not reported.

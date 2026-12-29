@@ -20,6 +20,8 @@ A link by rule may also have: requires (columns that must have a value for the l
 unless (earlier links: the link applies only to a row that has none of them), match_empty (key
 columns whose empty value matches an empty target column), targets "all"
 (link every matching target row; a row with more targets than keys is reported as well), and
+applies_if (columns and the values for which the link applies: a row with a value listed as "out"
+is outside the link, as for requires; a value listed as neither stops the build), and
 rule_function (a function of RULE_FUNCTIONS that gives, from the row's column values, the
 target keys to try in order; the first key that matches is used), ends_with (the link applies
 only to a row whose link column value ends with this text), target_separator (the last target
@@ -83,6 +85,10 @@ def load_links(path):
         requires = json.loads(ann.get('requires', '[]'))
         match_empty = json.loads(ann.get('match_empty', '[]'))
         unless = json.loads(ann.get('unless', '[]'))
+        applies_if = json.loads(ann.get('applies_if', '{}'))
+        for c, v in applies_if.items():
+            if set(v) != {'in', 'out'} or set(v['in']) & set(v['out']):
+                raise ValueError(f'{name}: applies_if {c!r} is {{"in": [...], "out": [...]}}, the two lists disjoint')
         targets = ann.get('targets', 'one')
         func = ann.get('rule_function')
         ends_with = ann.get('ends_with')
@@ -111,9 +117,9 @@ def load_links(path):
                 raise ValueError(f'{name}: rule_function {func!r} is not a rule function (by rule only)')
         elif len(cols) != len(target):
             raise ValueError(f'{name}: columns and target differ in length')
-        if (requires or unless or match_empty or targets != 'one' or ends_with or target_sep
+        if (requires or unless or applies_if or match_empty or targets != 'one' or ends_with or target_sep
                 or unmatched != 'reported' or other_domain) and kind != 'by rule':
-            raise ValueError(f'{name}: requires, unless, match_empty, targets, ends_with, target_separator, '
+            raise ValueError(f'{name}: requires, unless, applies_if, match_empty, targets, ends_with, target_separator, '
                              'unmatched and other_domain are for a link by rule')
         if other_domain and (sep is not None or unmatched != 'reported'):
             raise ValueError(f'{name}: other_domain is for a link of one key per row whose unmatched rows are reported')
@@ -127,7 +133,7 @@ def load_links(path):
             raise ValueError(f'{name}: multivalued if and only if a separator is given')
         dom, rng = slot.domain, slot.range
         dsrc, rsrc = _class_source(sv, dom), _class_source(sv, rng)
-        for c in cols + requires + ([other_domain] if other_domain else []) + ([named_by] if named_by else []):
+        for c in cols + requires + list(applies_if) + ([other_domain] if other_domain else []) + ([named_by] if named_by else []):
             if c not in sv.get_class(dom).attributes:
                 raise ValueError(f'{name}: {c!r} is not a column of {dom}')
         for c in target + target_empty + ([flag['column']] if flag else []):
@@ -149,6 +155,8 @@ def load_links(path):
             'target_empty_iris': [property_iri(rsrc, rng, c) for c in target_empty],
             'requires': requires, 'requires_iris': [property_iri(dsrc, dom, c) for c in requires],
             'unless': unless, 'unless_iris': [earlier[u]['iri'] for u in unless],
+            'applies_if': applies_if,
+            'applies_if_iris': {property_iri(dsrc, dom, c): v for c, v in applies_if.items()},
             'targets': targets, 'rule_function': func, 'match_empty': match_empty,
             'flag': flag, 'flag_rule': ann.get('flag_rule'),
             'ends_with': ends_with, 'target_separator': target_sep,
@@ -210,6 +218,8 @@ def make_links(g, spec, made=None, matched=None):
             continue
         if any((s, URIRef(u), None) in made for u in spec['unless_iris']):
             continue
+        if not _applies(g, s, spec):
+            continue
         if func is not None:
             keys = [k for k in func(vals) if k in index]
             if spec['separator'] is None:
@@ -231,6 +241,17 @@ def make_links(g, spec, made=None, matched=None):
             for t in index.get(k, []):
                 out.add((s, p, t))
     return out
+
+
+def _applies(g, s, spec):
+    """Whether the link applies to row s by applies_if. Stops on a value listed as neither in nor out."""
+    for prop, v in spec['applies_if_iris'].items():
+        value = _values(g, s, [prop])[0]
+        if value not in v['in'] + v['out']:
+            raise ValueError(f'{s}: {prop} {value!r} is not in applies_if of {spec["name"]}')
+        if value not in v['in']:
+            return False
+    return True
 
 
 def named_links(g, spec, triples):
@@ -262,6 +283,8 @@ def _sparql(spec, this='$this', cls=None, ambiguous=False, other_domain=False):
         head += f'FILTER(STRENDS(?value, {json.dumps(spec["ends_with"])})) '
     head += ''.join(f'{this} <{r}> ?r{i} . ' for i, r in enumerate(spec['requires_iris']))
     head += ''.join(f'FILTER NOT EXISTS {{ {this} <{u}> ?u{i} }} ' for i, u in enumerate(spec['unless_iris']))
+    head += ''.join(f'OPTIONAL {{ {this} <{p}> ?a{i} }} FILTER(COALESCE(STR(?a{i}), "") IN ({", ".join(json.dumps(x) for x in v["in"])})) '
+                    for i, (p, v) in enumerate(spec['applies_if_iris'].items()))
     if spec['separator'] is None and not ambiguous:
         return head + f'FILTER NOT EXISTS {{ {this} <{link}> ?t }} }}'
     if spec['separator'] is None:
@@ -392,7 +415,7 @@ def reason(g, spec, node, value, result):
 
 LINK_CHECK_COLUMNS = ['Link', 'Kind', 'Result', 'Table', 'Row', 'Column', 'Value', 'Not resolved', 'Target table', 'Reason']
 LINKS_SHEET_COLUMNS = ['Link', 'Property', 'Kind', 'Rule', 'Rule function', 'Table', 'Columns', 'Separator',
-                       'Requires', 'Unless', 'Target table', 'Target columns', 'Target columns empty', 'Targets',
+                       'Requires', 'Unless', 'Applies if', 'Target table', 'Target columns', 'Target columns empty', 'Targets',
                        'Description', 'Flag', 'Ends with', 'Target separator', 'Not reported', 'Other domain', 'Named by']
 
 
@@ -470,7 +493,7 @@ def links_sheet(specs):
     import pandas as pd
     js = lambda x: json.dumps(x, ensure_ascii=False) if x else ''
     rows = [[s['name'], s['iri'], s['kind'], s['rule'] or '', s['rule_function'] or '', s['domain'], js(s['columns']),
-             s['separator'] or '', js(s['requires']), js(s['unless']), s['range'], js(s['target']),
+             s['separator'] or '', js(s['requires']), js(s['unless']), js(s['applies_if']), s['range'], js(s['target']),
              js(s['target_empty']), s['targets'], s['description'] or '', s['flag_rule'] or '',
              s['ends_with'] or '', s['target_separator'] or '', s['unmatched_rule'] or '', s['other_domain_rule'] or '',
              s['named_by_rule'] or '']
