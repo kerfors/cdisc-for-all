@@ -622,3 +622,9 @@ The README had grown to hold the design, the checks and the instructions for eve
 **Code.** `schema/ncit_flat.yaml` and `schema/nci_code_cui_map.yaml` cite the ReadMe of NCIt 26.11e for the column names; its text for them is unchanged.
 
 **Content.** The NCIt pin moves from 26.09d to 26.11e, the newest release on NCI EVS; SDTM CT stays 2026-09-25 and the NCI code–CUI map is unchanged. Links between the two rest on codes only. The NCIt and code–CUI map base graphs, the links, Link_Check, vocabulary, Provenance, catalogue, llms.txt, the link map, the Link_Check page and the test concept pages rebuilt; README and PLANNED name the release. The concepts of the four BCs new in COSMoS Package 20 are in this release, so their links to NCIt are made and Link_Check no longer lists them. The cookbook results are unchanged.
+
+## The BC name in the search result (2026-12-31)
+
+**Code.** Recipe 15 gives, for a row of the BC hierarchy table, its `bc_short_name` as a column, so a BC that COSMoS marks as retired ("[RETIRED]" at the end of the name) is seen as such also when the match is in `bc_synonyms`. The MCP tool `search` names the new column.
+
+**Content.** The result of recipe 15 for the current pins, with the new column.
