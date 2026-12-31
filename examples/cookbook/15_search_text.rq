@@ -6,7 +6,8 @@
 # COSMoS Dataset Specialization table short_name; in NCIt FLAT synonyms (one cell per concept, the
 # names separated by "|", as published). One result row per matched cell: the table and column as
 # published, the cell, the code of its row (the SDTM CT Code, the bc_id, the vlm_group_id, the NCIt
-# code), and for a CT row its codelist, for a Specialization its domain and bc_id. A
+# code), and for a CT row its codelist, for a Specialization its domain and bc_id, for a BC
+# hierarchy row its bc_short_name (where COSMoS marks a retired BC with "[RETIRED]"). A
 # Specialization has one table row per variable, all with the same short_name: SELECT DISTINCT
 # gives it once.
 # For an NCIt synonyms cell, matched_name gives each name of the cell that contains the text, one
@@ -40,7 +41,7 @@ PREFIX nsv:   <https://kerfors.github.io/cdisc-for-all/def/nsv-registry/Approved
 PREFIX cbc:   <https://www.cdisc.org/cosmos/biomedical_concept_v1.0>
 PREFIX csdtm: <https://www.cdisc.org/cosmos/sdtm_v1.0/>
 
-SELECT DISTINCT ?table ?column ?cell ?matched_name ?code ?codelist_code ?codelist_name ?domain ?bc_id
+SELECT DISTINCT ?table ?column ?cell ?matched_name ?code ?codelist_code ?codelist_name ?domain ?bc_id ?bc_short_name
 WHERE {
     VALUES ?text { "Borg" }
     VALUES (?table ?column ?p) {
@@ -58,6 +59,7 @@ WHERE {
     OPTIONAL { ?row ct:Codelist%20Code ?codelist_code }
     OPTIONAL { ?row ct:Codelist%20Name ?codelist_name }
     OPTIONAL { ?row bch:bc_id ?bch_bc_id }
+    OPTIONAL { ?row bch:bc_short_name ?bc_short_name }
     OPTIONAL { ?row ds:vlm_group_id ?vlm_group_id }
     OPTIONAL { ?row ds:domain ?domain }
     OPTIONAL { ?row ds:bc_id ?bc_id }

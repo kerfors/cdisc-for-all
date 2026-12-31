@@ -155,7 +155,8 @@ def search(text: str) -> str:
     bc_synonyms; COSMoS Dataset Specialization short_name; NCIt FLAT synonyms (one cell per concept,
     names separated by "|"). One row per matched cell: table, column, cell, for an NCIt synonyms cell
     matched_name (each name of the cell, split at "|", that contains the text, one row per name),
-    the code of its row (SDTM CT Code, bc_id, vlm_group_id or NCIt code), and the codelist or the domain and bc_id
+    the code of its row (SDTM CT Code, bc_id, vlm_group_id or NCIt code), and the codelist or the domain and bc_id,
+    or for a BC hierarchy row its bc_short_name (a retired BC ends in "[RETIRED]")
     (examples/cookbook/15_search_text.rq). Tab-separated rows.
     No row: no cell of these columns contains the text, in the pinned release (NCIt is carried for
     the concepts in scope). The match is a substring of the text as given: also search a word or
